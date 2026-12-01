@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/r-teddy
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for r-teddy
 latest:
-  1.2.8--r41hcf09f9e_0: 
-    sha256:98cad2be8fb767c57b97e27d050cf85ec1348fc0ab2144b6702b7ed90e97338b
+  1.2.8--r45hcf09f9e_1: 
+    sha256:15d08e00f465ed13c35215ed5c553ac14a3142efbfe82d0c489158d0ce7c9bb5
 tags:
   1.0.3--r41hcf09f9e_0: 
     sha256:fd9f0915fa0db0f05a6dc47aad203739f15af9b8801473ecccd8a1d39902a70c
@@ -11,6 +11,8 @@ tags:
     sha256:1c58e474ac37c50658c0b764db72218360f789652d3df5cc4735915e99194797
   1.2.8--r41hcf09f9e_0: 
     sha256:98cad2be8fb767c57b97e27d050cf85ec1348fc0ab2144b6702b7ed90e97338b
+  1.2.8--r45hcf09f9e_1: 
+    sha256:15d08e00f465ed13c35215ed5c553ac14a3142efbfe82d0c489158d0ce7c9bb5
 docker: quay.io/biocontainers/r-teddy
 aliases:
   x86_64-conda-linux-gnu.cfg: /usr/local/bin/x86_64-conda-linux-gnu.cfg

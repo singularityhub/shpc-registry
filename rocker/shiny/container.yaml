@@ -3,7 +3,7 @@ url: https://hub.docker.com/r/rocker/shiny
 maintainer: '@vsoch'
 description: Docker image with R + Shiny.
 latest:
-  4.6.2: sha256:ff9c0fd8bbb20c40556cd97875d3e34567a90d4cfe00f15aad5cf32dde9403bd
+  4.6.2: sha256:9461798431d9bc25f8a54e175b28514a76e5bde525d76cf6acb587f5e190dd7b
 tags:
   4.2.2: sha256:5a01f59096c1b86e283cf9756d8badf8f1760a565b82b0c02112f7ffabb81b8b
   3.6.3: sha256:212182dd244edd0380f2f76521f2c10405504b632696852d776402585eb68625
@@ -24,7 +24,7 @@ tags:
   4.5.3: sha256:c6aeb052e83206d88807178d5cf4b49914b38e1ce08a8b75c7de7f304cd3334c
   4.6.0: sha256:9f100e3dc1637bff3a26bc6eb34b0b7d25eafaa6664a32227dc040712821ad33
   4.6.1: sha256:18ecd47ced95ffb1fc7dceb636ff1e5d36cde517426692adfb69fb4c5d506910
-  4.6.2: sha256:ff9c0fd8bbb20c40556cd97875d3e34567a90d4cfe00f15aad5cf32dde9403bd
+  4.6.2: sha256:9461798431d9bc25f8a54e175b28514a76e5bde525d76cf6acb587f5e190dd7b
 filter:
 - ^[0-9]+[.][0-9]+[.][0-9]+$
 aliases:

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/picard
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for picard
 latest:
-  3.5.0--hdfd78af_0: 
-    sha256:84923e37c5a43b0984fdb152a89f8ac952878fafc3e6076c534e5e5c82e278be
+  3.5.0--hdfd78af_1: 
+    sha256:8ae6bc66915496b7813df62218985f1b32cd4267b3703b9f3e66e6d4d493aa6d
 tags:
   2.9.2--py36_1: 
     sha256:2aeca0a7a8985abd6e45e97db6f9cc84f1c3b3439573dc484fa7f86e9e443be5
@@ -35,6 +35,10 @@ tags:
     sha256:96b49340dea0ef5bc402d865a2b02032949f13ee57151909328d4eb1b3bcecbc
   3.5.0--hdfd78af_0: 
     sha256:84923e37c5a43b0984fdb152a89f8ac952878fafc3e6076c534e5e5c82e278be
+  3.5.0--hdfd78af_1: 
+    sha256:8ae6bc66915496b7813df62218985f1b32cd4267b3703b9f3e66e6d4d493aa6d
+  3.1.1--hdfd78af_1: 
+    sha256:c7add90b3ad28390af8f292946ec32d55074fbd661acdd4eb86cf2ac4cc99a31
 docker: quay.io/biocontainers/picard
 aliases:
   picard: /usr/local/bin/picard

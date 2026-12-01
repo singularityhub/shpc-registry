@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/bwa-mem3
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for bwa-mem3
 latest:
-  0.15.1--h8d53bd0_1: 
-    sha256:128aac72abfb443b43931c25db82565531a729affa5faf4e6e42d1378cec98c5
+  0.18.0--h8d53bd0_0: 
+    sha256:0c1f28c8f6c5a7529bfe92a71112c5b74e37451e8483042e1120faed294d6d9b
 tags:
   0.2.1--h5814d7d_0: 
     sha256:2ee7f4b1b33d69d7e679e4bd1779595c9f90b25612f11da2bb9091deeb9e5caa
@@ -35,6 +35,12 @@ tags:
     sha256:128aac72abfb443b43931c25db82565531a729affa5faf4e6e42d1378cec98c5
   0.14.1--h8d53bd0_0: 
     sha256:39130772fb0e348ad8f89d10cc44c851127ce752fdabf87465ce8a086085f646
+  0.18.0--h8d53bd0_0: 
+    sha256:0c1f28c8f6c5a7529bfe92a71112c5b74e37451e8483042e1120faed294d6d9b
+  0.17.0--h8d53bd0_0: 
+    sha256:88416e0099ab97cf80faf73945f7f445f48340fc55940aaa78e7451866850d17
+  0.16.0--h8d53bd0_0: 
+    sha256:a97aef4c6e9db300fe1f2466f65c3af4f3905eb86b7081434a0f319041cfe4d0
 docker: quay.io/biocontainers/bwa-mem3
 aliases:
   bwa-mem3: /usr/local/bin/bwa-mem3

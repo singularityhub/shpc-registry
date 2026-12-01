@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/grz-db
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for grz-db
 latest:
-  4.0.1--pyhdfd78af_0: 
-    sha256:f8a84a21d640d3ee1ff571fb8168a9c21cfacdd13dc860d0ea951e2b621bec48
+  4.1.0--pyhdfd78af_0: 
+    sha256:09634884db9b4811ffdb2be0e47ee461bc208290d274c46f1c0ae84949cd5510
 tags:
   0.1.0--pyhdfd78af_0: 
     sha256:b0db71f5a1d852f434208c715a2526fd6b953ee04abb3e52d728e01455bcd9cf
@@ -37,6 +37,8 @@ tags:
     sha256:68ce857313e01aa986f6a1cc99b0824041598d7d34c64ec6bf21b2f658506bd0
   4.0.1--pyhdfd78af_0: 
     sha256:f8a84a21d640d3ee1ff571fb8168a9c21cfacdd13dc860d0ea951e2b621bec48
+  4.1.0--pyhdfd78af_0: 
+    sha256:09634884db9b4811ffdb2be0e47ee461bc208290d274c46f1c0ae84949cd5510
 docker: quay.io/biocontainers/grz-db
 aliases:
   alembic: /usr/local/bin/alembic
