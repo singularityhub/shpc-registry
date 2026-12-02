@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/biobb_godmd
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for biobb_godmd
 latest:
-  5.3.1--pyhdfd78af_0: 
-    sha256:9e58938697f16aad54688cf6b4d20861a6b7288b1294c245637a300397b3fe87
+  5.4.0--pyhdfd78af_0: 
+    sha256:7fc032dc9b72dbe258097b99fcc932dd55d54576e6ca7e4bf0449df4ce4025ac
 tags:
   3.8.1--pyhdfd78af_0: 
     sha256:79569e71abad74c1bf0dd2413aace5b6a7b6df422606fe164c680042df5b5d5f
@@ -33,6 +33,8 @@ tags:
     sha256:beb1e014c0c3c9a7e7c0de28b6acd5a061afd1a2d681a9d2b229e8dedcaa3c45
   5.3.1--pyhdfd78af_0: 
     sha256:9e58938697f16aad54688cf6b4d20861a6b7288b1294c245637a300397b3fe87
+  5.4.0--pyhdfd78af_0: 
+    sha256:7fc032dc9b72dbe258097b99fcc932dd55d54576e6ca7e4bf0449df4ce4025ac
 docker: quay.io/biocontainers/biobb_godmd
 aliases:
   discrete: /usr/local/bin/discrete

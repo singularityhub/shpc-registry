@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/bazam
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for bazam
 latest:
-  1.0.1--hdfd78af_1: 
-    sha256:a029f3540870c616b904b85519cb37d055e90d7fe86a223364ab2c42f60e531c
+  1.0.1--hdfd78af_2: 
+    sha256:a10645ce10faeed27394dfabf67a3a0786e9dcf8ba82f445d37ab8880b52b5df
 tags:
   1.0.1--hdfd78af_1: 
     sha256:a029f3540870c616b904b85519cb37d055e90d7fe86a223364ab2c42f60e531c
+  1.0.1--hdfd78af_2: 
+    sha256:a10645ce10faeed27394dfabf67a3a0786e9dcf8ba82f445d37ab8880b52b5df
 docker: quay.io/biocontainers/bazam
 aliases:
   bazam: /usr/local/bin/bazam

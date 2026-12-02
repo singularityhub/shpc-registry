@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/pycoqc-ng
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for pycoqc-ng
 latest:
-  3.1.0--pyhdfd78af_0: 
-    sha256:3188a2683abfab4e7d59b90668ac39fb148cf3bafa98772c6282f5a75155a877
+  3.2.1--pyhdfd78af_0: 
+    sha256:460a048f4124890e561359dfb78f1a03518401780694c06470bbf18812e188a3
 tags:
   3.1.0--pyhdfd78af_0: 
     sha256:3188a2683abfab4e7d59b90668ac39fb148cf3bafa98772c6282f5a75155a877
+  3.2.1--pyhdfd78af_0: 
+    sha256:460a048f4124890e561359dfb78f1a03518401780694c06470bbf18812e188a3
 docker: quay.io/biocontainers/pycoqc-ng
 aliases:
   Bam_to_seq_summary: /usr/local/bin/Bam_to_seq_summary

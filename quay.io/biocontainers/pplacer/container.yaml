@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pplacer
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for pplacer
 latest:
-  1.1.alpha23--h01ede22_0: 
-    sha256:1b5d2c521cf8e18731dff227d375c43f1218727661ba2a8c9724eb9b6379d1c1
+  1.1.alpha23--h01ede22_1: 
+    sha256:9124badb25f4d10b77d124dc5bb0d217bfbc0407dc870f540a1ab205cd3678f4
 tags:
   1.1.alpha19--h9ee0642_2: 
     sha256:5ff394bb7863b160346f7ecc528ffe3b932250000d3f364d7a8caae1a724ae04
@@ -13,6 +13,8 @@ tags:
     sha256:788895c035a98c8adb17c07c5b2b9958165c9b7be8728f8e04fff75395a8458a
   1.1.alpha23--h01ede22_0: 
     sha256:1b5d2c521cf8e18731dff227d375c43f1218727661ba2a8c9724eb9b6379d1c1
+  1.1.alpha23--h01ede22_1: 
+    sha256:9124badb25f4d10b77d124dc5bb0d217bfbc0407dc870f540a1ab205cd3678f4
 docker: quay.io/biocontainers/pplacer
 aliases:
   pplacer: /usr/local/bin/pplacer

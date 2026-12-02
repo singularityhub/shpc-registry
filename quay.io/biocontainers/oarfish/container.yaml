@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/oarfish
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for oarfish
 latest:
-  0.11.0--hd727d2a_0: 
-    sha256:0ff66b782956b6c59d301a8b0ec60a944c173313367fd194e42564c9cfb75b92
+  0.13.0--hd727d2a_0: 
+    sha256:980c7b9d877ca1bf2ab7f160af4641ce24d0de2c55cbd9d82edc131d7e2a20fd
 tags:
   0.2.0--h4349ce8_0: 
     sha256:946f787788361fd60c6321a867d46742a656d1d5b2631789a511e171a7ada166
@@ -45,6 +45,10 @@ tags:
     sha256:35ff0b82ad8f5c250c2ebdb84ec1a9fb44a36e6294a62928b41d4a00f3b2d3b9
   0.11.0--hd727d2a_0: 
     sha256:0ff66b782956b6c59d301a8b0ec60a944c173313367fd194e42564c9cfb75b92
+  0.13.0--hd727d2a_0: 
+    sha256:980c7b9d877ca1bf2ab7f160af4641ce24d0de2c55cbd9d82edc131d7e2a20fd
+  0.12.1--hd727d2a_0: 
+    sha256:f3b6aa3578cb5119fd24c277baab97d43bbed25e880cd6478689bab3bc56ef75
 docker: quay.io/biocontainers/oarfish
 aliases:
   oarfish: /usr/local/bin/oarfish

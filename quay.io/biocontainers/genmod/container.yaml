@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/genmod
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for genmod
 latest:
-  3.12.0--pyh106432d_0: 
-    sha256:ecff4200abd4bed3965591dd995fc5257fd5bb3f45d33bb751f200389408125a
+  3.13.0--pyhdfd78af_0: 
+    sha256:68c43426354757acaa6186b384d73ffb5fe7d497e771858fc852b1be44136da6
 tags:
   3.7.4--pyh5e36f6f_0: 
     sha256:6be47a76892f05bcc2754a9c3d25ecda406e2a3b3ac6b4b7fd58ca14402d8ec9
@@ -27,6 +27,8 @@ tags:
     sha256:ecff4200abd4bed3965591dd995fc5257fd5bb3f45d33bb751f200389408125a
   3.11.0--pyh106432d_0: 
     sha256:32674a93061eb1fa5e86ba68e76d1c912aa7c4314f702064e6282511d38c065b
+  3.13.0--pyhdfd78af_0: 
+    sha256:68c43426354757acaa6186b384d73ffb5fe7d497e771858fc852b1be44136da6
 docker: quay.io/biocontainers/genmod
 aliases:
   genmod: /usr/local/bin/genmod

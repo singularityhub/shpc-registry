@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/mhctools
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for mhctools
 latest:
-  4.5.0--pyh106432d_0: 
-    sha256:f5dc593e52672dae4dc99598d250d3719be89f22a60b6597c2909586e35900e0
+  4.9.9--pyh106432d_0: 
+    sha256:1c4bc29c91f1a8924f1e875da519e07577f418632154770bc8fcf8d65e58bb31
 tags:
   3.31.5--pyh106432d_0: 
     sha256:017e2f1b37c1f3a19eb3386352a9a3713d3e15c039a70af6085a4fdb828a98b5
@@ -21,6 +21,8 @@ tags:
     sha256:0a509d2b152f600325c29254c895f489e3642372668c62e8b629d8a6fb873988
   3.48.1--pyh106432d_0: 
     sha256:c61445fd60af7be24bb75bb10602f1803eb1012e0db55e5b398b45b2fca1d01d
+  4.9.9--pyh106432d_0: 
+    sha256:1c4bc29c91f1a8924f1e875da519e07577f418632154770bc8fcf8d65e58bb31
 docker: quay.io/biocontainers/mhctools
 aliases:
   mhcflurry-calibrate-percentile-ranks: 

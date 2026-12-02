@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/unmux
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for unmux
 latest:
-  0.4.0--hec9b1f2_0: 
-    sha256:3753faef019785bc98bf0fad3d01f868e748a4e744cee29b6f0e9c3afbaea81c
+  0.13.0--h4a6155e_0: 
+    sha256:11de004f99bc8d513fd1d7354a5e8720190aee1ed844e0c0d4eb5017879e2601
 tags:
   0.2.0--hec9b1f2_0: 
     sha256:6e3d7c9a2f50e66e06652abf7074ab8525e5d92bb01c817ca86cc987cc2de680
@@ -11,6 +11,16 @@ tags:
     sha256:3753faef019785bc98bf0fad3d01f868e748a4e744cee29b6f0e9c3afbaea81c
   0.3.0--hec9b1f2_0: 
     sha256:6486d5294e5a9ba9fd49beeb326f188a2bfb26c8445111585bfc1ad6e64bcc1d
+  0.13.0--h4a6155e_0: 
+    sha256:11de004f99bc8d513fd1d7354a5e8720190aee1ed844e0c0d4eb5017879e2601
+  0.12.0--h4a6155e_0: 
+    sha256:45f5537b968be724356fbe94987117ac061796f17dccf5944169879078e4e1c4
+  0.11.0--h4a6155e_0: 
+    sha256:d063466cc4c9fa502d82585306b588d17000d8979e0cddd52b51e9947fb05cc4
+  0.10.0--h4a6155e_0: 
+    sha256:2647e039f74914e9f10fa57998aa5ee7e9493e02e7be4be819a8d385179b8aa4
+  0.9.0--h4a6155e_0: 
+    sha256:cecf846b69be0b43fa8fb1487522b229316215ce1dc800fc21fb7e5cebc9e3de
 docker: quay.io/biocontainers/unmux
 aliases:
   unmux: /usr/local/bin/unmux

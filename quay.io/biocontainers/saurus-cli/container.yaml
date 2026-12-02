@@ -2,11 +2,15 @@ url: https://biocontainers.pro/tools/saurus-cli
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for saurus-cli
 latest:
-  0.1.0--pyhdfd78af_0: 
-    sha256:742df33379ef85ab073ed4237f34e416474aa83920d44a86d9a3f5e93dfdbfa7
+  0.4.0--pyhdfd78af_0: 
+    sha256:995de50315dee130eb00bb7dd69ab4256017fd54fe461fa1e4138d849910a5ae
 tags:
   0.1.0--pyhdfd78af_0: 
     sha256:742df33379ef85ab073ed4237f34e416474aa83920d44a86d9a3f5e93dfdbfa7
+  0.4.0--pyhdfd78af_0: 
+    sha256:995de50315dee130eb00bb7dd69ab4256017fd54fe461fa1e4138d849910a5ae
+  0.2.0--pyhdfd78af_0: 
+    sha256:2b651d018bfc1588c1e72f4f759893463cadea54a7f0e948d38425e638256f24
 docker: quay.io/biocontainers/saurus-cli
 aliases:
   saurus: /usr/local/bin/saurus
