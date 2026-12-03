@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/ima3
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for ima3
 latest:
-  1.13--h503566f_2: 
-    sha256:9618792c956c2e1b19d0fae822c58d7aea9f3148e9557ddb2c7e8be763ae599a
+  1.14--h8471819_0: 
+    sha256:20815ff41fd3e43900a0464d87682077c56343afd09c24b3a2058215ea9a6013
 tags:
   1.12--h87f3376_1: 
     sha256:8907ffae4a6d529cfda3b6fc186425a8d71a739411cab3656f39f68c0669faa8
@@ -15,6 +15,8 @@ tags:
     sha256:3d9066c5f687087b10a2fd26c97d4281d48d75127d8be12af040cf0dedba5fc8
   1.13--h503566f_2: 
     sha256:9618792c956c2e1b19d0fae822c58d7aea9f3148e9557ddb2c7e8be763ae599a
+  1.14--h8471819_0: 
+    sha256:20815ff41fd3e43900a0464d87682077c56343afd09c24b3a2058215ea9a6013
 docker: quay.io/biocontainers/ima3
 aliases:
   IMa3: /usr/local/bin/IMa3

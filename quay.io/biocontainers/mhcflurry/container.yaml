@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/mhcflurry
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for mhcflurry
 latest:
-  2.3.16--pyhdfd78af_0: 
-    sha256:e60bcdc3d125c63ac1778c6d835cbddc1ba0666f1043a6b597b14faad4162746
+  2.3.30--pyhdfd78af_0: 
+    sha256:1b9c14f268ad18b03953564e2df00f395fd64d4d372b662c71b03af838e496ba
 tags:
   2.0.1--pyh864c0ab_0: 
     sha256:00f87fd3ce4d2c069d14c44822d6ef024dd55165a181cde57bbc96119ce4ee53
@@ -29,6 +29,8 @@ tags:
     sha256:d45184fa4cb3684900e90727d072d86b8c1beb2d2325af62510ff8cf3a4d494b
   2.3.16--pyhdfd78af_0: 
     sha256:e60bcdc3d125c63ac1778c6d835cbddc1ba0666f1043a6b597b14faad4162746
+  2.3.30--pyhdfd78af_0: 
+    sha256:1b9c14f268ad18b03953564e2df00f395fd64d4d372b662c71b03af838e496ba
 docker: quay.io/biocontainers/mhcflurry
 aliases:
   _mhcflurry-cluster-worker-entry-point: 

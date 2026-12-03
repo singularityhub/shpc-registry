@@ -2,11 +2,15 @@ url: https://biocontainers.pro/tools/cima
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for cima
 latest:
-  1.2.0--pyhdfd78af_0: 
-    sha256:27355260b845105a0b7d907b9050b4cb7370435d112f6a68540c79a11b9e7e51
+  1.4.1--pyhdfd78af_0: 
+    sha256:9f6494f4dbb53d57cb45b4060f0c1a64fc9cc47a7a6e44f0e255dd464907439c
 tags:
   1.2.0--pyhdfd78af_0: 
     sha256:27355260b845105a0b7d907b9050b4cb7370435d112f6a68540c79a11b9e7e51
+  1.4.1--pyhdfd78af_0: 
+    sha256:9f6494f4dbb53d57cb45b4060f0c1a64fc9cc47a7a6e44f0e255dd464907439c
+  1.3.0--pyhdfd78af_0: 
+    sha256:e87788d4a595a5a145429115c4cb0640516c53b8b2e26bf525deaf5b8dd72c91
 docker: quay.io/biocontainers/cima
 aliases:
   cyclopts: /usr/local/bin/cyclopts

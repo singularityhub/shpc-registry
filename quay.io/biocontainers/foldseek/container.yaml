@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/foldseek
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for foldseek
 latest:
-  10.941cd33--h5021889_1: 
-    sha256:1156a052f31b2afb85257c02e83a962f559c9752273fe1064ab735f90ac29d1a
+  11.b853a93--he833c27_0: 
+    sha256:621ee65ec11e3b8c51ded5cf092910e9709b44b1cfc43426ed2948faacaf3f7a
 tags:
   3.915ef7d--pl5321hf1761c0_1: 
     sha256:ad8a423b260403e5f95640f0d0e66e11ad36f566b1360dbb99f481f45f2a67c8
@@ -27,6 +27,8 @@ tags:
     sha256:a9ade9eacd4911cd13a0f4636d2ef70d5e5860d1707dc96f67dc5dffebcfaf64
   10.941cd33--h5021889_1: 
     sha256:1156a052f31b2afb85257c02e83a962f559c9752273fe1064ab735f90ac29d1a
+  11.b853a93--he833c27_0: 
+    sha256:621ee65ec11e3b8c51ded5cf092910e9709b44b1cfc43426ed2948faacaf3f7a
 docker: quay.io/biocontainers/foldseek
 aliases:
   aria2c: /usr/local/bin/aria2c

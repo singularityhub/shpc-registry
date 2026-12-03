@@ -2,11 +2,15 @@ url: https://biocontainers.pro/tools/cansnper2
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for cansnper2
 latest:
-  2.0.6--py_0: 
-    sha256:970881caf9bf51f6e6340a5d4a052b69a3c56ad20cafd7fdb74842099a074aa8
+  2.6.0--pyhdfd78af_0: 
+    sha256:a31a9fd3488028d072f062dac6a3ef15ec0f7fb4011ed4c44322cb3df76697fc
 tags:
   2.0.6--py_0: 
     sha256:970881caf9bf51f6e6340a5d4a052b69a3c56ad20cafd7fdb74842099a074aa8
+  2.6.0--pyhdfd78af_0: 
+    sha256:a31a9fd3488028d072f062dac6a3ef15ec0f7fb4011ed4c44322cb3df76697fc
+  2.4.0--pyhdfd78af_0: 
+    sha256:b28266712009454e2f650456d96dcd23e3a5561fbf63e4640fbfffeb99b96b06
 docker: quay.io/biocontainers/cansnper2
 aliases:
   CanSNPer2: /usr/local/bin/CanSNPer2

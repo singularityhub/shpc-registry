@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/hmftools-protect
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for hmftools-protect
 latest:
-  2.3--hdfd78af_0: 
-    sha256:92de287398729ff4d0a37f23b593554c1afbd02fefb1122b087ce188ad79f6b7
+  2.3--hdfd78af_1: 
+    sha256:e76e80e99527c2331bfd5158d267fc502dd9c5a28b83b608f39dd2390917b566
 tags:
   2.3--hdfd78af_0: 
     sha256:92de287398729ff4d0a37f23b593554c1afbd02fefb1122b087ce188ad79f6b7
+  2.3--hdfd78af_1: 
+    sha256:e76e80e99527c2331bfd5158d267fc502dd9c5a28b83b608f39dd2390917b566
 docker: quay.io/biocontainers/hmftools-protect
 aliases:
   protect: /usr/local/bin/protect

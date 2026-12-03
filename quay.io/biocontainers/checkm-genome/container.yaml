@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/checkm-genome
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for checkm-genome
 latest:
-  1.2.5--pyhdfd78af_1: 
-    sha256:62eb217c27ed5bcce964c680b5d1daf2786ac76248c1de1b36006e964992c62a
+  1.4.0--pyhdfd78af_0: 
+    sha256:e28185309c16cb4241fea2c6111ea1ed0460600855ca8b1ea9ec6ed0432f3159
 tags:
   1.2.1--pyhdfd78af_0: 
     sha256:17878d360b193a74c71b35a0f3d1dd979c833d6e49e67eb9c2d7001f4b6d3eeb
@@ -23,6 +23,12 @@ tags:
     sha256:0ced15b861f19aea8527c3d7248f53d7dfe469592514bcb59efafde2643c3a69
   1.2.5--pyhdfd78af_1: 
     sha256:62eb217c27ed5bcce964c680b5d1daf2786ac76248c1de1b36006e964992c62a
+  1.4.0--pyhdfd78af_0: 
+    sha256:e28185309c16cb4241fea2c6111ea1ed0460600855ca8b1ea9ec6ed0432f3159
+  1.3.2--pyhdfd78af_0: 
+    sha256:7f8ee67cdc96867e80a100aa06d4bb65274c09b0d52c13fccdc713e21f769150
+  1.2.10--pyhdfd78af_0: 
+    sha256:097305b3cf203624bdcac7792dda579e21540d40c982a2d2a405a8f139cb2048
 docker: quay.io/biocontainers/checkm-genome
 aliases:
   checkm: /usr/local/bin/checkm

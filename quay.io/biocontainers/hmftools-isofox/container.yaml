@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/hmftools-isofox
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for hmftools-isofox
 latest:
-  2.0.1--hdfd78af_0: 
-    sha256:4610e64f2aeeb677168c0f7ff32fd0e83daa1dd360a4200d5d4db62ec2c384a1
+  2.0.1--hdfd78af_1: 
+    sha256:e5ecec65d8f679a5aeeb7b13f7a263efe6a05a5126584e206b0c962eb242d70b
 tags:
   1.5--hdfd78af_0: 
     sha256:5d334f293ec92ff5472ee183df50b5bea22289fe2867baad9785af9229ebb6bf
@@ -17,6 +17,8 @@ tags:
     sha256:ae6222ae143442d4f361d4e22370933cfa81161132232ea3c072a4681cf6490b
   2.0.1--hdfd78af_0: 
     sha256:4610e64f2aeeb677168c0f7ff32fd0e83daa1dd360a4200d5d4db62ec2c384a1
+  2.0.1--hdfd78af_1: 
+    sha256:e5ecec65d8f679a5aeeb7b13f7a263efe6a05a5126584e206b0c962eb242d70b
 docker: quay.io/biocontainers/hmftools-isofox
 aliases:
   isofox: /usr/local/bin/isofox

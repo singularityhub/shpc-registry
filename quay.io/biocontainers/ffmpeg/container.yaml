@@ -2,10 +2,11 @@ url: https://biocontainers.pro/tools/ffmpeg
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for ffmpeg
 latest:
-  9.0.2: sha256:bfb059ff5ef474007cbe5c88e5aa9610722498aef30e377f2e89ba1e06c5c0b0
+  9.1.0: sha256:2ee5f0cfbc3d70cb1647c8b9aee546a36c587ff28f294237775df1dab5b102c6
 tags:
   7.1.1: sha256:736bb0f82f30eaffcea3baafcbf742f8dc37a23b1a8292fffa9703e52b03a654
   9.0.2: sha256:bfb059ff5ef474007cbe5c88e5aa9610722498aef30e377f2e89ba1e06c5c0b0
+  9.1.0: sha256:2ee5f0cfbc3d70cb1647c8b9aee546a36c587ff28f294237775df1dab5b102c6
 docker: quay.io/biocontainers/ffmpeg
 aliases:
   cllayerinfo: /usr/local/bin/cllayerinfo

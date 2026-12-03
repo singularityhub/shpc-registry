@@ -4,11 +4,11 @@ maintainer: '@HasseJohansen'
 description: Jupyter Julia Notebook from 
   https://github.com/jupyter/docker-stacks
 latest:
-  '2026-11-02': 
-    sha256:12e645ca26f7037bcab7629e7b3fa912a477faae6e38a143414d36756584b349
+  '2026-12-03': 
+    sha256:1a6848156a67aec872c90a5ba008bc2d5be77d9a84703e0027cb3d9a7c609ab3
 tags:
   latest: 
-    sha256:12e645ca26f7037bcab7629e7b3fa912a477faae6e38a143414d36756584b349
+    sha256:1a6848156a67aec872c90a5ba008bc2d5be77d9a84703e0027cb3d9a7c609ab3
   '2025-05-30': 
     sha256:9792324e1f10544aa7c56b79852129f131a09e86ce40cd64d7bcf63dc6e588ee
   '2025-06-30': 
@@ -75,6 +75,14 @@ tags:
     sha256:12e645ca26f7037bcab7629e7b3fa912a477faae6e38a143414d36756584b349
   '2026-10-28': 
     sha256:a27e76feec1a48bc9626073299d8f0fd4ec43e808f33a933f8f23c112fa28582
+  '2026-12-03': 
+    sha256:1a6848156a67aec872c90a5ba008bc2d5be77d9a84703e0027cb3d9a7c609ab3
+  '2026-11-30': 
+    sha256:730336737c4d7b574030603ad038424a3f05c7699e869eb645594a64e3fe08f2
+  '2026-10-26': 
+    sha256:dd764cf1f3de688415c09cd1bc16a0afa687dbeb7b7f4972e33bf915fcab7866
+  '2026-09-18': 
+    sha256:232c955b5cd0f932da1eea8b4cb81dc99557eb6a86f65091f493bf28a02f6342
 aliases:
 - name: run-notebook
   command: jupyter notebook --no-browser --port=$(shuf -i 2000-65000 -n 1) --ip 

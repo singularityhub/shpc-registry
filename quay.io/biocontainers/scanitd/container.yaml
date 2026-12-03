@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/scanitd
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for scanitd
 latest:
-  0.9.2--pyhdfd78af_0: 
-    sha256:9b97e0e0751caa522d3281ff13d7665ae380b8597292c4f9a044fc7327f1dfdb
+  0.9.3--py311hc303176_0: 
+    sha256:1dfe6333e2abaaedf14e8027229a8d4b0cd970bb97219a003da5d1e6832bb1dd
 tags:
   0.9.2--pyhdfd78af_0: 
     sha256:9b97e0e0751caa522d3281ff13d7665ae380b8597292c4f9a044fc7327f1dfdb
+  0.9.3--py311hc303176_0: 
+    sha256:1dfe6333e2abaaedf14e8027229a8d4b0cd970bb97219a003da5d1e6832bb1dd
 docker: quay.io/biocontainers/scanitd
 aliases:
   scanitd: /usr/local/bin/scanitd

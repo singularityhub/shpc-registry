@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/gromacs_mddb
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for gromacs_mddb
 latest:
-  2025.3--he1b2d42_4: 
-    sha256:d12a68f593a755f0db3bd7b59fadcfe1fb53f40e742edf28ee742ac9a2e86c61
+  2025.3--he1b2d42_6: 
+    sha256:2889e6e6121e48fc6855f240a01a2e69a169e4bee78329fae40229c13e01a4a9
 tags:
   2025.3--h61c8354_0: 
     sha256:dd344b45b49e5ef7d65d2e4f84ce5605c61a9e748515f71533ee7b9c6421e097
@@ -13,6 +13,8 @@ tags:
     sha256:f3368e1593414dd434b5e713c8d71d9bb6e21fd20e7116bde43f1949ffe578aa
   2025.3--he1b2d42_4: 
     sha256:d12a68f593a755f0db3bd7b59fadcfe1fb53f40e742edf28ee742ac9a2e86c61
+  2025.3--he1b2d42_6: 
+    sha256:2889e6e6121e48fc6855f240a01a2e69a169e4bee78329fae40229c13e01a4a9
 docker: quay.io/biocontainers/gromacs_mddb
 aliases:
   GMXRC: /usr/local/bin/GMXRC

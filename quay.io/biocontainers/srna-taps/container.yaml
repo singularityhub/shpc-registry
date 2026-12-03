@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/srna-taps
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for srna-taps
 latest:
-  0.2.2--pyhdfd78af_0: 
-    sha256:3c0ab84290c4647f3dc6fc3a244d8a688ffcf858bcc641d913f13fcf1ecb79ea
+  1.0.0--pyhdfd78af_0: 
+    sha256:b09bb22677ff610bfc552fb6745bc42513d2915d7262400741cddc9c1d212f8e
 tags:
   0.2.2--pyhdfd78af_0: 
     sha256:3c0ab84290c4647f3dc6fc3a244d8a688ffcf858bcc641d913f13fcf1ecb79ea
+  1.0.0--pyhdfd78af_0: 
+    sha256:b09bb22677ff610bfc552fb6745bc42513d2915d7262400741cddc9c1d212f8e
 docker: quay.io/biocontainers/srna-taps
 aliases:
   fc-genconf: /usr/local/bin/fc-genconf

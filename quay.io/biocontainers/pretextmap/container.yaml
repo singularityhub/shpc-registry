@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pretextmap
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for pretextmap
 latest:
-  0.2.4--hd63eeec_0: 
-    sha256:dbd17e1dc503dc74e288a2a80f31b72494e7fd2ef7f46e867e2420f154392ae4
+  1.1.0--hc52dbad_0: 
+    sha256:dd2b03a5a1d6881f881b813ff1602cf4df31c24aaadc132ed0720ef7259484fd
 tags:
   0.1.9--h9f5acd7_1: 
     sha256:2ea29e078166daa95ea28d500cd2df46eec77cebc9d100ed986f797e3a282ae1
@@ -15,6 +15,8 @@ tags:
     sha256:93a9108f2cb31f617e8043b2ca2fe3574d5ee72cfb869277df4fe6c1adf55b56
   0.2.4--hd63eeec_0: 
     sha256:dbd17e1dc503dc74e288a2a80f31b72494e7fd2ef7f46e867e2420f154392ae4
+  1.1.0--hc52dbad_0: 
+    sha256:dd2b03a5a1d6881f881b813ff1602cf4df31c24aaadc132ed0720ef7259484fd
 docker: quay.io/biocontainers/pretextmap
 aliases:
   PretextMap: /usr/local/bin/PretextMap

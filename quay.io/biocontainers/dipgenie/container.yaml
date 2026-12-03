@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/dipgenie
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for dipgenie
 latest:
-  1.0--h3be2455_0: 
-    sha256:0e8e4553113a246531e2857f3ee5b4841ad2baa1f612c4cea7eb6a7c63a82b57
+  2.0--h97e6615_0: 
+    sha256:6da8271884aae316f9603d4f6d69499955b40106ea96e159290eaa132da39ce2
 tags:
   1.0--h3be2455_0: 
     sha256:0e8e4553113a246531e2857f3ee5b4841ad2baa1f612c4cea7eb6a7c63a82b57
+  2.0--h97e6615_0: 
+    sha256:6da8271884aae316f9603d4f6d69499955b40106ea96e159290eaa132da39ce2
 docker: quay.io/biocontainers/dipgenie
 aliases:
   DipGenie: /usr/local/bin/DipGenie

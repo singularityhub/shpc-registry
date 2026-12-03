@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/phu
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for phu
 latest:
-  0.8.0--pyhdfd78af_0: 
-    sha256:e6a6035821c9f9174337ebf9b131f98b2799086b3dbd5d51dd71fc9a4ef8d642
+  0.10.0--pyhdfd78af_0: 
+    sha256:baef9721c1b99000ce9801db1c16991a477d905c30518b9d8e6769463ad6b318
 tags:
   0.2.1--pyhdfd78af_0: 
     sha256:f8e0139d507e2b5968b093b3b2d5ed93095bd84f294eb19c43f95929e21c0aa1
@@ -19,6 +19,10 @@ tags:
     sha256:b12a843ab16e4ebe13a043da66d7ce708bafd9b267081b4387f0ccd58fecf1ab
   0.8.0--pyhdfd78af_0: 
     sha256:e6a6035821c9f9174337ebf9b131f98b2799086b3dbd5d51dd71fc9a4ef8d642
+  0.10.0--pyhdfd78af_0: 
+    sha256:baef9721c1b99000ce9801db1c16991a477d905c30518b9d8e6769463ad6b318
+  0.9.0--pyhdfd78af_0: 
+    sha256:b8976af2e4e60c5059084ddc277cc09e3f91894433511c6ec5f464c96d83a6b4
 docker: quay.io/biocontainers/phu
 aliases:
   dmypy: /usr/local/bin/dmypy
