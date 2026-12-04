@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/openmg
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for openmg
 latest:
-  0.1--hdfd78af_4: 
-    sha256:d10e23ea6730149b1abc132351dd5d8dc2cac4c9edc52566665c27c1a1b7f4c2
+  0.1--hdfd78af_5: 
+    sha256:80eff6e6244931412724be4637cbc71096a7ede772828e4ce84c159eedd1ffce
 tags:
   0.1--hdfd78af_4: 
     sha256:d10e23ea6730149b1abc132351dd5d8dc2cac4c9edc52566665c27c1a1b7f4c2
+  0.1--hdfd78af_5: 
+    sha256:80eff6e6244931412724be4637cbc71096a7ede772828e4ce84c159eedd1ffce
 docker: quay.io/biocontainers/openmg
 aliases:
   apt: /usr/local/bin/apt

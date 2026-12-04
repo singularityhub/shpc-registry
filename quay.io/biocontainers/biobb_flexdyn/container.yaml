@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/biobb_flexdyn
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for biobb_flexdyn
 latest:
-  5.3.0--py311h362c646_0: 
-    sha256:3eedf7d72bb498367c925778d16dfa8aad8d325da760c492cd34b98151fe5410
+  5.4.0--py311h362c646_0: 
+    sha256:80bb4ce27fa9387bd2e90c8bbd772b32dc1254fcf110f728e8e5f550c5f45fa2
 tags:
   3.9.0--pyhdfd78af_1: 
     sha256:bbbde590c430ece6699d465f7ebd67a3e9f3999f5a5d1921cdb3684d65d78891
@@ -23,6 +23,8 @@ tags:
     sha256:e6cd2042d4f04c785f0cf4126470e34629b84acda30478926119a3acbff7e189
   5.3.0--py311h362c646_0: 
     sha256:3eedf7d72bb498367c925778d16dfa8aad8d325da760c492cd34b98151fe5410
+  5.4.0--py311h362c646_0: 
+    sha256:80bb4ce27fa9387bd2e90c8bbd772b32dc1254fcf110f728e8e5f550c5f45fa2
 docker: quay.io/biocontainers/biobb_flexdyn
 aliases:
   NOLB: /usr/local/bin/NOLB

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/binette
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for binette
 latest:
-  1.2.1--pyh106432d_1: 
-    sha256:16ac36e6f9b4c9fc13e797fb8850ce2833c25023b6f3b603aaf6b3f8862150d4
+  1.4.1--pyhdfd78af_0: 
+    sha256:ac217d0af80d5ac468fba08c2048b611bbdb40d92a7228a64ba36144f32d42bc
 tags:
   0.1.6--pyh7cba7a3_0: 
     sha256:ba990894d2cc6179191e635c459a3cf5c01b178bdbe2f7acd184c8211791073b
@@ -27,6 +27,10 @@ tags:
     sha256:71bfb9a913f006f4eb838eca416f5d6f82706b5ef7c0d2ed34040fb702c5a960
   1.2.1--pyh106432d_1: 
     sha256:16ac36e6f9b4c9fc13e797fb8850ce2833c25023b6f3b603aaf6b3f8862150d4
+  1.4.1--pyhdfd78af_0: 
+    sha256:ac217d0af80d5ac468fba08c2048b611bbdb40d92a7228a64ba36144f32d42bc
+  1.3.0--pyhdfd78af_0: 
+    sha256:12ef0495216cc329107f7724e24602f6acbb170d7ee93bc743caf7c542d9497d
 docker: quay.io/biocontainers/binette
 aliases:
   binette: /usr/local/bin/binette

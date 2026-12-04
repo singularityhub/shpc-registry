@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/humann
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for humann
 latest:
-  3.9--py312hdfd78af_0: 
-    sha256:5d4ad5983b133477b1738c0cc3505f60245836c3790db39361fa7a2c0fa84abf
+  3.9--py312hdfd78af_2: 
+    sha256:39dc6ef35a09c3d42c78a7d0730ad61f175685fbade71ebd4537017ed0221de0
 tags:
   3.6--pyh7cba7a3_0: 
     sha256:7b9093898aa115471daf054d4baf0aa4ab4d1af39d077812f7445d5b3fd766f0
@@ -19,4 +19,6 @@ tags:
     sha256:a8338668a9e62e8cbddb6d70ed4aaea939d5e7aea2cf479cdb208bbf40452fad
   3.9--py312hdfd78af_0: 
     sha256:5d4ad5983b133477b1738c0cc3505f60245836c3790db39361fa7a2c0fa84abf
+  3.9--py312hdfd78af_2: 
+    sha256:39dc6ef35a09c3d42c78a7d0730ad61f175685fbade71ebd4537017ed0221de0
 docker: quay.io/biocontainers/humann

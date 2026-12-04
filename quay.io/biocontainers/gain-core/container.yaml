@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/gain-core
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for gain-core
 latest:
-  2026.10.2--pyhdfd78af_0: 
-    sha256:7ffc38d8d34bceab52c5fa2d67d2c6ddfc2fa6ca0a83dc417c82b71ff0382016
+  2026.11.2--pyhdfd78af_0: 
+    sha256:9e9c85c8fcbfa8ea6534962ed943083651ecaebc89a5409d103ff4128b1ecafd
 tags:
   2026.10.2--pyhdfd78af_0: 
     sha256:7ffc38d8d34bceab52c5fa2d67d2c6ddfc2fa6ca0a83dc417c82b71ff0382016
+  2026.11.2--pyhdfd78af_0: 
+    sha256:9e9c85c8fcbfa8ea6534962ed943083651ecaebc89a5409d103ff4128b1ecafd
 docker: quay.io/biocontainers/gain-core
 aliases:
   annotate_doc: /usr/local/bin/annotate_doc

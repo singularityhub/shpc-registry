@@ -2,11 +2,15 @@ url: https://biocontainers.pro/tools/fastvep
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for fastvep
 latest:
-  0.4.0--hfa8f182_0: 
-    sha256:d311a0af937431da7bc3aab3c2068c888fc73b43832b2b3cfc44df0b82a9be5a
+  0.6.2--hfa8f182_0: 
+    sha256:799069f3db14115aa3cb574bde86678c7cd0907340e8e10e20692d8c81a9a95b
 tags:
   0.4.0--hfa8f182_0: 
     sha256:d311a0af937431da7bc3aab3c2068c888fc73b43832b2b3cfc44df0b82a9be5a
+  0.6.2--hfa8f182_0: 
+    sha256:799069f3db14115aa3cb574bde86678c7cd0907340e8e10e20692d8c81a9a95b
+  0.5.0--hfa8f182_0: 
+    sha256:fb0f796cc67f9322a9eb56e2c2b14ebe517ff8be7152932a3c758216dac0c6ba
 docker: quay.io/biocontainers/fastvep
 aliases:
   fastvep: /usr/local/bin/fastvep

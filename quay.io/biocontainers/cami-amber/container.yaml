@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/cami-amber
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for cami-amber
 latest:
-  2.0.7--pyhdfd78af_0: 
-    sha256:389eb9638732691b33668a94ec2cdfa402d3b23adfd45663598a3bc8212e654e
+  2.0.8--pyhdfd78af_0: 
+    sha256:79d5ad9e9b01a4b6766d765d91aa398c9a063002c78c2fdbba2d7d020e3fbc83
 tags:
   2.0.3--pyhdfd78af_0: 
     sha256:6a8dd7db0c43e57440bc1c0ced91a7f74ae25605150709de0fb5b173dc36e9bf
@@ -15,6 +15,8 @@ tags:
     sha256:1179efbe356075864749d648913d13d48340fe77730631f6dc710d6c985f2d51
   2.0.7--pyhdfd78af_0: 
     sha256:389eb9638732691b33668a94ec2cdfa402d3b23adfd45663598a3bc8212e654e
+  2.0.8--pyhdfd78af_0: 
+    sha256:79d5ad9e9b01a4b6766d765d91aa398c9a063002c78c2fdbba2d7d020e3fbc83
 docker: quay.io/biocontainers/cami-amber
 aliases:
   amber.py: /usr/local/bin/amber.py

@@ -4,13 +4,13 @@ maintainer: '@sarahbeecroft'
 description: The AWS Command Line Interface (AWS CLI) is a unified tool to 
   manage your AWS services.
 latest:
-  amd64: sha256:49609865f0e326f6c22e4e6e4c6b9a3d6638b6faaa1d71bda1ac089aa493ccfb
+  amd64: sha256:813c68e150058b22d7b0321a64011dc9a14a70f971c753158b848943f5e4d39a
 tags:
   2.13.0: 
     sha256:7590866b360c488028f018e120da4394c799de08a8d8c1b09570cf720867bed5
   2.12.7: 
     sha256:93c39fb5fcf7b8269a7f1e3ee342f446f4c463abdbe924c79f4de2f959a03b3b
-  amd64: sha256:49609865f0e326f6c22e4e6e4c6b9a3d6638b6faaa1d71bda1ac089aa493ccfb
+  amd64: sha256:813c68e150058b22d7b0321a64011dc9a14a70f971c753158b848943f5e4d39a
   2.13.15: 
     sha256:ac2c7d3827a8fef1024357ada9c6ccd8d0ce098a85cffd6803a52bb8cb4842ed
   2.13.24: 
@@ -129,6 +129,14 @@ tags:
     sha256:bdb0dd07c54dfc7fe6526387dcf23eaab269875a20d647ae4de8196ea04d6bd4
   2.37.13: 
     sha256:d32864c20087d486f5988c3e70817d67a73f584a47535cada9ad97e0ea1e5196
+  2.43.2: 
+    sha256:a78e90514d530c381797ce712a684c3213a0ef12b984837891041aa35766fd49
+  2.42.7: 
+    sha256:ada60c30ec4b9883051944b5bdc75a4cf3f7efd848b5e106a70bb4bdef373aa0
+  2.41.2: 
+    sha256:7a77ccb39e3272191adbf905c50db8c127db88fd79454911a41a6b1c0e419e9b
+  2.40.4: 
+    sha256:eaf444b45380050f920ab07492754aa76223dd90234e51c1f92c2e9391b5ee6b
 aliases:
   aws: /usr/local/aws-cli/v2/current/bin/aws
   aws_completer: /usr/local/aws-cli/v2/current/bin/aws_completer

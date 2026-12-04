@@ -2,11 +2,15 @@ url: https://biocontainers.pro/tools/factorforge-cds
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for factorforge-cds
 latest:
-  3.5.11--pyhdfd78af_0: 
-    sha256:0a2c78277146aa42edc1bcf6c6b143d259dbdcb5b5db6e73478c50864c1e3cea
+  3.6.8--pyhdfd78af_0: 
+    sha256:8cc153b770bed8e5797f1af6d80c8a92d208f2ee756005be98c0cff07dd87fab
 tags:
   3.5.11--pyhdfd78af_0: 
     sha256:0a2c78277146aa42edc1bcf6c6b143d259dbdcb5b5db6e73478c50864c1e3cea
+  3.6.8--pyhdfd78af_0: 
+    sha256:8cc153b770bed8e5797f1af6d80c8a92d208f2ee756005be98c0cff07dd87fab
+  3.5.12--pyhdfd78af_0: 
+    sha256:1ef7c46d2b81d27f9bf4414598e917b65671926bb04c94ed4f4f81eea782dc1e
 docker: quay.io/biocontainers/factorforge-cds
 aliases:
   factorforge: /usr/local/bin/factorforge

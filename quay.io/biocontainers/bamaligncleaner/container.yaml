@@ -2,13 +2,15 @@ url: https://biocontainers.pro/tools/bamaligncleaner
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for bamaligncleaner
 latest:
-  0.3--pyhdfd78af_0: 
-    sha256:f23d870411e92a2aea601bd413fcc60d064156c09dfd2f124d26cbc231b15996
+  0.4--pyhdfd78af_0: 
+    sha256:47cde92ae7c6e15f7eef246e8ffc1d560126c9ac9e42d76f1ab55e1f13a609bd
 tags:
   0.2.2--pyhdfd78af_0: 
     sha256:b57e7dcb85672b67b721267cd8fb2198cb70db67d97d9522b574cb28bc5e9c87
   0.3--pyhdfd78af_0: 
     sha256:f23d870411e92a2aea601bd413fcc60d064156c09dfd2f124d26cbc231b15996
+  0.4--pyhdfd78af_0: 
+    sha256:47cde92ae7c6e15f7eef246e8ffc1d560126c9ac9e42d76f1ab55e1f13a609bd
 docker: quay.io/biocontainers/bamaligncleaner
 aliases:
   bamAlignCleaner: /usr/local/bin/bamAlignCleaner

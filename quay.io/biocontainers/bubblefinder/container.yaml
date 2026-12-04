@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/bubblefinder
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for bubblefinder
 latest:
-  1.0.5--h8f51604_0: 
-    sha256:bb1e8310cf6115758a2c85de93610f747be6cb34c058381e5ed58db9db8a4409
+  1.1.0--h8f51604_0: 
+    sha256:2aaf6c554d06e977db10ccd51439fb6c6972840451ff87e8076cf61b5706fc9a
 tags:
   1.0.3--h503566f_0: 
     sha256:3bafccf2c2c3b7b667bf56105b6323058fbd5da9969fa31e33e8c7ec934c9487
@@ -11,6 +11,8 @@ tags:
     sha256:68b3fb3ebe3ff40dd8f98e9f81a79d1d2731f77f50c7c9280a6006950224f30f
   1.0.5--h8f51604_0: 
     sha256:bb1e8310cf6115758a2c85de93610f747be6cb34c058381e5ed58db9db8a4409
+  1.1.0--h8f51604_0: 
+    sha256:2aaf6c554d06e977db10ccd51439fb6c6972840451ff87e8076cf61b5706fc9a
 docker: quay.io/biocontainers/bubblefinder
 aliases:
   BubbleFinder: /usr/local/bin/BubbleFinder

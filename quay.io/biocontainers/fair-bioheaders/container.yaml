@@ -2,13 +2,23 @@ url: https://biocontainers.pro/tools/fair-bioheaders
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for fair-bioheaders
 latest:
-  0.8.6--pyhdfd78af_0: 
-    sha256:9d774ad79601ffd25c423d9efb6da3e24a16e3bf8124d112fe5887c7c27d02bb
+  0.14.0--pyhdfd78af_0: 
+    sha256:b8418da6761455133dabdb36ef9b490cc1d6daa9b6eb58dbaff059608d75efcd
 tags:
   0.5.0--pyhdfd78af_0: 
     sha256:c0ad46ee4496801b584430a04cb6db5e73d1ee0ae1b9134f04bfef87185ef0d4
   0.8.6--pyhdfd78af_0: 
     sha256:9d774ad79601ffd25c423d9efb6da3e24a16e3bf8124d112fe5887c7c27d02bb
+  0.14.0--pyhdfd78af_0: 
+    sha256:b8418da6761455133dabdb36ef9b490cc1d6daa9b6eb58dbaff059608d75efcd
+  0.13.1--pyhdfd78af_0: 
+    sha256:6e4b46819bac1350c49d5f9ba64a08a00df37a4b034f4ed543687226d50edd37
+  0.12.0--pyhdfd78af_0: 
+    sha256:96040ea901162dd6cfdb8c81321545d106614b601bbed0b439c09978c986c6d8
+  0.11.0--pyhdfd78af_0: 
+    sha256:adc3751ae4891ba6c4212dc6513d779dea032795c01f3ddc003678af3500a0f5
+  0.9.0--pyhdfd78af_0: 
+    sha256:1500791b933f771e80b93fc5ed04fd509e0b680a5c71b19d145772a499675cd5
 docker: quay.io/biocontainers/fair-bioheaders
 aliases:
   bioheaders: /usr/local/bin/bioheaders

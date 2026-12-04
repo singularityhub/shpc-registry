@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/icount-mini
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for icount-mini
 latest:
-  4.0.1--pyh106432d_0: 
-    sha256:88c66e57a7bf69eda06c1f84632f29a9bff45f7250863f7452eebd8eedadff0c
+  4.0.2--pyh106432d_0: 
+    sha256:b35534de59e3d4acc11465955f54c8985d5ac6f25533b3d77866e01d27178754
 tags:
   2.0.3--pyh5e36f6f_0: 
     sha256:9071849890d4ccaa35100215d3060529764919953267d47eeeec1234bd3e6da2
@@ -13,6 +13,8 @@ tags:
     sha256:306ce23a876189a4514d93ab85a9e46b67e8b468077a54c33046e33ffa393f03
   4.0.1--pyh106432d_0: 
     sha256:88c66e57a7bf69eda06c1f84632f29a9bff45f7250863f7452eebd8eedadff0c
+  4.0.2--pyh106432d_0: 
+    sha256:b35534de59e3d4acc11465955f54c8985d5ac6f25533b3d77866e01d27178754
 docker: quay.io/biocontainers/icount-mini
 aliases:
   iCount-Mini: /usr/local/bin/iCount-Mini

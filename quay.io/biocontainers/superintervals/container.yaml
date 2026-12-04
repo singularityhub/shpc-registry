@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/superintervals
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for superintervals
 latest:
-  1.0.3--py311h9a48388_0: 
-    sha256:c6c3cc08d882e4db7ce1a391a47f55767b50021eca7e99e6c23d7d29198c1af7
+  1.0.3--py314h2a64c2a_1: 
+    sha256:4655073562ff0ebdd6095c7a157f012af45bd10d244c45d5ce30e6bb81169075
 tags:
   0.2.5--py310h8ea774a_0: 
     sha256:f13ebd829255882055f089b3e40e13385e2ecac28f5c45dfef809dcbaf56d02a
@@ -25,6 +25,8 @@ tags:
     sha256:ccfdeaa11500763e19284b4e47a11ca56a13477af260cfca21b0f56e1acb1fc2
   1.0.3--py311h9a48388_0: 
     sha256:c6c3cc08d882e4db7ce1a391a47f55767b50021eca7e99e6c23d7d29198c1af7
+  1.0.3--py314h2a64c2a_1: 
+    sha256:4655073562ff0ebdd6095c7a157f012af45bd10d244c45d5ce30e6bb81169075
 docker: quay.io/biocontainers/superintervals
 aliases:
   cygdb: /usr/local/bin/cygdb
