@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/bismark
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for bismark
 latest:
-  3.1.0--hfa8f182_0: 
-    sha256:86d39c42efab92a444949bc3a738e609b4787c1aad4285cfbceb2b54ed431e1b
+  3.6.0--hfa8f182_0: 
+    sha256:0a70d33823f0d2a878d8c14ef9f9bbfe2e32f23992a4fc7f8b533029325eb59d
 tags:
   0.23.1--hdfd78af_0: 
     sha256:b8decd607c6fab8856545bbffbd19e8f2483a3962c829b213c52d16a738a3d59
@@ -19,6 +19,16 @@ tags:
     sha256:86d39c42efab92a444949bc3a738e609b4787c1aad4285cfbceb2b54ed431e1b
   3.0.0--hfa8f182_0: 
     sha256:92131031404b6a5d88a6de40bdb8c9f39f5a756efbc72fa9fc1e66038e0c7d0b
+  3.6.0--hfa8f182_0: 
+    sha256:0a70d33823f0d2a878d8c14ef9f9bbfe2e32f23992a4fc7f8b533029325eb59d
+  3.5.0--hfa8f182_0: 
+    sha256:0ceb6d35519ca5677db0238abd201df495ab7207167db05eb6644c20623df013
+  3.4.0--hfa8f182_0: 
+    sha256:3776152cf14b862436c20aaf46191b984caa44cd6fa5b354ea66cd41290abe1f
+  3.3.0--hfa8f182_0: 
+    sha256:ba6c5ed27ebc7b632a792646b96e28b4ba2626324893854807b9a180a857e6cd
+  3.2.0--hfa8f182_0: 
+    sha256:d9c9342b5eedf5ece2c92e9145091bc48f896993fccc995401f861a0ad8825e6
 docker: quay.io/biocontainers/bismark
 aliases:
   Bismark_alignment_modes.pdf: /usr/local/bin/Bismark_alignment_modes.pdf

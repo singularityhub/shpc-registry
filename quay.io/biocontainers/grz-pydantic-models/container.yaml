@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/grz-pydantic-models
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for grz-pydantic-models
 latest:
-  4.1.1--pyhdfd78af_0: 
-    sha256:412ec7186e798a8640821bacd03ba895249fc3573e623616c84f03d1b33f8af4
+  4.2.0--pyhdfd78af_0: 
+    sha256:8d667e2595c8eee8f600127954518d2d8ba872c89aa6851c1de12270767223ce
 tags:
   1.2.1--pyhdfd78af_0: 
     sha256:abbfad8a96a77ca3acc6ddf73afb7f95d5629e8861168b9857d8da9cacd8c05d
@@ -43,6 +43,8 @@ tags:
     sha256:157ff80492bc12066427d762fad6070fdccb6758666b0ffa6e773b02918c5a00
   4.1.1--pyhdfd78af_0: 
     sha256:412ec7186e798a8640821bacd03ba895249fc3573e623616c84f03d1b33f8af4
+  4.2.0--pyhdfd78af_0: 
+    sha256:8d667e2595c8eee8f600127954518d2d8ba872c89aa6851c1de12270767223ce
 docker: quay.io/biocontainers/grz-pydantic-models
 aliases:
   idle3.13: /usr/local/bin/idle3.13

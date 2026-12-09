@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/jcast
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for jcast
 latest:
-  0.3.5--pyhdfd78af_0: 
-    sha256:156feea982fbb615a4e8faf42f7a679e77db75fdfced049083ef718b20899514
+  0.4.0--pyhdfd78af_0: 
+    sha256:0dc2e8445fc7c2a7e352cc4660ea33d554dd507a1f7059e679818a7bce826488
 tags:
   0.3.5--pyhdfd78af_0: 
     sha256:156feea982fbb615a4e8faf42f7a679e77db75fdfced049083ef718b20899514
+  0.4.0--pyhdfd78af_0: 
+    sha256:0dc2e8445fc7c2a7e352cc4660ea33d554dd507a1f7059e679818a7bce826488
 docker: quay.io/biocontainers/jcast
 aliases:
   jcast: /usr/local/bin/jcast

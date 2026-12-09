@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pytabix
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for pytabix
 latest:
-  0.1--py311hc84137b_7: 
-    sha256:c123564f81a0c0bdb75318c975c6b758fbfc2e8087c7ac015527a882f3195494
+  0.1--py313h8c60b39_8: 
+    sha256:0f8629c811144e0ddf54e5add55fa48667fe05441bbc40b3e74c408209efa07a
 tags:
   0.1--py39h2add14b_2: 
     sha256:b46165a98b4361dc4834539b3e98899be7eb5db8df8969ab590c8ca07a86f36c
@@ -17,6 +17,8 @@ tags:
     sha256:02c2a074fec1e2d924189069ef8bd2f7977109c0229753c68ee0c4c02d787b3c
   0.1--py311hc84137b_7: 
     sha256:c123564f81a0c0bdb75318c975c6b758fbfc2e8087c7ac015527a882f3195494
+  0.1--py313h8c60b39_8: 
+    sha256:0f8629c811144e0ddf54e5add55fa48667fe05441bbc40b3e74c408209efa07a
 docker: quay.io/biocontainers/pytabix
 aliases:
   2to3-3.9: /usr/local/bin/2to3-3.9

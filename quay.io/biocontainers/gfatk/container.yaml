@@ -2,11 +2,17 @@ url: https://biocontainers.pro/tools/gfatk
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for gfatk
 latest:
-  0.6.1--hab7d0fd_1: 
-    sha256:8f04a775b90f53410af7405e4e5229d989536c51f48a8a7d2bc4b9dd4e03ead8
+  0.9.0--hab7d0fd_0: 
+    sha256:0c7d32a6a55ab561b943ff8054d4873a65e4658e0caedce47984b57f6c93ee84
 tags:
   0.6.1--hab7d0fd_1: 
     sha256:8f04a775b90f53410af7405e4e5229d989536c51f48a8a7d2bc4b9dd4e03ead8
+  0.9.0--hab7d0fd_0: 
+    sha256:0c7d32a6a55ab561b943ff8054d4873a65e4658e0caedce47984b57f6c93ee84
+  0.7.0--hab7d0fd_0: 
+    sha256:1fe4f91933c7e0d602d25e5831f333f109008b167281517ce04de566a03b1e93
+  0.6.3--hab7d0fd_0: 
+    sha256:e404cd03fd892378da8f115b51fd2198e26c5d41f287999e5b878df62a9eabb3
 docker: quay.io/biocontainers/gfatk
 aliases:
   gfatk: /usr/local/bin/gfatk

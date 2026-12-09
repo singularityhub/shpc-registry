@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/thebigbam
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for thebigbam
 latest:
-  0.8.0--py313hec9b1f2_0: 
-    sha256:0011afd57961ac580f7eda2d0e7d5100f19c40ec2fd705cb00e99f81f0864cfa
+  0.9.0--py313hec9b1f2_0: 
+    sha256:d868168a49d111b46a4b0c943318ad6e6fe94011e43581ba86194d8f2f491f7e
 tags:
   0.1.5--py313h79ce301_0: 
     sha256:a5a1e4e7586caefec56e18f6f71b048db38a4a55095769cbec6d27e7893ff8c7
@@ -19,6 +19,8 @@ tags:
     sha256:cad49bbd65f6ffd67dfc881101b9a6a1d64331be56f39c8b545ea3ea41ff4295
   0.8.0--py313hec9b1f2_0: 
     sha256:0011afd57961ac580f7eda2d0e7d5100f19c40ec2fd705cb00e99f81f0864cfa
+  0.9.0--py313hec9b1f2_0: 
+    sha256:d868168a49d111b46a4b0c943318ad6e6fe94011e43581ba86194d8f2f491f7e
 docker: quay.io/biocontainers/thebigbam
 aliases:
   bwa-mem2: /usr/local/bin/bwa-mem2

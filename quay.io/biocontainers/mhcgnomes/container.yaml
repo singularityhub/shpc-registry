@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/mhcgnomes
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for mhcgnomes
 latest:
-  3.70.2--pyhdfd78af_0: 
-    sha256:e37ca31361ce3f22ee6bf51c6561e03ead1537a091bed04939ae63b520f84fc7
+  3.103.3--pyhdfd78af_0: 
+    sha256:791bdf9bce9cddba8867f71d1d4945bc63b0fee770ad77842a05ba914adab615
 tags:
   1.8.4--pyh7cba7a3_0: 
     sha256:14dd2760511144b2d4ed7a2aa397144543f0b125d9b863e296bb777fe79b1c75
@@ -39,6 +39,10 @@ tags:
     sha256:e37ca31361ce3f22ee6bf51c6561e03ead1537a091bed04939ae63b520f84fc7
   3.64.6--pyhdfd78af_0: 
     sha256:0a208edb9ea8be2ef3cf1fd427649ceaaeb17b8373e489e606d8699d4ab37f4d
+  3.103.3--pyhdfd78af_0: 
+    sha256:791bdf9bce9cddba8867f71d1d4945bc63b0fee770ad77842a05ba914adab615
+  3.70.4--pyhdfd78af_0: 
+    sha256:73b41a6c445d799a9daa700f32ecc503c2e75cc82081e36c110df5a57fac3d6c
 docker: quay.io/biocontainers/mhcgnomes
 aliases:
   f2py3.9: /usr/local/bin/f2py3.9

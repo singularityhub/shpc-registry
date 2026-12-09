@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/hmftools-orange
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for hmftools-orange
 latest:
-  5.0.3--hdfd78af_0: 
-    sha256:f99ed15ce2c936e41c321b3fcd54a2ef46305d14aed35e6c45488457f300bc74
+  5.0.3--hdfd78af_1: 
+    sha256:9573ccee282c76440ec5fd2505c7e6bfa7bf3f9f7ba63f4784f5eb1947af1f92
 tags:
   1.10.2--hdfd78af_0: 
     sha256:b33037bae054a6eddce894ffa17bb14fc8a97b9db6732cfa827c419660e9e388
@@ -49,6 +49,8 @@ tags:
     sha256:d98babc44c29303ffcce3f1066e7de62aedb28a7c9620e49679e89244c292e56
   5.0.3--hdfd78af_0: 
     sha256:f99ed15ce2c936e41c321b3fcd54a2ef46305d14aed35e6c45488457f300bc74
+  5.0.3--hdfd78af_1: 
+    sha256:9573ccee282c76440ec5fd2505c7e6bfa7bf3f9f7ba63f4784f5eb1947af1f92
 docker: quay.io/biocontainers/hmftools-orange
 aliases:
   orange: /usr/local/bin/orange

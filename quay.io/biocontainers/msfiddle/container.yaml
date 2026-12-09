@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/msfiddle
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for msfiddle
 latest:
-  2.3.0--pyhdfd78af_0: 
-    sha256:8ac129189324e9c01da0190d082625200c878bfa29f020c3c22bf2ed4c2853d8
+  2.5.0--pyhdfd78af_0: 
+    sha256:a04104343f5166e326f4728257561abb6d7827c6797ad06374d55d248cdfd6a3
 tags:
   2.1.0--pyhdfd78af_0: 
     sha256:9117bf7d71a99a154bfdf4428d8c58b7b7b311d42811782fd2ca32931e299110
@@ -11,6 +11,10 @@ tags:
     sha256:8ac129189324e9c01da0190d082625200c878bfa29f020c3c22bf2ed4c2853d8
   2.2.1--pyhdfd78af_0: 
     sha256:2799172c61655317ff234e08fd1cc0bee910a33870186e29aa2df09cb2ed7330
+  2.5.0--pyhdfd78af_0: 
+    sha256:a04104343f5166e326f4728257561abb6d7827c6797ad06374d55d248cdfd6a3
+  2.4.0--pyhdfd78af_0: 
+    sha256:300080ecf7632badcb24646d8ec33bee0f6a37df15abe3ac25bb5c5f99d6204e
 docker: quay.io/biocontainers/msfiddle
 aliases:
   elements_gui: /usr/local/bin/elements_gui
