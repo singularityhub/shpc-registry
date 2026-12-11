@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/juicertools
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for juicertools
 latest:
-  2.20.00--hdfd78af_0: 
-    sha256:86de541f8a329b9097c6c47eb687d00921610f5552bfa069d72a16758626b3c9
+  2.20.00--hdfd78af_1: 
+    sha256:a793e6c4377522b8e3f2da8d8a567d5542fd0389f2dd9319f25ee8acff092ada
 tags:
   2.20.00--hdfd78af_0: 
     sha256:86de541f8a329b9097c6c47eb687d00921610f5552bfa069d72a16758626b3c9
+  2.20.00--hdfd78af_1: 
+    sha256:a793e6c4377522b8e3f2da8d8a567d5542fd0389f2dd9319f25ee8acff092ada
 docker: quay.io/biocontainers/juicertools
 aliases:
   juicer_tools: /usr/local/bin/juicer_tools

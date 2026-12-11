@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pandamap
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for pandamap
 latest:
-  4.3.0--pyhdfd78af_0: 
-    sha256:eeb8fb444e81673ecd685cd47a9fd8e1305d516792f42fff252ae3173a0f93a5
+  4.7.1--pyhdfd78af_0: 
+    sha256:a04c776002cd6d50d3bc45d7b4a0c45ffb5951bb37a86b8b33bbf24b98c29ba8
 tags:
   4.1.0--pyhdfd78af_0: 
     sha256:d8686047a7846d7fd372222ff8fa58791b59013ba0fec95aa612f3dc79220898
@@ -11,6 +11,14 @@ tags:
     sha256:59d505f1be0e94135958b1808ef4ef6c3e644ced8d57bde4fc21c35f1403f190
   4.3.0--pyhdfd78af_0: 
     sha256:eeb8fb444e81673ecd685cd47a9fd8e1305d516792f42fff252ae3173a0f93a5
+  4.7.1--pyhdfd78af_0: 
+    sha256:a04c776002cd6d50d3bc45d7b4a0c45ffb5951bb37a86b8b33bbf24b98c29ba8
+  4.6.0--pyhdfd78af_0: 
+    sha256:ee4a39bf5a7f26050d590e7730decd26ba837718b6dcf4022ba1b73823e922d8
+  4.5.0--pyhdfd78af_0: 
+    sha256:62e28c097d48cc8c12f54b15a88d3b1623e7e5614e090de34f72fab688ac8901
+  4.4.1--pyhdfd78af_0: 
+    sha256:63cf27b4b27a7dc39fe40afff6748cf7d4a177c2edb83085fe0a4ab2cd6d246f
 docker: quay.io/biocontainers/pandamap
 aliases:
   mkdssp: /usr/local/bin/mkdssp

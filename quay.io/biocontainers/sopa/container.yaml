@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/sopa
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for sopa
 latest:
-  2.3.0--pyhdfd78af_0: 
-    sha256:5206b28d5502e6f52c0bdb54a4b655e751ef64ac9a431b3acda5c465fee41097
+  2.3.1--pyhdfd78af_0: 
+    sha256:ceaa9b807321db8de8532e117363435c086c78b8b1d508ae759bdda869eaa163
 tags:
   1.1.5--pyhdfd78af_0: 
     sha256:5be378356ab6d99662647a8cac7883d0ffbb5e898d5d32eee79cb811dfa4ab3c
@@ -43,6 +43,8 @@ tags:
     sha256:5206b28d5502e6f52c0bdb54a4b655e751ef64ac9a431b3acda5c465fee41097
   2.2.12--pyhdfd78af_0: 
     sha256:f6fa4229c7bf0fc27124dce8205f6f5ea9aa61e600e5a0a511a6a8d1cdbd3421
+  2.3.1--pyhdfd78af_0: 
+    sha256:ceaa9b807321db8de8532e117363435c086c78b8b1d508ae759bdda869eaa163
 docker: quay.io/biocontainers/sopa
 aliases:
   bsdunzip: /usr/local/bin/bsdunzip

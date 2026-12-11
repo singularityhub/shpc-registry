@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/libbigwig
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for libbigwig
 latest:
-  0.4.10--he9f63f3_0: 
-    sha256:4608db669255490886beeb3faec5b5db08fa540fa91e1372ad660c3337441a21
+  0.4.11--he9f63f3_0: 
+    sha256:3665f9e3901a231a4261dba5337b8eec0984f48b6c35e3da2508dbdc8dbd476a
 tags:
   0.4.7--h1d40642_0: 
     sha256:956927f13965b99fa747854709f47b8c8589d2372c345960063b6b787c202729
@@ -21,4 +21,6 @@ tags:
     sha256:011b6c9da13c7c6ec8690efbd5772f467a03204186907d6a94358e31aa09535d
   0.4.10--he9f63f3_0: 
     sha256:4608db669255490886beeb3faec5b5db08fa540fa91e1372ad660c3337441a21
+  0.4.11--he9f63f3_0: 
+    sha256:3665f9e3901a231a4261dba5337b8eec0984f48b6c35e3da2508dbdc8dbd476a
 docker: quay.io/biocontainers/libbigwig

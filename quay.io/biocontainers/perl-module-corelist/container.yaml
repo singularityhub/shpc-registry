@@ -3,8 +3,8 @@ maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for 
   perl-module-corelist
 latest:
-  5.20261022--pl5321hcbfc158_0: 
-    sha256:2eedfe9a784632a1d1cb7f30b16a317b7aa223b6e385637cae2cb7e11b8e111a
+  5.20261119--pl5321hcbfc158_0: 
+    sha256:637717517eb093faf9addef540d3d63e16d8d7830282781c5c638c5bd0026f75
 tags:
   5.20220620--pl5321hdfd78af_0: 
     sha256:8fbf203956ca52543bd5756676fe67fac8674acabb92c1dace18a2b873779b0e
@@ -54,6 +54,8 @@ tags:
     sha256:867c89f88d719fda0a5e7642675bf5707ffaac7ba1ad3d1b141b65ddd2afeb18
   5.20261022--pl5321hcbfc158_0: 
     sha256:2eedfe9a784632a1d1cb7f30b16a317b7aa223b6e385637cae2cb7e11b8e111a
+  5.20261119--pl5321hcbfc158_0: 
+    sha256:637717517eb093faf9addef540d3d63e16d8d7830282781c5c638c5bd0026f75
 docker: quay.io/biocontainers/perl-module-corelist
 aliases:
   perl5.32.1: /usr/local/bin/perl5.32.1

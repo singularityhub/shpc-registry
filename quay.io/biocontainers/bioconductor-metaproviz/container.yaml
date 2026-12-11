@@ -3,11 +3,15 @@ maintainer: '@vsoch'
 description: singularity registry hpc automated addition for 
   bioconductor-metaproviz
 latest:
-  4.99.0--r45hdfd78af_0: 
-    sha256:b53995a991bb3969b867fed9821a7319eb8379c1e1f26ab3adb212c66f2ff1a9
+  5.1.0--r45hdfd78af_0-amd64: 
+    sha256:d4a9ab21773d379eceb120f27e377d4239750e75d86978485c8b3653f2c2c18e
 tags:
   4.99.0--r45hdfd78af_0: 
     sha256:b53995a991bb3969b867fed9821a7319eb8379c1e1f26ab3adb212c66f2ff1a9
+  5.1.0--r45hdfd78af_0-amd64: 
+    sha256:d4a9ab21773d379eceb120f27e377d4239750e75d86978485c8b3653f2c2c18e
+  4.99.1--r45hdfd78af_0: 
+    sha256:ff54a4986617c9a76d61e868fbc6c3d3595facc18c0ec6cdb1d3b324d6023a37
 docker: quay.io/biocontainers/bioconductor-metaproviz
 aliases:
   gmake: /usr/local/bin/gmake

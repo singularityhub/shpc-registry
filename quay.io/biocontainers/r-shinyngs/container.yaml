@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/r-shinyngs
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for r-shinyngs
 latest:
-  3.2.1--r45hdfd78af_0: 
-    sha256:2de8a52f780a06e8f230c37454ff494c0512b7cacd12c215ed9cc0051d21918b
+  3.3.0--r45hdfd78af_0: 
+    sha256:f4c44146429c02bf8bd81ddf83bd0e5cdb2dcf562c214bb808c410071d1466e6
 tags:
   1.2.0--r41hdfd78af_0: 
     sha256:0b2271a598ca51e7099addc4126c557292666b864121fb1a9011c35e919ff79b
@@ -61,6 +61,8 @@ tags:
     sha256:f3f53d38981e500ad235b968036b7f5a0df39b21610d0257213c11a59bad0a24
   3.0.2--r45hdfd78af_0: 
     sha256:39fb2816c1971ac17fba0f151019085bfd289bcef872c3e72de35b9591d4e832
+  3.3.0--r45hdfd78af_0: 
+    sha256:f4c44146429c02bf8bd81ddf83bd0e5cdb2dcf562c214bb808c410071d1466e6
 docker: quay.io/biocontainers/r-shinyngs
 aliases:
   make_app_from_files.R: /usr/local/bin/make_app_from_files.R

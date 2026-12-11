@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/fastreer
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for fastreer
 latest:
-  2.2.0--pyhdfd78af_0: 
-    sha256:950c977e37c127e2ffb68164d63f9261258ce99a33f2f073a34b81004bd31dcf
+  2.5.0--pyhdfd78af_0: 
+    sha256:e990e1696d8b429e3cd85ba5fc2040b4aef77e74b6b0b5aab2c628accb5beb26
 tags:
   1.13.30--pyhdfd78af_0: 
     sha256:9260d4c2e8107be41af346651feb85446b516322f50ec96cf85674a871eede31
@@ -17,6 +17,8 @@ tags:
     sha256:950c977e37c127e2ffb68164d63f9261258ce99a33f2f073a34b81004bd31dcf
   2.1.6--pyhdfd78af_0: 
     sha256:60ca33c0a48b5d3dd32d52e3756c1caf84f867dc69d818d5e93473fd9ef2fe20
+  2.5.0--pyhdfd78af_0: 
+    sha256:e990e1696d8b429e3cd85ba5fc2040b4aef77e74b6b0b5aab2c628accb5beb26
 docker: quay.io/biocontainers/fastreer
 aliases:
   fastreeR: /usr/local/bin/fastreeR
