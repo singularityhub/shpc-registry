@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/ganon
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for ganon
 latest:
-  2.4.4--py310h4a31c53_0: 
-    sha256:ff19c78942499ca2375b786c59c478f59dc5e031a82c24bf2d83eb0791c01565
+  2.6.0--py311h4f0e62e_0: 
+    sha256:142c1597ec3e2bffa4dcce723a3f05125666b9850181e6000ee86bd5b8cdd4bb
 tags:
   1.1.2--py38h80bae55_1: 
     sha256:80637fc5693e890f44ba56cdc00e407e319d7063801dfdeb178a53a9112d0594
@@ -37,6 +37,10 @@ tags:
     sha256:9bedbe688658fc42841687fd492305f01506aba9fe710d1de7b7b36033999993
   2.4.4--py310h4a31c53_0: 
     sha256:ff19c78942499ca2375b786c59c478f59dc5e031a82c24bf2d83eb0791c01565
+  2.6.0--py311h4f0e62e_0: 
+    sha256:142c1597ec3e2bffa4dcce723a3f05125666b9850181e6000ee86bd5b8cdd4bb
+  2.5.0--py313hc7f17e4_0: 
+    sha256:27a9ab95107663de577d6064fde27d4e197d9e9a77cf339cf01a793094fb082a
 docker: quay.io/biocontainers/ganon
 aliases:
   binpacking: /usr/local/bin/binpacking

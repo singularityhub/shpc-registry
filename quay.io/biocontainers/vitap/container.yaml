@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/vitap
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for vitap
 latest:
-  1.12--pyhdfd78af_0: 
-    sha256:3445ef8447396797e48fb6a9946af99a51aa69c349da1fda3d1d6e8674db1bb4
+  1.13--pyhdfd78af_0: 
+    sha256:ee6a5b2ec714ab2d0c8d36231c43ce8ab59ec2a8c8f1034aa8abec367608e525
 tags:
   1.5--pyh7e72e81_0: 
     sha256:507c230b06028459c242790604f846e7dff693bbb255c0c725d317088424cc25
@@ -15,6 +15,8 @@ tags:
     sha256:dc5ae998f8bded2c8df70f23805e439fea875d9e755968f4ee86cee1847f6dd7
   1.12--pyhdfd78af_0: 
     sha256:3445ef8447396797e48fb6a9946af99a51aa69c349da1fda3d1d6e8674db1bb4
+  1.13--pyhdfd78af_0: 
+    sha256:ee6a5b2ec714ab2d0c8d36231c43ce8ab59ec2a8c8f1034aa8abec367608e525
 docker: quay.io/biocontainers/vitap
 aliases:
   VITAP: /usr/local/bin/VITAP

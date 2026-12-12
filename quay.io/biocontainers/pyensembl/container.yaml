@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pyensembl
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for pyensembl
 latest:
-  2.33.2--pyhdfd78af_0: 
-    sha256:2bfb30d395e7cd4103ca69454c5f5a504430547c76054395107365e646d6c4be
+  2.44.4--pyhdfd78af_0: 
+    sha256:da6c8e8189e3cabc47a60d6bb7e49bfdba40a83a43c9aaed2cb1ab2c8dd162b9
 tags:
   2.0.1--pyh5e36f6f_0: 
     sha256:c35a3a654e49c7b48485c0d0904d24f814daa9c678d1c7ce9b52f2a853e707c7
@@ -37,6 +37,16 @@ tags:
     sha256:13da58ce95d032804e844c2ee4231779b0bd893ac89ac1ed73f2db4617c07db4
   2.27.3--pyhdfd78af_0: 
     sha256:92663ca0f0437256d00dec075707aca36a29873c6807c160697172b24f56545f
+  2.44.4--pyhdfd78af_0: 
+    sha256:da6c8e8189e3cabc47a60d6bb7e49bfdba40a83a43c9aaed2cb1ab2c8dd162b9
+  2.38.0--pyhdfd78af_0: 
+    sha256:fc78829b07013719a2ceff1d721766e2b0958c7ee9c7a54c4b9db7d93035151c
+  2.37.0--pyhdfd78af_0: 
+    sha256:ccd7267e5e7e02cbcdb520ae62b93a57e2e294636d700d8fdd0ae71861ea9bed
+  2.36.0--pyhdfd78af_0: 
+    sha256:02e45215879b4dd31d90b32fede4e2c9da7c094d6eba17263d21b805a4f8a2fa
+  2.34.4--pyhdfd78af_0: 
+    sha256:679d9ed9a5394767fb6ad62f6e917c62fbec524c8368145a659aa2f10884f6f1
 docker: quay.io/biocontainers/pyensembl
 aliases:
   epylint: /usr/local/bin/epylint

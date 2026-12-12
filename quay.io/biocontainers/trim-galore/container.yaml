@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/trim-galore
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for trim-galore
 latest:
-  2.4.0--hf1b6044_0: 
-    sha256:b60ea1557592cc38a3d902c364cc07a5898cc19c3fd4ab38f9025c7b1218e745
+  2.7.0--hf1b6044_0: 
+    sha256:091515518d8589cf60ee85502653ce3b0cbb86e57cb62a848511c6f5b5e8f851
 tags:
   0.6.7--hdfd78af_0: 
     sha256:3c986513543ace0d0456d51f4a5e4c254065fa665b47f7ed2fe01ed23e406608
@@ -25,6 +25,12 @@ tags:
     sha256:a448d0c079b8d707241b5e13d94f154d88e7cdddc6b0758149c9711c8b93e75a
   2.4.0--hf1b6044_0: 
     sha256:b60ea1557592cc38a3d902c364cc07a5898cc19c3fd4ab38f9025c7b1218e745
+  2.7.0--hf1b6044_0: 
+    sha256:091515518d8589cf60ee85502653ce3b0cbb86e57cb62a848511c6f5b5e8f851
+  2.6.0--hf1b6044_1: 
+    sha256:3cc912c1ffdd126c5bfba53ccb4834a9635a1cbd7b5d1a289c8ecefdd425d3fb
+  2.5.0--hf1b6044_0: 
+    sha256:c6373708c89471126befa5efd1a9965283a48ef87a2c2389bb675ed15bf38d73
 docker: quay.io/biocontainers/trim-galore
 aliases:
   trim_galore: /usr/local/bin/trim_galore

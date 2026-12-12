@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/clair3
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for clair3
 latest:
-  2.0.5--py311hbc58adc_0: 
-    sha256:9fe1bfd60bcf7708d63e4c36a979d9910898be2a403dba4e008da3768743a936
+  2.0.6--py311hbc58adc_0: 
+    sha256:7e89bbf21e3acb181553a039471d36a107005203fe9b3f54ac2c02b0931864df
 tags:
   0.1.9--hdfd78af_0: 
     sha256:3741ca6b49eaaa716d5314a749ae9df757fdcf7b14ed9774711a7825b9bd531b
@@ -56,7 +56,9 @@ tags:
   2.0.3--py311hbc58adc_0: 
     sha256:60fef37a5798efacd68118545becd6085694f9b12c022aa15b0ba96dd952a31b
   2.0.5--py311hbc58adc_0: 
-    sha256:9fe1bfd60bcf7708d63e4c36a979d9910898be2a403dba4e008da3768743a936
+    sha256:4e36cca8975f7f73f64dc32b969e26c9117ccee2a79b1300b8ab6a71d9d5f288
+  2.0.6--py311hbc58adc_0: 
+    sha256:7e89bbf21e3acb181553a039471d36a107005203fe9b3f54ac2c02b0931864df
 docker: quay.io/biocontainers/clair3
 aliases:
   clair3.py: /usr/local/bin/clair3.py

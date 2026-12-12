@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/bbmap
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for bbmap
 latest:
-  40.05--h09cc210_0: 
-    sha256:577a80726538d8170100aa40bf4015b49a22aebb08d4fde85ac758a4ac808222
+  40.06--h09cc210_0: 
+    sha256:09383d3b667fdd348b7b62bc6b55fc25f47745e50750abfe9ef4f795411f49d6
 tags:
   38.89--h1296035_0: 
     sha256:acc26b0e54b1323c2db287fabb8bffecda94e766b6759dfdddc7472687b52f33
@@ -85,6 +85,8 @@ tags:
     sha256:577a80726538d8170100aa40bf4015b49a22aebb08d4fde85ac758a4ac808222
   40.04--h09cc210_0: 
     sha256:5811790d350ee7585c7dd884d3a248ba10eda79ee1db8eaee3a65ba6e73d8b57
+  40.06--h09cc210_0: 
+    sha256:09383d3b667fdd348b7b62bc6b55fc25f47745e50750abfe9ef4f795411f49d6
 docker: quay.io/biocontainers/bbmap
 aliases:
   a_sample_mt.sh: /usr/local/bin/a_sample_mt.sh
