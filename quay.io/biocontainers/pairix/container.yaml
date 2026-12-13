@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pairix
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for pairix
 latest:
-  0.3.9--py312h4711d71_0: 
-    sha256:035bf01da9f15bb3308547270fa220b59edb8c41e5040779ba0c2ead63b48587
+  0.3.9--py311h13f8228_1-amd64: 
+    sha256:56793a7401eb9136e6a5f5d578fb153e3cbba4889471dd291a7748520385e35c
 tags:
   0.3.7--py36haf49e46_4: 
     sha256:beeb156ca2c238c3c6b602f20e75bda97b1866df449fcf0f9a552088b6240fa1
@@ -17,6 +17,8 @@ tags:
     sha256:1e5949b98c1a9029268f3f743924d4e5e7ad11daa12d7822c7216b79537b9d1f
   0.3.9--py312h4711d71_0: 
     sha256:035bf01da9f15bb3308547270fa220b59edb8c41e5040779ba0c2ead63b48587
+  0.3.9--py311h13f8228_1-amd64: 
+    sha256:56793a7401eb9136e6a5f5d578fb153e3cbba4889471dd291a7748520385e35c
 docker: quay.io/biocontainers/pairix
 aliases:
   pairix: /usr/local/bin/pairix

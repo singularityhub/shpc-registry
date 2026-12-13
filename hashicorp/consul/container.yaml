@@ -3,8 +3,7 @@ maintainer: '@vsoch'
 url: https://hub.docker.com/r/hashicorp/consul
 description: Automatic build of consul based on the current release.
 latest:
-  2.1.0-rc2: 
-    sha256:4f33686508f121bf996aead6056ceab4a14a8d4883afa2c56bc737b329ac9eef
+  2.1.1: sha256:a88c5e1c766c8060c70310127b045ab9073b97e7bbeb81da63906c8e23738e04
 tags:
   '1.16': 
     sha256:e4c674e01776d5bd8c6d85462c7fb057b2c5ec46256e2d0ac2737caf122decd7
@@ -37,6 +36,7 @@ tags:
     sha256:88bb9c4178903c948ce92d8fb176fa362eb5c2aba734aa5f214275c84d0ce992
   2.1.0-rc2: 
     sha256:4f33686508f121bf996aead6056ceab4a14a8d4883afa2c56bc737b329ac9eef
+  2.1.1: sha256:a88c5e1c766c8060c70310127b045ab9073b97e7bbeb81da63906c8e23738e04
 aliases:
   consul: /bin/consul
   docker-entrypoint.sh: /usr/local/bin/docker-entrypoint.sh

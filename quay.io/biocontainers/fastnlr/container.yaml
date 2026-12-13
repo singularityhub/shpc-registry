@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/fastnlr
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for fastnlr
 latest:
-  2.0.0--hfa8f182_0: 
-    sha256:f676b979c3ce0e132c3248bd323dceb2a9bdd6259323b25323ca9cdcbbd52ba3
+  2.0.4--hfa8f182_0-amd64: 
+    sha256:2318817559971563b386486be6f44e2fa6237c659b7220664061178a7ab3c9a1
 tags:
   1.4.1--hfa8f182_0: 
     sha256:39aa4026da4f2eb79029436b30a8b497b2b78df0919c1e96754765eb14e6b91b
@@ -11,6 +11,10 @@ tags:
     sha256:f676b979c3ce0e132c3248bd323dceb2a9bdd6259323b25323ca9cdcbbd52ba3
   1.5.3--hfa8f182_0: 
     sha256:92c2d4faecf3058065c45ffa7622bc9265803ece9529ef47f0028176d2977e7e
+  2.0.4--hfa8f182_0-amd64: 
+    sha256:2318817559971563b386486be6f44e2fa6237c659b7220664061178a7ab3c9a1
+  1.7.2--hfa8f182_0: 
+    sha256:8232c13bdce7aeb51cc8e226d9e0ef0ac020e27ca7853a738f195d867f3d6e73
 docker: quay.io/biocontainers/fastnlr
 aliases:
   fastnlr: /usr/local/bin/fastnlr

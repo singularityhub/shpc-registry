@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/beast
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for beast
 latest:
-  10.5.0--hdfd78af_0: 
-    sha256:630551474238e8781c27cc7ac025ff05a694512bb3465c62563baca89658f25c
+  10.6.0--hdfd78af_0: 
+    sha256:e73c91ffdce9964e533a0e3f4901b941edfcf00d5c7c99d70da2e6cbb1587a26
 tags:
   1.8.4--0: 
     sha256:48a25f5332d26aaab3c83e45331a08bcd3085ecc54c0dc5a313e6da87226673e
@@ -11,6 +11,8 @@ tags:
     sha256:35fb15bd76191d8b6ecef2691b69a18b43019cb7c52f4c8df2e50f610853d802
   10.5.0--hdfd78af_0: 
     sha256:630551474238e8781c27cc7ac025ff05a694512bb3465c62563baca89658f25c
+  10.6.0--hdfd78af_0: 
+    sha256:e73c91ffdce9964e533a0e3f4901b941edfcf00d5c7c99d70da2e6cbb1587a26
 docker: quay.io/biocontainers/beast
 aliases:
   beast: /usr/local/bin/beast

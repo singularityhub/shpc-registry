@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/kamino
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for kamino
 latest:
-  2.4.0--hab7d0fd_0: 
-    sha256:32270b8acbf780bc20b2a6c502a822d668ed9a539f666c37fbcc8191b305d969
+  2.5.0--hab7d0fd_0-amd64: 
+    sha256:8232a32007ac0aea068f113d47c5703178580e13490ffc657b0bd467a719edc1
 tags:
   0.1.0--h4349ce8_0: 
     sha256:025c7be0e57601396ba7b63358aacf41d86801db099e46a854e6824090fae136
@@ -37,6 +37,10 @@ tags:
     sha256:7140756c49eac503c0bbf124a12bff83b2b700e1305a7a7a54d8f43f55b73021
   2.4.0--hab7d0fd_0: 
     sha256:32270b8acbf780bc20b2a6c502a822d668ed9a539f666c37fbcc8191b305d969
+  2.5.0--hab7d0fd_0-amd64: 
+    sha256:8232a32007ac0aea068f113d47c5703178580e13490ffc657b0bd467a719edc1
+  2.4.2--hab7d0fd_0: 
+    sha256:eaee76b0ac94aa8514a44528bb2ec9083dd8d1f0cfada053ac5170d532b6d1b2
 docker: quay.io/biocontainers/kamino
 aliases:
   kamino: /usr/local/bin/kamino

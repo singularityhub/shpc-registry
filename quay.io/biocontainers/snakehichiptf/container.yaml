@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/snakehichiptf
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for snakehichiptf
 latest:
-  0.1.4--pyhdfd78af_0: 
-    sha256:13cbddee1e126bdc81b1218a3ec82f4af2c0c4cb53895fee1f0b46a8a16c83d7
+  0.2.1--pyhdfd78af_0: 
+    sha256:743f6d9233a1b91f5df89061dce7257e59e619c94789d9bf96cdb2869b72c8c9
 tags:
   0.1.4--pyhdfd78af_0: 
     sha256:13cbddee1e126bdc81b1218a3ec82f4af2c0c4cb53895fee1f0b46a8a16c83d7
+  0.2.1--pyhdfd78af_0: 
+    sha256:743f6d9233a1b91f5df89061dce7257e59e619c94789d9bf96cdb2869b72c8c9
 docker: quay.io/biocontainers/snakehichiptf
 aliases:
   Diffhichip: /usr/local/bin/Diffhichip

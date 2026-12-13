@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/mastrspy
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for mastrspy
 latest:
-  1.1.0--pyhdfd78af_0: 
-    sha256:7cc9a011d1b6885f1de74e374d320c26be856ab48be0309996809ad1ed289da8
+  1.2.0--pyhdfd78af_0: 
+    sha256:2bd29125e6bd215015d5d1c57246c71ab6adf0b3acb05424583efe6fa2ee3c97
 tags:
   1.1.0--pyhdfd78af_0: 
     sha256:7cc9a011d1b6885f1de74e374d320c26be856ab48be0309996809ad1ed289da8
+  1.2.0--pyhdfd78af_0: 
+    sha256:2bd29125e6bd215015d5d1c57246c71ab6adf0b3acb05424583efe6fa2ee3c97
 docker: quay.io/biocontainers/mastrspy
 aliases:
   android_deploy.py: /usr/local/bin/android_deploy.py

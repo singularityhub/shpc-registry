@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/pegas-snakemake
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for pegas-snakemake
 latest:
-  1.2.4--pyhdfd78af_0: 
-    sha256:6aa8db00d9873409e8900e0d7ed7a2f48bcb1f02a61e018e67fa461c36d77272
+  1.3.2--pyhdfd78af_0: 
+    sha256:3c6d2f8cdc2e9b3ce9d42650ca8d82665a4156c937818e695822ebe8b70cb577
 tags:
   1.2.4--pyhdfd78af_0: 
     sha256:6aa8db00d9873409e8900e0d7ed7a2f48bcb1f02a61e018e67fa461c36d77272
+  1.3.2--pyhdfd78af_0: 
+    sha256:3c6d2f8cdc2e9b3ce9d42650ca8d82665a4156c937818e695822ebe8b70cb577
 docker: quay.io/biocontainers/pegas-snakemake
 aliases:
   menuinst: /usr/local/bin/menuinst

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/gaftools
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for gaftools
 latest:
-  1.4.0--pyhdfd78af_0: 
-    sha256:5862511fb66027433006f476cd31d00a3e88ef4edae59118cdae088075bb9e6e
+  1.4.1--pyhdfd78af_0: 
+    sha256:fd6c74c42e890537f8cd6f5bae386af6b4bee7412e34c483943e978119563a3c
 tags:
   1.1.1--pyhdfd78af_0: 
     sha256:84db7821dfb33fe732fb3d7a9423fe64aff8013bf8f1eb79bfcc0a3b21549402
@@ -19,6 +19,8 @@ tags:
     sha256:a14e0d35ef4afbfbe33ab166d699cfc1ae2e1fca447c3de73749a634a1961843
   1.4.0--pyhdfd78af_0: 
     sha256:5862511fb66027433006f476cd31d00a3e88ef4edae59118cdae088075bb9e6e
+  1.4.1--pyhdfd78af_0: 
+    sha256:fd6c74c42e890537f8cd6f5bae386af6b4bee7412e34c483943e978119563a3c
 docker: quay.io/biocontainers/gaftools
 aliases:
   gaftools: /usr/local/bin/gaftools

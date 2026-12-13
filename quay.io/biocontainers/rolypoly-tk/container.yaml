@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/rolypoly-tk
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for rolypoly-tk
 latest:
-  0.8.4--pyh1f0d9b5_0: 
-    sha256:44dc6a942e487b3113e182583d0a296b48a397f136831a5d43093adce00744ee
+  0.8.7--pyh1f0d9b5_0: 
+    sha256:94914ea2af39626b9df1dbdf9779060c6a1451ae64cb355551a8bf33c2b0c698
 tags:
   0.7.17--pyh1f0d9b5_0: 
     sha256:e3206fbd732dc5b0cf736deccc20c0d8c13108c1697c69e94b45229bb7e3f9ed
@@ -15,6 +15,8 @@ tags:
     sha256:29441a01f92108c9366cddc3ded356144c1e723ed0402606ee1c482a6a7c2e36
   0.8.4--pyh1f0d9b5_0: 
     sha256:44dc6a942e487b3113e182583d0a296b48a397f136831a5d43093adce00744ee
+  0.8.7--pyh1f0d9b5_0: 
+    sha256:94914ea2af39626b9df1dbdf9779060c6a1451ae64cb355551a8bf33c2b0c698
 docker: quay.io/biocontainers/rolypoly-tk
 aliases:
   AUTHORS: /usr/local/bin/AUTHORS

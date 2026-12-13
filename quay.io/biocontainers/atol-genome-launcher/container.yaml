@@ -3,8 +3,8 @@ maintainer: '@vsoch'
 description: singularity registry hpc automated addition for 
   atol-genome-launcher
 latest:
-  0.22.8--pyhdfd78af_0: 
-    sha256:30e31983b4ce6a1b68c3be0113a4273c2195a60cdeffba3a03478a1d1a933bac
+  0.23.1--pyhdfd78af_0: 
+    sha256:0f65c47dba3ca105fb508a8192cdff05c05a4ee8c8c23a0375c62cfb1168423a
 tags:
   0.1.5--pyhdfd78af_0: 
     sha256:2aab1fffd84612bbf7575f8a3585338cc06257ce2e016796d18e42fc42c96907
@@ -54,6 +54,10 @@ tags:
     sha256:30e31983b4ce6a1b68c3be0113a4273c2195a60cdeffba3a03478a1d1a933bac
   0.21.6--pyhdfd78af_0: 
     sha256:bfdedecb2b6017c9ce9aa0cad871828f052b17a613442e024fdc037c98e236aa
+  0.23.1--pyhdfd78af_0: 
+    sha256:0f65c47dba3ca105fb508a8192cdff05c05a4ee8c8c23a0375c62cfb1168423a
+  0.22.13--pyhdfd78af_0: 
+    sha256:eb7986582c75bc06e4a9bbdebfedec96fa08669cb11d830e0a228facd8dc51a3
 docker: quay.io/biocontainers/atol-genome-launcher
 aliases:
   bpa-file-downloader: /usr/local/bin/bpa-file-downloader

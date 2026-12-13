@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/pynem
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for pynem
 latest:
-  0.6.1--pyhdfd78af_0: 
-    sha256:a37502ba17b7ed3c4f8c19fea3dfd13dd965992fca7257490dfbdbb44b8bc3fd
+  0.6.2--pyhdfd78af_0: 
+    sha256:58e9a354646b2f432f3b441525ae9787ce65645502a080a1949727f3f3c1f416
 tags:
   0.6.1--pyhdfd78af_0: 
     sha256:a37502ba17b7ed3c4f8c19fea3dfd13dd965992fca7257490dfbdbb44b8bc3fd
+  0.6.2--pyhdfd78af_0: 
+    sha256:58e9a354646b2f432f3b441525ae9787ce65645502a080a1949727f3f3c1f416
 docker: quay.io/biocontainers/pynem
 aliases:
   idle3.15: /usr/local/bin/idle3.15

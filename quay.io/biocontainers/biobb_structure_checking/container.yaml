@@ -3,8 +3,8 @@ maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for 
   biobb_structure_checking
 latest:
-  3.16.4--pyh84cbfca_0: 
-    sha256:54b5bd6ffa2fd3d7a8f741e738649ee090796e13cf8f537c72d1ac8b434da794
+  3.16.5--pyh84cbfca_0: 
+    sha256:e1f347522d93c58e67753d5935edcfe32a387b4e19d74f2702bd5cf3521fe33b
 tags:
   3.9.9--pyhb7b1952_0: 
     sha256:847ce89ff50a2bbde106cc836f150ce6c65f4e7beacd874132418f8d3c6874ac
@@ -30,6 +30,8 @@ tags:
     sha256:c789e0c6bec25cb6034c91abdf1c56be50c696dcb56b62a0ed6ab7e523d5fb38
   3.16.4--pyh84cbfca_0: 
     sha256:54b5bd6ffa2fd3d7a8f741e738649ee090796e13cf8f537c72d1ac8b434da794
+  3.16.5--pyh84cbfca_0: 
+    sha256:e1f347522d93c58e67753d5935edcfe32a387b4e19d74f2702bd5cf3521fe33b
 docker: quay.io/biocontainers/biobb_structure_checking
 aliases:
   check_structure: /usr/local/bin/check_structure

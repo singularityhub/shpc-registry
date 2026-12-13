@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/edta
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for edta
 latest:
-  2.3.0--hdfd78af_0: 
-    sha256:6dfb5313b05caf4d6cafa724d6c5a95365e0471adee29005c42a338dfdf358c5
+  2.3.5--hdfd78af_0: 
+    sha256:d612ef88cfddefd7fcc9b0cf9eac4cdc370d0b6df234c78848b74a86e96b08fa
 tags:
   2.1.0--hdfd78af_1: 
     sha256:4fac4caac4af6dc8eeea6ae09af464f9379fa704c6f2f9dd705687759dab5925
@@ -15,6 +15,8 @@ tags:
     sha256:785303baae29a741b780eb72b8e239e3bd35a2cf702855a378a25f96b59f7de0
   2.3.0--hdfd78af_0: 
     sha256:6dfb5313b05caf4d6cafa724d6c5a95365e0471adee29005c42a338dfdf358c5
+  2.3.5--hdfd78af_0: 
+    sha256:d612ef88cfddefd7fcc9b0cf9eac4cdc370d0b6df234c78848b74a86e96b08fa
 docker: quay.io/biocontainers/edta
 aliases:
   BuildDatabase: /usr/local/bin/BuildDatabase

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/circleseeker
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for circleseeker
 latest:
-  1.6.1--pyhdfd78af_0: 
-    sha256:c8578838ec130df221f91a27d61894476d643dd5f5cec2ae8c4961523d5d13b7
+  1.6.2--pyhdfd78af_0: 
+    sha256:a17e7709842655d5f2ca0548739d2be74d5293764fdd796bc10a31a5d202d560
 tags:
   1.1.1--pyhdfd78af_0: 
     sha256:d781ef5e2c362c3beaaf35603845851885a2ed8ed2c0b80653b63e5da0b98119
@@ -13,6 +13,8 @@ tags:
     sha256:8101d9eb310806528e89da88e29a91cb698814e22f6bcaa6d1ddead3a601ec41
   1.6.1--pyhdfd78af_0: 
     sha256:c8578838ec130df221f91a27d61894476d643dd5f5cec2ae8c4961523d5d13b7
+  1.6.2--pyhdfd78af_0: 
+    sha256:a17e7709842655d5f2ca0548739d2be74d5293764fdd796bc10a31a5d202d560
 docker: quay.io/biocontainers/circleseeker
 aliases:
   CircleSeeker: /usr/local/bin/CircleSeeker

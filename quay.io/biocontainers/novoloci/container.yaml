@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/novoloci
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for novoloci
 latest:
-  0.9--hdfd78af_0: 
-    sha256:0a77a788661b4be4bf293b3b035d9452472fbeb5d858337fd2558e9464645896
+  1.0--hdfd78af_0: 
+    sha256:f146c21b6311fa36d2253366801d473128966b020320644dbe40a19424d89f54
 tags:
   0.3--hdfd78af_0: 
     sha256:3a698910b0403059979225f4115a15994b41291dfbe34bc8af28aa8a9f69bbc9
@@ -17,6 +17,8 @@ tags:
     sha256:32ee65bc25b98284427d58dbec5c461c8d63126588625034da37ececf73bf8c1
   0.9--hdfd78af_0: 
     sha256:0a77a788661b4be4bf293b3b035d9452472fbeb5d858337fd2558e9464645896
+  1.0--hdfd78af_0: 
+    sha256:f146c21b6311fa36d2253366801d473128966b020320644dbe40a19424d89f54
 docker: quay.io/biocontainers/novoloci
 aliases:
   archive-nlmnlp: /usr/local/bin/archive-nlmnlp
