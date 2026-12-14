@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/mrbayes
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for mrbayes
 latest:
-  3.2.9--hf1c8151_0: 
-    sha256:3b3c33c8ac3cda7701baeeb3f166c4b282c3232e90b3582cf460c3d25b763809
+  3.2.10--hf1c8151_0: 
+    sha256:03f91a1af60f586d2b9a5e91cd010fca2397cc74889ad79c0fdfea6c7bb48747
 tags:
   3.2.7--h5465cc4_4: 
     sha256:c07cbbd563dec595ac4bf4aaedd87ce4c0fcc548ff92bc48a8a7d5cd151ec0a1
@@ -15,6 +15,8 @@ tags:
     sha256:070cd4f75e3a2bd7e91448539364eb89104d6463a54564bada233142ab70f965
   3.2.9--hf1c8151_0: 
     sha256:3b3c33c8ac3cda7701baeeb3f166c4b282c3232e90b3582cf460c3d25b763809
+  3.2.10--hf1c8151_0: 
+    sha256:03f91a1af60f586d2b9a5e91cd010fca2397cc74889ad79c0fdfea6c7bb48747
 docker: quay.io/biocontainers/mrbayes
 aliases:
   mb: /usr/local/bin/mb

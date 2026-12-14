@@ -4,11 +4,11 @@ maintainer: '@HasseJohansen'
 description: Jupyter Datascience Notebook from 
   https://github.com/jupyter/docker-stacks
 latest:
-  '2026-11-10': 
-    sha256:94166c12f200f366146cab4fd1e9d3bd4bab2b0d0eab384ace3936966d973188
+  '2026-12-13': 
+    sha256:2d5560c92468e78641bcc3cfe064cbacb59cf95fe68510950d471b5feef46d62
 tags:
   latest: 
-    sha256:94166c12f200f366146cab4fd1e9d3bd4bab2b0d0eab384ace3936966d973188
+    sha256:bdbf0ec68b54b62d37b1fff719753896803fec80783d5c8ff145b338c6ba1332
   '2025-05-26': 
     sha256:47a4ffb2783c68ffdb83ae0cf9d749aa70725987a69d26ce7109cbd0f77984a8
   '2025-06-02': 
@@ -95,6 +95,10 @@ tags:
     sha256:94166c12f200f366146cab4fd1e9d3bd4bab2b0d0eab384ace3936966d973188
   '2026-08-31': 
     sha256:20cbe280416d58b27e5fa1353a6ab849853103eca05f9e310608370f266c3dc4
+  '2026-12-13': 
+    sha256:2d5560c92468e78641bcc3cfe064cbacb59cf95fe68510950d471b5feef46d62
+  '2026-11-30': 
+    sha256:c49c991b88d67a3ca07ed7e905fa42f4f22fb03fecb90cce82444c9a28e23f37
 aliases:
 - name: run-notebook
   command: jupyter notebook --no-browser --port=$(shuf -i 2000-65000 -n 1) --ip 

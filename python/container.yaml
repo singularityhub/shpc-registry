@@ -4,57 +4,63 @@ maintainer: '@vsoch'
 description: An interpreted, high-level and general-purpose programming 
   language.
 latest:
-  3.16-rc: 
-    sha256:1aa3cae167317f2d634a2d485185c4a646637638a19f9c20769762707a10be62
+  3.16-rc: 'crane digest python:3.16-rc: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
 tags:
-  3.9.2-alpine: 
-    sha256:f046c06388c0721961fe5c9b6184d2f8aeb7eb01b39601babab06cfd975dae01
-  3.9.2-slim: 
-    sha256:ce367bb30b8928efb632c369e3bd4a8dbd7905417bd0a245087a82c250e54a24
-  3.9.4-alpine: 
-    sha256:419a7502c95b49946fbdd8228b32243597d9e9f191ddfe5468a3b9b3fe64051d
-  3.9.5-alpine: 
-    sha256:7dd8962ad2a63403428d652a64d814a5002f1386379355edf5970e40557fe4e6
-  3.9.6-alpine: 
-    sha256:954ea8d05e9041d1dd17b69eb13708a60ef8b8bcc76d928beb4d137e2a9ceb30
-  3.9.7: sha256:8771691756bbf5beff80d64fca8f5b12e018352ddd9e30d8cdfef8cc3717b0e6
-  3.9.9: sha256:dd8335df6162579adadd56ff2b9fbd61199da5405c8856c6e34356c13b48cce4
-  3.9.10: 
-    sha256:3aae21920963df3205fba69826cc07fcf2fad91f9e062add921766b36e89e6e8
-  3.10.0a7-alpine: 
-    sha256:9b7958e47cd5bd4d092c3b28802493ad1870bce988b2f6ff97f6c81d96fcda80
-  '3.9': sha256:da5aee29682d12a6649f51c8d6f15b87deb3e6c524b923c41d0cb3304d07c913
-  '3': sha256:df3f05ff4d74833f52146edd195c8f7913581b57796a820fb7e373457ace9bad
-  3.11-rc: 
-    sha256:871f5e5c05f66bfa5b22f506a60774dbd45fc65fd309d23e856ab124a7cbb17b
-  '3.10': 
-    sha256:c10791e6f69086d5216f7b5d3b839929c454e24305867ed9bc5152f0355b5423
-  3.12-rc: 
-    sha256:5cd18b1cf43ccc797ec20fadc9f9307bc709b7edca41675ff0c6eafd94479d9d
-  '3.11': 
-    sha256:731670a425deabbc48d39f0ee3115cfa665b2a4002c19939ad3e88b2832b4549
-  '3.12': 
-    sha256:cad37dd20c7cac861af9003af8796d03ea7a998ec1e3a664429740fc9d7d2691
-  3.13-rc: 
-    sha256:0ef44132d83d097528a8b47bfaedc7d6e1deea69ada0827bf954812454d4ec5f
-  3.14-rc: 
-    sha256:97f66310042cc7cdc56e60b33c7a362f3aafe49185c655e27d66501072af30c2
-  '3.13': 
-    sha256:ecbe213fb818d557fd19db4078244339e2e2e52874f9c81052d3094ea114d797
-  3.15-rc: 
-    sha256:d12b119476e6cf5b6f86c975035cd6aa8ea4e38b607c5f4413b0ce51c51606f1
-  '3.14': 
-    sha256:a7097ae62ea4cf4fec036282cbf97f0d0b7b4f9cb286277951115fb30442527d
-  '3.15': 
-    sha256:df3f05ff4d74833f52146edd195c8f7913581b57796a820fb7e373457ace9bad
-  3.16-rc: 
-    sha256:1aa3cae167317f2d634a2d485185c4a646637638a19f9c20769762707a10be62
-  3.15.0a7: 
-    sha256:ab0b9b5f51871fa645119a0f4a2772857ee4ff5e59c51bc62847c1b30852d9fc
-  3.14.9: 
-    sha256:30a34d141e34b8fbedabecb8f86b3d49a62e348d8112ad3c1289f0b2b216ad3e
-  3.12.16: 
-    sha256:271e78638e5d4e8aeeeb4c1e72cb40c56be3add83a92eaa99b7aab83955121c0
+  3.9.2-alpine: 'crane digest python:3.9.2-alpine: TOOMANYREQUESTS: You have reached
+    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.9.2-slim: 'crane digest python:3.9.2-slim: TOOMANYREQUESTS: You have reached your
+    unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.9.4-alpine: 'crane digest python:3.9.4-alpine: TOOMANYREQUESTS: You have reached
+    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.9.5-alpine: 'crane digest python:3.9.5-alpine: TOOMANYREQUESTS: You have reached
+    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.9.6-alpine: 'crane digest python:3.9.6-alpine: TOOMANYREQUESTS: You have reached
+    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.9.7: 'crane digest python:3.9.7: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.9.9: 'crane digest python:3.9.9: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.9.10: 'crane digest python:3.9.10: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.10.0a7-alpine: 'crane digest python:3.10.0a7-alpine: TOOMANYREQUESTS: You have
+    reached your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  '3.9': 'crane digest python:3.9: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  '3': 'crane digest python:3: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.11-rc: 'crane digest python:3.11-rc: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  '3.10': 'crane digest python:3.10: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.12-rc: 'crane digest python:3.12-rc: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  '3.11': 'crane digest python:3.11: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  '3.12': 'crane digest python:3.12: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.13-rc: 'crane digest python:3.13-rc: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.14-rc: 'crane digest python:3.14-rc: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  '3.13': 'crane digest python:3.13: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.15-rc: 'crane digest python:3.15-rc: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  '3.14': 'crane digest python:3.14: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  '3.15': 'crane digest python:3.15: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.16-rc: 'crane digest python:3.16-rc: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.15.0a7: 'crane digest python:3.15.0a7: TOOMANYREQUESTS: You have reached your
+    unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.14.9: 'crane digest python:3.14.9: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.12.16: 'crane digest python:3.12.16: TOOMANYREQUESTS: You have reached your unauthenticated
+    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  3.15.0a8: 'crane digest python:3.15.0a8: TOOMANYREQUESTS: You have reached your
+    unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
 filter:
 - 3[.]*
 - ^(?!.*alpine).*$

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/crisprme
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for crisprme
 latest:
-  2.8.1--py311hdfd78af_1: 
-    sha256:6210bb715f13e764160711d1c5ad84105b537f8d1cb40334e461ccd284e89c08
+  2.10.1--py311hdfd78af_0: 
+    sha256:6f8ada02fa49883fdc7849fcc287873441eb8e80cdf73b645f412567ed427335
 tags:
   1.6.8--hdfd78af_0: 
     sha256:10b29b3dc7beee5957972f5221f83e5155bd07b3b11387366d3bc55b313a0adf
@@ -35,6 +35,8 @@ tags:
     sha256:46df9ca729f2952582bfbfa81aec7aabe1127fd68c16605afc822b0b71923830
   2.8.1--py311hdfd78af_1: 
     sha256:6210bb715f13e764160711d1c5ad84105b537f8d1cb40334e461ccd284e89c08
+  2.10.1--py311hdfd78af_0: 
+    sha256:6f8ada02fa49883fdc7849fcc287873441eb8e80cdf73b645f412567ed427335
 docker: quay.io/biocontainers/crisprme
 aliases:
   crispritz.py: /usr/local/bin/crispritz.py

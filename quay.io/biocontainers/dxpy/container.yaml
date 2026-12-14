@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/dxpy
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for dxpy
 latest:
-  0.419.0--pyhdfd78af_0: 
-    sha256:6199c690189df05b326095096a8d033b342b25724d2eeb07d398b7f6c50fba86
+  0.422.0--pyhdfd78af_0-amd64: 
+    sha256:3bd91fd2f006847013c314cb9444b1e0efbf299b621e08c95aef319811cd94f2
 tags:
   0.318.1--pyh5e36f6f_0: 
     sha256:ab2f23ef517b0b0362c71bb36572dec96744eb3c5bb912fe91b369907e7ac3ca
@@ -69,6 +69,12 @@ tags:
     sha256:b40e7130e7a566fe0bae6f1cf387f6871cf713bff869d926031706ffa2d567f1
   0.417.1--pyhdfd78af_0: 
     sha256:5b62536cb8fca1918e0267fb057189447170a0c8c70f35804612b351597da968
+  0.422.0--pyhdfd78af_0-amd64: 
+    sha256:3bd91fd2f006847013c314cb9444b1e0efbf299b621e08c95aef319811cd94f2
+  0.421.1--pyhdfd78af_0: 
+    sha256:bca8e56f4dbbdae046e0a495339049a8f24da25af1046e78861d7fc56cb42329
+  0.420.0--pyhdfd78af_0: 
+    sha256:338e067d771c9adbcd39eb098116be40e455d812e15ada3d7f8745c6282a48dc
 docker: quay.io/biocontainers/dxpy
 aliases:
   dx: /usr/local/bin/dx
