@@ -1,12 +1,12 @@
 docker: uvarc/qiime2
 latest:
-  '2022.2': 
-    sha256:fc9cd107f07edeacdc1d1a633cfd0546bb982c3f6f40fc0fb721954589ea13f8
+  '2022.2': 'crane digest uvarc/qiime2:2022.2: TOOMANYREQUESTS: You have reached your
+    unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
 tags:
-  '2020.8': 
-    sha256:7b380f190ae5de431a9b350b6b7edef1bc718e5d2fc4412a543a7201d95c4999
-  '2022.2': 
-    sha256:fc9cd107f07edeacdc1d1a633cfd0546bb982c3f6f40fc0fb721954589ea13f8
+  '2020.8': 'crane digest uvarc/qiime2:2020.8: TOOMANYREQUESTS: You have reached your
+    unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  '2022.2': 'crane digest uvarc/qiime2:2022.2: TOOMANYREQUESTS: You have reached your
+    unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
 filter:
 - 2021*
 maintainer: '@vsoch'

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/biobb_amber
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for biobb_amber
 latest:
-  5.3.3--py312hc5e4ab4_0: 
-    sha256:0d346fca863b5813c880792915a0108a02350acd1eef42be1ca2650da756ccb3
+  5.4.0--py312hc5e4ab4_1: 
+    sha256:240a6d207718c47d989ee39a3ef96bb95dd7703c15e4375afde23e36e202857d
 tags:
   3.8.0--pyhdfd78af_1: 
     sha256:191b3a2664ed3f62929addfc23fc8c300ec8a942d15a6394136a83638584126c
@@ -31,6 +31,8 @@ tags:
     sha256:e575a40a5273e33e84fb6137359856469319b58ca589dd0ec9a562345069a290
   5.3.3--py312hc5e4ab4_0: 
     sha256:0d346fca863b5813c880792915a0108a02350acd1eef42be1ca2650da756ccb3
+  5.4.0--py312hc5e4ab4_1: 
+    sha256:240a6d207718c47d989ee39a3ef96bb95dd7703c15e4375afde23e36e202857d
 docker: quay.io/biocontainers/biobb_amber
 aliases:
   AddToBox: /usr/local/bin/AddToBox

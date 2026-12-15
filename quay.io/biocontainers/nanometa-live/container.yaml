@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/nanometa-live
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for nanometa-live
 latest:
-  0.18.0--pyhdfd78af_0: 
-    sha256:f8288f293010851ff0236ceed66c8ab6ebbab310da31b6d36dcb567eb2263035
+  0.20.0--pyhdfd78af_0: 
+    sha256:ecde73b7ddc78adef51fb1f47754ff5cca9b3a61382a84bd70d9529f0e43a086
 tags:
   0.1.1--pyhdfd78af_0: 
     sha256:56e49e185707ae1cf8ba95f9286d6aa48eb346e005f139f713766ffa3aa8141c
@@ -21,6 +21,8 @@ tags:
     sha256:568ef90d24505b15d3d0ac1af6ae6dac0a3c3e26487835b5cc4bb24a1574ff36
   0.11.1--pyhdfd78af_0: 
     sha256:ff5706eb3431f0b62ef907adc4772c985eafa079e8357c0b47cb9eeddb5a06cc
+  0.20.0--pyhdfd78af_0: 
+    sha256:ecde73b7ddc78adef51fb1f47754ff5cca9b3a61382a84bd70d9529f0e43a086
 docker: quay.io/biocontainers/nanometa-live
 aliases:
   ansi2html: /usr/local/bin/ansi2html

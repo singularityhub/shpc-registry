@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/agtools
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for agtools
 latest:
-  1.2.0--pyhdfd78af_0: 
-    sha256:14081b42ae5a8dfefb0538e3266f2e3a3794d313c1ee772ee18d24ef445747ee
+  1.3.0--pyhdfd78af_0-amd64: 
+    sha256:b0f86829124596c0716cc3302fcb067af793e5ee3661566cd153d76ccf46dd71
 tags:
   0.1.1--py313hdfd78af_0: 
     sha256:0625a4041dbba43b8cb16063052807426abeab604818ae443f2abddb8a88b962
@@ -21,6 +21,8 @@ tags:
     sha256:a6732a3759046afe42e734835f3e5d1efeeaa1f0c517b46b6bb5a2dc2af9d543
   1.2.0--pyhdfd78af_0: 
     sha256:14081b42ae5a8dfefb0538e3266f2e3a3794d313c1ee772ee18d24ef445747ee
+  1.3.0--pyhdfd78af_0-amd64: 
+    sha256:b0f86829124596c0716cc3302fcb067af793e5ee3661566cd153d76ccf46dd71
 docker: quay.io/biocontainers/agtools
 aliases:
   agtools: /usr/local/bin/agtools

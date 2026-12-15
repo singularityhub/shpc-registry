@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pyfaidx
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for pyfaidx
 latest:
-  0.9.2.2--pyhdfd78af_0: 
-    sha256:5dc7820f14b921950a3b6f9005c2d67f973417d27d0fe353f25b088b2a3052f6
+  0.9.4--pyhdfd78af_0: 
+    sha256:7404fbb61dc5805f0e6b9efefd256614c051fcd12a2c9e6ab7ebf0006ea64775
 tags:
   0.7.1--pyh5e36f6f_0: 
     sha256:c43ce473073b34c4ad0a50ab04a3f392ff3bfbbea93336fe5c16d51ceca27b13
@@ -29,6 +29,8 @@ tags:
     sha256:af1c79353d157a5b69fddd1eb8100421dc79f8770b27abc34b4bfd4ff7bdb92e
   0.9.2.2--pyhdfd78af_0: 
     sha256:5dc7820f14b921950a3b6f9005c2d67f973417d27d0fe353f25b088b2a3052f6
+  0.9.4--pyhdfd78af_0: 
+    sha256:7404fbb61dc5805f0e6b9efefd256614c051fcd12a2c9e6ab7ebf0006ea64775
 docker: quay.io/biocontainers/pyfaidx
 aliases:
   vcf_sample_filter.py: /usr/local/bin/vcf_sample_filter.py

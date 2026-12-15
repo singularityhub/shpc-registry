@@ -2,13 +2,15 @@ url: https://biocontainers.pro/tools/telox-pyabpoa
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for telox-pyabpoa
 latest:
-  1.5.6.post1--py310hfe4f656_0: 
-    sha256:9a12f64e96ad9f41b3f1940d2317328a62c6923b774629a7ea20f5b6031be75c
+  1.5.7--py313: 
+    sha256:861385047954d8f3d1673a6463175ba6ff046815c0e82cc9ab964841b259118b
 tags:
   1.5.6.post1--py310hfe4f656_0: 
     sha256:9a12f64e96ad9f41b3f1940d2317328a62c6923b774629a7ea20f5b6031be75c
   1.5.6.post1--py312h9639c01_0: 
     sha256:b64c242be590d8afbf942e44dd2ea9aae32bb7b8be9592d00567847efa2e7ffb
+  1.5.7--py313: 
+    sha256:861385047954d8f3d1673a6463175ba6ff046815c0e82cc9ab964841b259118b
 docker: quay.io/biocontainers/telox-pyabpoa
 aliases:
   2to3-3.10: /usr/local/bin/2to3-3.10

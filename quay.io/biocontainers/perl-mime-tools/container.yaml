@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/perl-mime-tools
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for perl-mime-tools
 latest:
-  5.522--pl5321hcbfc158_0: 
-    sha256:bd8b71db406b61449c314d3cde360c00a2cbef258732fd2a4c558cda5535e9f9
+  5.524--pl5321hcbfc158_0-amd64: 
+    sha256:e78340b0402f06486a344000d2ba194535bb6eef3a4e452cd0858c04bcc4b5c8
 tags:
   5.508--pl5321hdfd78af_2: 
     sha256:8072aa4bbc6aa2a86036d8bdd4b0c74d5f2e765a7a2a2bfb35d3da8ba9b0c021
@@ -19,6 +19,10 @@ tags:
     sha256:bd8b71db406b61449c314d3cde360c00a2cbef258732fd2a4c558cda5535e9f9
   5.520--pl5321hcbfc158_0: 
     sha256:a57541ebf00cd763f6cc965abfe8c949d1c30bbd640a2db9b42a8210acd271d6
+  5.524--pl5321hcbfc158_0-amd64: 
+    sha256:e78340b0402f06486a344000d2ba194535bb6eef3a4e452cd0858c04bcc4b5c8
+  5.523--pl5321hcbfc158_0: 
+    sha256:41a43b3ee30f75aaba2ef97668d742254d6d78c7c0546855cb2f10f9432b3c6c
 docker: quay.io/biocontainers/perl-mime-tools
 aliases:
   binhex.pl: /usr/local/bin/binhex.pl

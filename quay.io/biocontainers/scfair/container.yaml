@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/scfair
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for scfair
 latest:
-  0.10.5--pyhdfd78af_0: 
-    sha256:f001082c7b8e0e23dbaee081e7ebdb7e2cde695c94b47d44a18783c51fc973c5
+  0.10.6--pyhdfd78af_0: 
+    sha256:84bdbf65d3237996204a7e4535c2ffdba253eb3c07bfafe2b779dba8c1523f34
 tags:
   0.8.0--pyhdfd78af_0: 
     sha256:badceaa4eddd92c339e60b15108996cc343ced9df00aaf66dda00e0e09b3fca2
@@ -13,6 +13,8 @@ tags:
     sha256:fc6e27c248920a188c6010bd93af18574893b43c1c0f86784274b793627ffc30
   0.10.5--pyhdfd78af_0: 
     sha256:f001082c7b8e0e23dbaee081e7ebdb7e2cde695c94b47d44a18783c51fc973c5
+  0.10.6--pyhdfd78af_0: 
+    sha256:84bdbf65d3237996204a7e4535c2ffdba253eb3c07bfafe2b779dba8c1523f34
 docker: quay.io/biocontainers/scfair
 aliases:
   session-info2: /usr/local/bin/session-info2

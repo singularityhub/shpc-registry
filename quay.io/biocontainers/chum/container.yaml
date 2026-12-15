@@ -2,13 +2,17 @@ url: https://biocontainers.pro/tools/chum
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for chum
 latest:
-  0.3.0--hec9b1f2_1: 
-    sha256:589bf72dd933629cdb58f6e23bb17b34bb695f28413c65fa309a642a6180e0af
+  0.4.1--hec9b1f2_0: 
+    sha256:dfe73ac6f24b4d8b73f1855e998bb39ac110151d51c23854c6f20da42cf0f5e6
 tags:
   0.2.0--h79ce301_0: 
     sha256:3035a7c58386c05b83e6d64123a40b211c36766aa108aa95563ed59c40c27ac9
   0.3.0--hec9b1f2_1: 
     sha256:589bf72dd933629cdb58f6e23bb17b34bb695f28413c65fa309a642a6180e0af
+  0.4.1--hec9b1f2_0: 
+    sha256:dfe73ac6f24b4d8b73f1855e998bb39ac110151d51c23854c6f20da42cf0f5e6
+  0.3.0--hec9b1f2_2: 
+    sha256:c9a0888885a9e45135a2eb33ce835f5ea86bcaecace80ab0d925a08b92f06376
 docker: quay.io/biocontainers/chum
 aliases:
   chum: /usr/local/bin/chum

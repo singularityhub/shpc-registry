@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pybigwig
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for pybigwig
 latest:
-  0.3.29--py311h4721021_0: 
-    sha256:cdd758cb23106eea7578e469db07e5b354389602d6c8478aba9f22af315268a7
+  0.3.30--py312hca67b4d_0: 
+    sha256:819b0b300791f511b9e027c22e5a4f5ab4e5428ebf575e8e6b58dd82f32f4284
 tags:
   0.3.9--np113py35_0: 
     sha256:0e824284363490ccb389b0d1eb417056508e806fea6d5c762494323e31e2ae2a
@@ -27,6 +27,8 @@ tags:
     sha256:892415f9b3ff98272935733a1e49fde26a9e56c59f3ad45b87ed36ec2ff33ea6
   0.3.29--py311h4721021_0: 
     sha256:cdd758cb23106eea7578e469db07e5b354389602d6c8478aba9f22af315268a7
+  0.3.30--py312hca67b4d_0: 
+    sha256:819b0b300791f511b9e027c22e5a4f5ab4e5428ebf575e8e6b58dd82f32f4284
 docker: quay.io/biocontainers/pybigwig
 aliases:
   2to3-3.5: /usr/local/bin/2to3-3.5

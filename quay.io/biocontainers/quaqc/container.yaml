@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/quaqc
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for quaqc
 latest:
-  1.7--h118bc1c_0: 
-    sha256:985f3ec64060273a0a2cc045c0758e78264e32dc61ca30d6a7b4a6cf646618d2
+  1.8--h118bc1c_0: 
+    sha256:be2bd7c876ca6877f97dfd94270b0504d65d84a7ebd3c7754519ee6b2c75b341
 tags:
   1.3d--h577a1d6_0: 
     sha256:6a3a5c6afaea221e2087aa9a54a2a0a9ff755668299b48699cb81285639a46fa
@@ -17,6 +17,8 @@ tags:
     sha256:c63d74e562d7cae1b5032df2be4fcb76afbbbc70f5f5c57df5edd343398cfe60
   1.7--h118bc1c_0: 
     sha256:985f3ec64060273a0a2cc045c0758e78264e32dc61ca30d6a7b4a6cf646618d2
+  1.8--h118bc1c_0: 
+    sha256:be2bd7c876ca6877f97dfd94270b0504d65d84a7ebd3c7754519ee6b2c75b341
 docker: quay.io/biocontainers/quaqc
 aliases:
   quaqc: /usr/local/bin/quaqc

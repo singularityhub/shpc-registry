@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/vitessce-python
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for vitessce-python
 latest:
-  3.9.8--pyhdfd78af_0: 
-    sha256:6eae33369ac4d4e08afca8aaeb954d3d264fa4e8239384a41f95412110c4f6b7
+  3.10.0--pyhdfd78af_0: 
+    sha256:4b2519e4995ebf31b3c1442d44a3b966c64a691a0eb0a5c3b97dd6151137a8ae
 tags:
   3.7.7--pyhdfd78af_0: 
     sha256:583c2c1e1c946c0e4db7ea7fde392590809477afe68300f8caa901155e6a4333
@@ -19,6 +19,10 @@ tags:
     sha256:4f1d833f0a65bdd8dd0e12b3458553e1c31c3272390ac2ef5420d227fc4aa2f4
   3.9.8--pyhdfd78af_0: 
     sha256:6eae33369ac4d4e08afca8aaeb954d3d264fa4e8239384a41f95412110c4f6b7
+  3.10.0--pyhdfd78af_0: 
+    sha256:4b2519e4995ebf31b3c1442d44a3b966c64a691a0eb0a5c3b97dd6151137a8ae
+  3.9.9--pyhdfd78af_0: 
+    sha256:8551ec18e109779451ebf430873a896f7639cf5cbbd2cfc02e8ac48881f478c8
 docker: quay.io/biocontainers/vitessce-python
 aliases:
   black: /usr/local/bin/black
