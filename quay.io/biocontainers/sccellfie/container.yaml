@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/sccellfie
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for sccellfie
 latest:
-  0.6.3--pyhdfd78af_2: 
-    sha256:9fef61870744cd97d94ff9c4e9ff9fa23854c61b9f219cd1443c139cee858154
+  0.7.0--py: 
+    sha256:3f9f00348b076cd23215f3ad23bda41313b0416f3b743998933e1f4c4b38fe77
 tags:
   0.5.0--pyhdfd78af_0: 
     sha256:66df1056614ec347243ebe054fb07281d75adf49a9db58eb6b5a0d45e65264ab
@@ -13,6 +13,8 @@ tags:
     sha256:d2d8aa203b0e6e7aa71749f9dd65b35800b074c05abb85edac2cdf8ff3ba7876
   0.6.3--pyhdfd78af_2: 
     sha256:9fef61870744cd97d94ff9c4e9ff9fa23854c61b9f219cd1443c139cee858154
+  0.7.0--py: 
+    sha256:3f9f00348b076cd23215f3ad23bda41313b0416f3b743998933e1f4c4b38fe77
 docker: quay.io/biocontainers/sccellfie
 aliases:
   depinfo: /usr/local/bin/depinfo

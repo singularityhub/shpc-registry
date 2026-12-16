@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/zipstrain
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for zipstrain
 latest:
-  1.3.0--pyhdfd78af_0: 
-    sha256:2df1150bcfa3273345d880700fbe8ace7cefbb33a71ec7f4962808a01f0ca9f0
+  2.0.1--pyhdfd78af_0: 
+    sha256:3cd9fcfacba6a75af8509fe231bc45bc1f7419bb8df57847da9aed7256409726
 tags:
   0.1.7--pyhdfd78af_0: 
     sha256:62d0291f0b911ed895e5b4794b8a10c582565ee40e69e41e1a7509702675d1e8
@@ -39,6 +39,8 @@ tags:
     sha256:2df1150bcfa3273345d880700fbe8ace7cefbb33a71ec7f4962808a01f0ca9f0
   1.2.3--pyhdfd78af_0: 
     sha256:e36919ced873ed311ed7f98ea7b3c7212d9e82e3ca8de7e69c51db653bd0e2b1
+  2.0.1--pyhdfd78af_0: 
+    sha256:3cd9fcfacba6a75af8509fe231bc45bc1f7419bb8df57847da9aed7256409726
 docker: quay.io/biocontainers/zipstrain
 aliases:
   zipstrain: /usr/local/bin/zipstrain

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/fasta_windows
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for fasta_windows
 latest:
-  0.2.4--h7b50bb2_4: 
-    sha256:23448fb0737c4e68ba20526d57939fbfba246b1e5998e7bf915af214d2657d5b
+  0.4.1--hfa8f182_0: 
+    sha256:b000bc103c311bfd39e5208b4886cf760d87312a9bba4b753b359fe4710fdd27
 tags:
   0.2.4--hec16e2b_1: 
     sha256:cdcbceb94d381b3a24fcdd25694d1cbb2a86f00bc2f5d81da0b23d58340e0445
@@ -11,6 +11,8 @@ tags:
     sha256:1779fac716a9724c924a0e446f2ffe9cf6201901cb0a882a0c1b9e5e064a9979
   0.2.4--h7b50bb2_4: 
     sha256:23448fb0737c4e68ba20526d57939fbfba246b1e5998e7bf915af214d2657d5b
+  0.4.1--hfa8f182_0: 
+    sha256:b000bc103c311bfd39e5208b4886cf760d87312a9bba4b753b359fe4710fdd27
 docker: quay.io/biocontainers/fasta_windows
 aliases:
   fasta_windows: /usr/local/bin/fasta_windows

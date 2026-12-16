@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/gtfparse
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for gtfparse
 latest:
-  3.1.0--pyhdfd78af_0: 
-    sha256:55e08ebee76e69ffb173a42b76508695f96982cfdf4c2997ceae338af681c143
+  3.4.5--py: 
+    sha256:81df130d296df9d5c3e413e63ab218f0258096b134dda023b60e05826a4185ea
 tags:
   1.2.1--pyh864c0ab_0: 
     sha256:1a7bf400b3710a919b5ff4d188fc72bb9627430a1f83c719401fc4eac451e2f6
@@ -35,6 +35,14 @@ tags:
     sha256:55e08ebee76e69ffb173a42b76508695f96982cfdf4c2997ceae338af681c143
   3.0.5--pyhdfd78af_0: 
     sha256:b8d500416e014d9ab2b37dad27efc93afde03dc7a4a3dcd91b366f97b40e8338
+  3.4.5--py: 
+    sha256:81df130d296df9d5c3e413e63ab218f0258096b134dda023b60e05826a4185ea
+  3.3.3--pyhdfd78af_0: 
+    sha256:b4864c1d7d61f6b77d18395e0f216dbe508435c98a3d0eea8906db81e9691886
+  3.2.0--pyhdfd78af_0: 
+    sha256:2f8cbc1371a53434d74c4a4b859658a808305fcb6bdd2b6c02dd4c48869918ff
+  3.1.2--pyhdfd78af_0: 
+    sha256:9332978fd1264e0549b210192ef3eb48d6cae65336ee1a05073a9defd8b42cd5
 docker: quay.io/biocontainers/gtfparse
 aliases:
   f2py3.8: /usr/local/bin/f2py3.8

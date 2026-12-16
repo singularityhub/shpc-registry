@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/sam-tagger
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for sam-tagger
 latest:
-  0.8.0--pyhdfd78af_0: 
-    sha256:f7c644db5c7e5734e5659627427ff9a294f4b5feb38adb9dce7cdd1dba553143
+  0.11.0--py: 
+    sha256:2a1733ecfd25e01792f4cfac3fe924db8258b573ea6e22eef9b4344697cac0e5
 tags:
   0.2.0--pyhdfd78af_0: 
     sha256:273d90dffb414bb2eec4acd2d6cdf9bfb3538542c08337f1056b1e1d5dca28df
@@ -15,6 +15,12 @@ tags:
     sha256:8a147c849c6255c122cf69b8259881a3d654ea0bae3bff7dcdf7e60e341a3e09
   0.3.0--pyhdfd78af_0: 
     sha256:57f3074efe0e10d96de909c1420a4113c565f2acb8aa729dcaf46bbceece2fc2
+  0.11.0--py: 
+    sha256:2a1733ecfd25e01792f4cfac3fe924db8258b573ea6e22eef9b4344697cac0e5
+  0.10.1--pyhdfd78af_0: 
+    sha256:fadd825b1a96b1314cb66ce05afc15524342247bfc7ad9d56a91f1e831c2efed
+  0.9.0--pyhdfd78af_0: 
+    sha256:3daf8c8d5a05e1dd3d3a6828e8e811e97222d828f28a1506851eeca403bb1c83
 docker: quay.io/biocontainers/sam-tagger
 aliases:
   cyclopts: /usr/local/bin/cyclopts

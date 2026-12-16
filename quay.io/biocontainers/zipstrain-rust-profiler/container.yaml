@@ -3,11 +3,13 @@ maintainer: '@vsoch'
 description: singularity registry hpc automated addition for 
   zipstrain-rust-profiler
 latest:
-  0.1.0--py314h9fe5951_0: 
-    sha256:21de01cf4162f7c032cc1fcd2f3062c673480d476e58d46f14f488ecf49a947b
+  0.2.0--py313h19c9229_0: 
+    sha256:29c3d38464d1ced5c59d56cc834d50fa5287527f9e3eda905400bfb39cf77299
 tags:
   0.1.0--py314h9fe5951_0: 
     sha256:21de01cf4162f7c032cc1fcd2f3062c673480d476e58d46f14f488ecf49a947b
+  0.2.0--py313h19c9229_0: 
+    sha256:29c3d38464d1ced5c59d56cc834d50fa5287527f9e3eda905400bfb39cf77299
 docker: quay.io/biocontainers/zipstrain-rust-profiler
 aliases:
   zipstrain: /usr/local/bin/zipstrain

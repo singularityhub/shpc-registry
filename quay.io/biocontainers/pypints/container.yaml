@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pypints
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for pypints
 latest:
-  1.2.1--pyh7e72e81_0: 
-    sha256:22dce64c50c75b6eb3c6b3c48eda039c64993b660d29c3377ae9c7aa245fd60d
+  1.3.0--pyh106432d_0: 
+    sha256:7fd43ac4cdbe0ee2689eaacef7f44b4a6e0aca08992f5b33b4c0fb3fe94bcabc
 tags:
   1.1.8--pyh7cba7a3_0: 
     sha256:c2a0f88405540b7849707f7ed898c142eabadcb4fd666c45315c497a79fa6b44
@@ -15,6 +15,8 @@ tags:
     sha256:e7218f68e618d3a0b180f42762929d00d4023eb33cd03b89c384f1a9291d388b
   1.2.1--pyh7e72e81_0: 
     sha256:22dce64c50c75b6eb3c6b3c48eda039c64993b660d29c3377ae9c7aa245fd60d
+  1.3.0--pyh106432d_0: 
+    sha256:7fd43ac4cdbe0ee2689eaacef7f44b4a6e0aca08992f5b33b4c0fb3fe94bcabc
 docker: quay.io/biocontainers/pypints
 aliases:
   pints_boundary_extender: /usr/local/bin/pints_boundary_extender

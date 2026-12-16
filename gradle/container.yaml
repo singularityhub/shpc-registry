@@ -4,116 +4,102 @@ maintainer: '@vsoch'
 description: Gradle is a build tool with a focus on build automation and support
   for multi-language development.
 latest:
-  jdk-25-and-27: 'crane digest gradle:jdk-25-and-27: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  jdk-25-and-27: 
+    sha256:d0f117cece588abdb6e25175a26a803649387f3e0b1db7d1b940ea7935dee323
 tags:
-  7.0.0-hotspot: 'crane digest gradle:7.0.0-hotspot: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7.0.1-hotspot: 'crane digest gradle:7.0.1-hotspot: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7.0.2-hotspot: 'crane digest gradle:7.0.2-hotspot: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7.1.0-hotspot: 'crane digest gradle:7.1.0-hotspot: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7.1.1-hotspot: 'crane digest gradle:7.1.1-hotspot: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7.2.0: 'crane digest gradle:7.2.0: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7.3.0: 'crane digest gradle:7.3.0: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7.3.3: 'crane digest gradle:7.3.3: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7.4.0: 'crane digest gradle:7.4.0: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  latest: 'crane digest gradle:latest: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  '7': 'crane digest gradle:7: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7-jdk17: 'crane digest gradle:7-jdk17: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7-jdk16: 'crane digest gradle:7-jdk16: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7-jdk11: 'crane digest gradle:7-jdk11: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7-jdk-openj9: 'crane digest gradle:7-jdk-openj9: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7-jdk18: 'crane digest gradle:7-jdk18: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  7-jdk19: 'crane digest gradle:7-jdk19: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  '8': 'crane digest gradle:8: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk19: 'crane digest gradle:8-jdk19: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk17: 'crane digest gradle:8-jdk17: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk11: 'crane digest gradle:8-jdk11: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk8: 'crane digest gradle:8-jdk8: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk21: 'crane digest gradle:8-jdk21: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk20: 'crane digest gradle:8-jdk20: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk-21-and-22: 'crane digest gradle:8-jdk-21-and-22: TOOMANYREQUESTS: You have
-    reached your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk22: 'crane digest gradle:8-jdk22: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk23: 'crane digest gradle:8-jdk23: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk-21-and-23-alpine: 'crane digest gradle:8-jdk-21-and-23-alpine: TOOMANYREQUESTS:
-    You have reached your unauthenticated pull rate limit. Sign in for a higher limit:
-    https://www.docker.com/increase-rate-limit'
-  8-jdk-lts-and-current-corretto-al2023: 'crane digest gradle:8-jdk-lts-and-current-corretto-al2023:
-    TOOMANYREQUESTS: You have reached your unauthenticated pull rate limit. Sign in
-    for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk-21-and-23: 'crane digest gradle:8-jdk-21-and-23: TOOMANYREQUESTS: You have
-    reached your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk-21-and-24: 'crane digest gradle:8-jdk-21-and-24: TOOMANYREQUESTS: You have
-    reached your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk24: 'crane digest gradle:8-jdk24: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  8-jdk23-alpine: 'crane digest gradle:8-jdk23-alpine: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  '9': 'crane digest gradle:9: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  9-jdk24: 'crane digest gradle:9-jdk24: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  9-jdk-21-and-24: 'crane digest gradle:9-jdk-21-and-24: TOOMANYREQUESTS: You have
-    reached your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  9-jdk-lts-and-current-corretto-al2023: 'crane digest gradle:9-jdk-lts-and-current-corretto-al2023:
-    TOOMANYREQUESTS: You have reached your unauthenticated pull rate limit. Sign in
-    for a higher limit: https://www.docker.com/increase-rate-limit'
-  9-jdk17: 'crane digest gradle:9-jdk17: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  9-jdk-25-and-25: 'crane digest gradle:9-jdk-25-and-25: TOOMANYREQUESTS: You have
-    reached your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  9-jdk24-corretto-al2023: 'crane digest gradle:9-jdk24-corretto-al2023: TOOMANYREQUESTS:
-    You have reached your unauthenticated pull rate limit. Sign in for a higher limit:
-    https://www.docker.com/increase-rate-limit'
-  9-jdk26: 'crane digest gradle:9-jdk26: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  9-jdk-25-and-26: 'crane digest gradle:9-jdk-25-and-26: TOOMANYREQUESTS: You have
-    reached your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  jdk-25-and-26: 'crane digest gradle:jdk-25-and-26: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  jdk-25-and-25-alpine: 'crane digest gradle:jdk-25-and-25-alpine: TOOMANYREQUESTS:
-    You have reached your unauthenticated pull rate limit. Sign in for a higher limit:
-    https://www.docker.com/increase-rate-limit'
-  9-jdk26-ubi: 'crane digest gradle:9-jdk26-ubi: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  jdk-25-and-25-noble: 'crane digest gradle:jdk-25-and-25-noble: TOOMANYREQUESTS:
-    You have reached your unauthenticated pull rate limit. Sign in for a higher limit:
-    https://www.docker.com/increase-rate-limit'
-  jdk-25-and-27: 'crane digest gradle:jdk-25-and-27: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  jdk-25-and-25: 'crane digest gradle:jdk-25-and-25: TOOMANYREQUESTS: You have reached
-    your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  9-jdk27: 'crane digest gradle:9-jdk27: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  jdk11: 'crane digest gradle:jdk11: TOOMANYREQUESTS: You have reached your unauthenticated
-    pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
-  9-jdk-25-and-27: 'crane digest gradle:9-jdk-25-and-27: TOOMANYREQUESTS: You have
-    reached your unauthenticated pull rate limit. Sign in for a higher limit: https://www.docker.com/increase-rate-limit'
+  7.0.0-hotspot: 
+    sha256:cef49a7bdb0c53dc0d64ed24f375fb0fdd6e3489d0b4fcd393f0c8c09be11320
+  7.0.1-hotspot: 
+    sha256:f3207f774a8ceb3286e0b65ca1864cfab639797a307c3d505bc6775adfb28d66
+  7.0.2-hotspot: 
+    sha256:b36aabaa3f4b333aae071be8658ad2fa558bcaea9e31b3e8dc42f6e7846cbd01
+  7.1.0-hotspot: 
+    sha256:92c0f3381fd8db612dac10b5b584d68376c192bae6b1a11b2190780a60411fe4
+  7.1.1-hotspot: 
+    sha256:19d9bdf24a291e5d7ac758c8d0c7d8f2f5d641b130d17b556dbab2c49701bf3e
+  7.2.0: sha256:67de4380b26d2b5406077cf5439b3488d139f7fedd9bdb8ddfadbe277750ede8
+  7.3.0: sha256:1f65f4991aa496cf835cbce10290bdc71c1cb526b4df807d97c4f51b863f2399
+  7.3.3: sha256:8d037a3bd86fc48b591ad778d6eb6130e641bad1be546923e6d097a7ad7708eb
+  7.4.0: sha256:5248d0e8f7f6ad2095c3a053d5461daa17b02097410f0e9f6397f8f4dedc34bf
+  latest: 
+    sha256:252142bf1c383d09281569bafad41e4cd4e5bb1e08f275fe3e735adb761e20e4
+  '7': sha256:4a69879ab8c693f03bfed585209f221e3d2be20a7cab1e39be7086e89be50ad9
+  7-jdk17: 
+    sha256:4a69879ab8c693f03bfed585209f221e3d2be20a7cab1e39be7086e89be50ad9
+  7-jdk16: 
+    sha256:f174c0dcf9a84b4035f1fcb62f0340ddc69c0b93320e0d35f097d20ce2ca89d5
+  7-jdk11: 
+    sha256:8a25d9da40e2ce1ae24d3ef93bf1c1cb00814c8d9d5611763b20e812b59c85fa
+  7-jdk-openj9: 
+    sha256:acd908af42e1bee2f841eeac031d41317ab3fddcc3ec9d0d4e1cb4b28be24f5f
+  7-jdk18: 
+    sha256:f3c6308a57fa86af3c05ed1746cd041035074ed932cb9fecc0a0efedad35955e
+  7-jdk19: 
+    sha256:71af39c788a072e2ac641a4f87fa9d2a71fc46c017a5041c7aab3ff4fd36c666
+  '8': sha256:55ee218d766c282a5fd00e97183aa6a47f33aca36913185805564ceda4c3ce22
+  8-jdk19: 
+    sha256:c241e5fb467405a0388618854931d392af82cc22869e658f20a65e062a660550
+  8-jdk17: 
+    sha256:523c2793f62ee933073ae8858dbf9f05264d8de004a583c04d550b554ace9b29
+  8-jdk11: 
+    sha256:ffd1b99b2a0450d9a239acf7f4a531b241917a8c0404f1cda781ab731ae7c260
+  8-jdk8: 
+    sha256:e27755b242ec2fdd08f051f27a0c61b6792081e5a896e995cc40304578ab43e8
+  8-jdk21: 
+    sha256:55ee218d766c282a5fd00e97183aa6a47f33aca36913185805564ceda4c3ce22
+  8-jdk20: 
+    sha256:c4aec619101a1b52872ef6e9687797e8e36c0b44649046e95001a797bd4697c8
+  8-jdk-21-and-22: 
+    sha256:78e6a7c94a729be925ffd6aa65c14ae8cd6beeced3189da520778fbe245ff3d9
+  8-jdk22: 
+    sha256:6d83e27c9cdf45c7031539e55d2a15816c96e31633b360063c020c8021588729
+  8-jdk23: 
+    sha256:0f425ccb62f893bce5a79473c9fedb7cbeea54fdbb73137dbc38b4aaadce28f9
+  8-jdk-21-and-23-alpine: 
+    sha256:5e4e81be16c7d52628aab92f944fec90ebc94029b7926e530ac94b1527967c01
+  8-jdk-lts-and-current-corretto-al2023: 
+    sha256:59b5e7cfa20a138ae75a3423fd3a5f8c637a6a608013af586c0b758b39cbdcaf
+  8-jdk-21-and-23: 
+    sha256:efbced37dad6dd848ce8a9cc71246ac7e0c8b32d139248eb1982262e1e22ec4d
+  8-jdk-21-and-24: 
+    sha256:0012b3a986d815eeedc6a83377054d49741ecd86dfb3098bd9aded66936d3c2a
+  8-jdk24: 
+    sha256:2968ab57ef9379b6e67eb9c5b25602d0068a5c754098c4939d00e35e8390a297
+  8-jdk23-alpine: 
+    sha256:2deae0129d5d2659e5aa890138420398708c7ab54250985bbfb08046611d8e27
+  '9': sha256:252142bf1c383d09281569bafad41e4cd4e5bb1e08f275fe3e735adb761e20e4
+  9-jdk24: 
+    sha256:953074cd7f2c535927c780ed42bf3b18d0740a1704400d20163c8830197e0f82
+  9-jdk-21-and-24: 
+    sha256:117301c857529dcce8a55c025a7d3973563b030b67dd04fa4bdf908a074f5f98
+  9-jdk-lts-and-current-corretto-al2023: 
+    sha256:49fd6620f7351fa0a2aeb097c447413f9739168eb0254959c522bd7b9c6cd207
+  9-jdk17: 
+    sha256:b1519855caf683f916cbcc89eabf01fd83ee711ab8a7dcbfd0104ffb605f9436
+  9-jdk-25-and-25: 
+    sha256:57c4bd434ea3b77a41796375c4f95a74b3ad6693a6f33595fd6129a74a3d7044
+  9-jdk24-corretto-al2023: 
+    sha256:1cb07694eb53dfbb6a0f55204c3594260a19b08c827e8cc1755f00dbac038c80
+  9-jdk26: 
+    sha256:4a99e2316ef499f21022806b1e677c9b7db0c4b0e0df302c50c1c11e73de6cca
+  9-jdk-25-and-26: 
+    sha256:028feac2cc281e99287e2f9386fe01ee80942b813613f150555fc3d3a5939265
+  jdk-25-and-26: 
+    sha256:028feac2cc281e99287e2f9386fe01ee80942b813613f150555fc3d3a5939265
+  jdk-25-and-25-alpine: 
+    sha256:7f91b04af7f7c9647fd94f8ab5e5b1255a864fe5d834d916c1581d9c3a6f67e6
+  9-jdk26-ubi: 
+    sha256:d8bc0c0fd75bb584c77b0299050a6267836812cbf290b1b85c2b683750a43997
+  jdk-25-and-25-noble: 
+    sha256:57c4bd434ea3b77a41796375c4f95a74b3ad6693a6f33595fd6129a74a3d7044
+  jdk-25-and-27: 
+    sha256:d0f117cece588abdb6e25175a26a803649387f3e0b1db7d1b940ea7935dee323
+  jdk-25-and-25: 
+    sha256:57c4bd434ea3b77a41796375c4f95a74b3ad6693a6f33595fd6129a74a3d7044
+  9-jdk27: 
+    sha256:f6bce16008d443acca1573b1acfa57d40bdd286bbe79b36a935222eceb0b6aec
+  jdk11: sha256:7aba0f18a3152ae9c65b7199e416479649a61d3eaa9894561e23df802089a64e
+  9-jdk-25-and-27: 
+    sha256:d0f117cece588abdb6e25175a26a803649387f3e0b1db7d1b940ea7935dee323
 aliases:
   gradle: /usr/bin/gradle
