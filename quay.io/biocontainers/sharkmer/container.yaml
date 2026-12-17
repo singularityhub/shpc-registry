@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/sharkmer
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for sharkmer
 latest:
-  3.2.1--h54198d6_0: 
-    sha256:193f169aae3413bde1b0ae1bf76bf1882e06d20768b08199a51cbd6f7751613d
+  4.2.0--h54198d6_0: 
+    sha256:d0191a8c82b1ef5a20785712f4a6e856ce21f547f3154fe853c95a8048d7fb65
 tags:
   1.0.1--h4349ce8_0: 
     sha256:1e969bb0e62b66dcf71b97db150e8b4f03511d25f9c63ae854ae219eafb67b40
@@ -17,6 +17,12 @@ tags:
     sha256:82b415460019c33d467140502a4cf8cb2bf76d97c6afa0ea63115ffbfdd08171
   3.2.1--h54198d6_0: 
     sha256:193f169aae3413bde1b0ae1bf76bf1882e06d20768b08199a51cbd6f7751613d
+  4.2.0--h54198d6_0: 
+    sha256:d0191a8c82b1ef5a20785712f4a6e856ce21f547f3154fe853c95a8048d7fb65
+  4.1.0--h54198d6_0: 
+    sha256:9302b9a7eff56023094bef7c871356a26b278294218db036c37ce77cf5e664c3
+  4.0.0--h54198d6_1: 
+    sha256:b92bc80b93cb77696883813e6f381e243841b537ab65a3dd95171607eb8499a1
 docker: quay.io/biocontainers/sharkmer
 aliases:
   sharkmer: /usr/local/bin/sharkmer

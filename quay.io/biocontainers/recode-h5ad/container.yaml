@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/recode-h5ad
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for recode-h5ad
 latest:
-  0.1.6--pyhcca532d_0: 
-    sha256:4a6e91d0cac503257ccf3d30db31217d1d967bc677e19c57f1ae54ea86aebb47
+  0.1.10--pyhcca532d_0-amd64: 
+    sha256:a77fcd18ed683eedd2038c6bcea26de694b7f62abc892035bc72365789d352c8
 tags:
   0.1.2--pyhcca532d_0: 
     sha256:695c2f44ad9ec520a16d4418d1fdff494b726c794fc582323865ccda34e05e0b
@@ -11,6 +11,8 @@ tags:
     sha256:c46fac9c184441caf561040d6e7f4c2dbe7e90ce7fa9c84a0a6a2e0f9986b45e
   0.1.6--pyhcca532d_0: 
     sha256:4a6e91d0cac503257ccf3d30db31217d1d967bc677e19c57f1ae54ea86aebb47
+  0.1.10--pyhcca532d_0-amd64: 
+    sha256:a77fcd18ed683eedd2038c6bcea26de694b7f62abc892035bc72365789d352c8
 docker: quay.io/biocontainers/recode-h5ad
 aliases:
   recode_h5ad: /usr/local/bin/recode_h5ad

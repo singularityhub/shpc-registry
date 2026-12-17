@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/mirscore
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for mirscore
 latest:
-  0.3.7--hdfd78af_0: 
-    sha256:6a17b4a6671e60bd443f6eb1709bebb7735ec20a53d59c17815175fb593476dd
+  0.3.8--hdfd78af_0: 
+    sha256:0d2183464ed6207af46b9b31667475f9166280e2a12417ba4e1d2f6f26e19efc
 tags:
   0.3.0--hdfd78af_0: 
     sha256:fc7f9856831f67ca5a0f4c1f268d2e37a21014e6eed7cbaff838611a1df0ebb2
@@ -17,6 +17,8 @@ tags:
     sha256:7b3a65672a2b438a2e9ea7bf82a849c38cdc4d943ee187a7709682948aff1bf5
   0.3.7--hdfd78af_0: 
     sha256:6a17b4a6671e60bd443f6eb1709bebb7735ec20a53d59c17815175fb593476dd
+  0.3.8--hdfd78af_0: 
+    sha256:0d2183464ed6207af46b9b31667475f9166280e2a12417ba4e1d2f6f26e19efc
 docker: quay.io/biocontainers/mirscore
 aliases:
   RNAconsensus: /usr/local/bin/RNAconsensus

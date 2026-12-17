@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/enzywizard-batch
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for enzywizard-batch
 latest:
-  1.0.3--pyhdfd78af_1: 
-    sha256:34d803dc11da752f4d446f584adc2da8ce68916bfe0ba848a82d712ec747e41e
+  1.0.4--pyhdfd78af_0: 
+    sha256:1bcee92bbf428188791c6f2bbc52119d419a4bf684df7a9890570029ceeb600b
 tags:
   1.0.2--pyhdfd78af_0: 
     sha256:07abf69b90b4f9edb451e743e32c7962933de1fb46b9eb8199f06e585b119e68
@@ -13,6 +13,8 @@ tags:
     sha256:37945895437812b44843a22250fface9d2f18ee1649903d5aa80164bb922e27d
   1.0.3--pyhdfd78af_1: 
     sha256:34d803dc11da752f4d446f584adc2da8ce68916bfe0ba848a82d712ec747e41e
+  1.0.4--pyhdfd78af_0: 
+    sha256:1bcee92bbf428188791c6f2bbc52119d419a4bf684df7a9890570029ceeb600b
 docker: quay.io/biocontainers/enzywizard-batch
 aliases:
   enzywizard-batch: /usr/local/bin/enzywizard-batch

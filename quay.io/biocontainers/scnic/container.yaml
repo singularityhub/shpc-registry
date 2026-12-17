@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/scnic
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for scnic
 latest:
-  0.6.6--pyhdfd78af_0: 
-    sha256:21913756d94b4c15d328075d56ffa2c1d9138d078d3b204f711d89398ccaed47
+  1.0.0--pyhdfd78af_1: 
+    sha256:9bf7707c45f68df738b4174c47b888229acd060c828f5bb71a14d8e1c0695fdc
 tags:
   0.6.2--py_0: 
     sha256:94503fffd20fed02d570402120ad007ce339ceb533ac22eabe3d4e7ca4c6c426
@@ -11,6 +11,8 @@ tags:
     sha256:c028a9686991806c8f2bae83898bf072365686edcacffc9003b6616f3168cd0c
   0.6.6--pyhdfd78af_0: 
     sha256:21913756d94b4c15d328075d56ffa2c1d9138d078d3b204f711d89398ccaed47
+  1.0.0--pyhdfd78af_1: 
+    sha256:9bf7707c45f68df738b4174c47b888229acd060c828f5bb71a14d8e1c0695fdc
 docker: quay.io/biocontainers/scnic
 aliases:
   SCNIC_analysis.py: /usr/local/bin/SCNIC_analysis.py

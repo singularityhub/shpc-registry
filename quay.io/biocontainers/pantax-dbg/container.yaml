@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/pantax-dbg
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for pantax-dbg
 latest:
-  0.1.0--py312hc5ce804_0: 
-    sha256:1ea37bcaf43a2f6baf2094aabdd8e4e01b5b90435d87b09c878bb2ef5d14f0a8
+  0.1.2--py312hc5ce804_0-amd64: 
+    sha256:d2cd6c0f848a6dfb645e1d70cc615218c3bd3adcfe9b08cb5d54c35d7ed8d0a1
 tags:
   0.1.0--py312hc5ce804_0: 
     sha256:1ea37bcaf43a2f6baf2094aabdd8e4e01b5b90435d87b09c878bb2ef5d14f0a8
+  0.1.2--py312hc5ce804_0-amd64: 
+    sha256:d2cd6c0f848a6dfb645e1d70cc615218c3bd3adcfe9b08cb5d54c35d7ed8d0a1
 docker: quay.io/biocontainers/pantax-dbg
 aliases:
   find: /usr/local/bin/find

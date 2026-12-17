@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/spatial-continuum
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for spatial-continuum
 latest:
-  1.0.3--pyhdfd78af_0: 
-    sha256:626c9ecd89e96b49179ad2b4613a3cb0d3d6d8da6c1ad47c0abee6f670e79821
+  1.0.5--pyhdfd78af_0: 
+    sha256:670c7522d922519db5fe0bba28d58d60b3900a30f3bc0fede56801db89656710
 tags:
   1.0.3--pyhdfd78af_0: 
     sha256:626c9ecd89e96b49179ad2b4613a3cb0d3d6d8da6c1ad47c0abee6f670e79821
+  1.0.5--pyhdfd78af_0: 
+    sha256:670c7522d922519db5fe0bba28d58d60b3900a30f3bc0fede56801db89656710
 docker: quay.io/biocontainers/spatial-continuum
 aliases:
   cri-calc: /usr/local/bin/cri-calc

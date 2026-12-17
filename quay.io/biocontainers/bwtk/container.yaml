@@ -2,13 +2,15 @@ url: https://biocontainers.pro/tools/bwtk
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for bwtk
 latest:
-  1.8.2--h118bc1c_0: 
-    sha256:b667ac61992bb6d05c83bad81872881080786745ddbb836c41351abc3112d101
+  1.9.0--h118bc1c_0: 
+    sha256:aa1a25fccf8726b42a363dd3053f3891872353624deb20553300d3fb3ee7a88b
 tags:
   1.8.1--h9990f68_0: 
     sha256:0fa18ce25d0b93f877eb02359b616404abaa8319eb900939f87af0d6dc5c3a93
   1.8.2--h118bc1c_0: 
     sha256:b667ac61992bb6d05c83bad81872881080786745ddbb836c41351abc3112d101
+  1.9.0--h118bc1c_0: 
+    sha256:aa1a25fccf8726b42a363dd3053f3891872353624deb20553300d3fb3ee7a88b
 docker: quay.io/biocontainers/bwtk
 aliases:
   bwtk: /usr/local/bin/bwtk

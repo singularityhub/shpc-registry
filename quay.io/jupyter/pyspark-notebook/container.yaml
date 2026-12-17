@@ -4,11 +4,11 @@ maintainer: '@HasseJohansen'
 description: Jupyter PySpark Notebook from 
   https://github.com/jupyter/docker-stacks
 latest:
-  '2026-11-16': 
-    sha256:7f6b154d9d1da3fc255492f3e051a9ccb02806449aa183726966ff5a56de9dfb
+  '2026-12-15': 
+    sha256:461922a457d87f8c5293ec4ad1bbb4033ffedfa749aa56d337ac6e29985330ac
 tags:
   latest: 
-    sha256:7f6b154d9d1da3fc255492f3e051a9ccb02806449aa183726966ff5a56de9dfb
+    sha256:461922a457d87f8c5293ec4ad1bbb4033ffedfa749aa56d337ac6e29985330ac
   '2025-05-30': 
     sha256:aae52902c4ef29831c33c3e04f671ff104cc625611a09666b6eb58378ee813d3
   '2025-06-16': 
@@ -85,6 +85,10 @@ tags:
     sha256:7f6b154d9d1da3fc255492f3e051a9ccb02806449aa183726966ff5a56de9dfb
   '2026-10-18': 
     sha256:d661007449d4506ca299fc819afeaccd3d941bc431e6b3089a8fbd44c507a44c
+  '2026-12-15': 
+    sha256:461922a457d87f8c5293ec4ad1bbb4033ffedfa749aa56d337ac6e29985330ac
+  '2026-11-10': 
+    sha256:6b48d2a6ba3a8c61da576dce264bfaa96838e06c43f2d1e3fcf58ceb15afdbbf
 aliases:
 - name: run-notebook
   command: jupyter notebook --no-browser --port=$(shuf -i 2000-65000 -n 1) --ip 
