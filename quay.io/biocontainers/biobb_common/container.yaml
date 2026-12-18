@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/biobb_common
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for biobb_common
 latest:
-  5.3.3--pyhdfd78af_0: 
-    sha256:f855732e33cf80ca8bd23c0d078587bda9ec451c991806a216f7dff0fc7aaf9d
+  5.4.0--py: 
+    sha256:fbb15f09541df3c9cdb3fccc1a1ef650d6c64bcd77964e26be672992882dce07
 tags:
   3.8.1--pyhdfd78af_0: 
     sha256:85e5f6e5e5027591ec3651c77886149686dfbd7ca34b2dc397f491f3a9e9d16e
@@ -33,6 +33,10 @@ tags:
     sha256:bbc6b5a320a5e59f8c3aac10594c61c0e4523ab15979f0614d7553516b580a07
   5.3.3--pyhdfd78af_0: 
     sha256:f855732e33cf80ca8bd23c0d078587bda9ec451c991806a216f7dff0fc7aaf9d
+  5.4.0--py: 
+    sha256:fbb15f09541df3c9cdb3fccc1a1ef650d6c64bcd77964e26be672992882dce07
+  5.3.3--py: 
+    sha256:8cc773facacdf1d0809355edd6a7c9471e1cb67c8ccebbf85ef15e81145f0515
 docker: quay.io/biocontainers/biobb_common
 aliases:
   normalizer: /usr/local/bin/normalizer

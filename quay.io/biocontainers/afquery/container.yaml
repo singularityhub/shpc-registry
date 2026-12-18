@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/afquery
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for afquery
 latest:
-  0.7.0--pyhdfd78af_0: 
-    sha256:1ca6f73963bef472319b85151d55ffb154281438124d53dc9e3bbea9ac9bcc4d
+  0.8.0--py: 
+    sha256:4c0cacd732cde86fea9006b1a97aab6f3841f29ebbec875bc0a63cec94d1af8e
 tags:
   0.2.2--pyhdfd78af_0: 
     sha256:32c08dbd80b1bb8f263882eab861ee742a8c00f3acae11de8cc65bed5e68dc69
@@ -19,6 +19,14 @@ tags:
     sha256:1ca6f73963bef472319b85151d55ffb154281438124d53dc9e3bbea9ac9bcc4d
   0.6.0--pyhdfd78af_0: 
     sha256:fbfcf55d5033a050f772679a6978bc2754c3fc3e23b20e979ea5c78b4f32f677
+  0.8.0--py: 
+    sha256:4c0cacd732cde86fea9006b1a97aab6f3841f29ebbec875bc0a63cec94d1af8e
+  0.7.0--py: 
+    sha256:ba7f2c6810a26735e56473b03bd0dddd12bb42cdd19b550d6b816ad94bcfbdc5
+  0.6.0--py: 
+    sha256:8d777510c2bbb06705580c9801bbfe9031340f75296a01347c2ceac0d7cbe87c
+  0.5.0--py: 
+    sha256:ab1f785237372e657d65cd5ce1455d093d8ffd80c8320d51f5007120e9107791
 docker: quay.io/biocontainers/afquery
 aliases:
   afquery: /usr/local/bin/afquery

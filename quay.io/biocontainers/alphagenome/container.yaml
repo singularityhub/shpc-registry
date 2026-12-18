@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/alphagenome
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for alphagenome
 latest:
-  0.11.0--pyhdfd78af_0: 
-    sha256:4f8b0409c85c681844fd4f4cddea616e5a0d4c66acff86b2faf3cd466cac9e96
+  2.1.0--py: 
+    sha256:58104144a2be604ed445f81b60d3aed7d4bec1e79ffe4bf3ff8863965fcff8fc
 tags:
   0.5.1--pyhdfd78af_0: 
     sha256:8334179ce127b3396afde6202dcf1781ebfc8e0a8a1066897ab14e9a4c9ede25
@@ -19,6 +19,14 @@ tags:
     sha256:833948525800c32b1f6828083424c2a42b247fd12ce307ffdf0d280f8d7844a4
   0.11.0--pyhdfd78af_0: 
     sha256:4f8b0409c85c681844fd4f4cddea616e5a0d4c66acff86b2faf3cd466cac9e96
+  2.1.0--py: 
+    sha256:58104144a2be604ed445f81b60d3aed7d4bec1e79ffe4bf3ff8863965fcff8fc
+  2.0.0--py: 
+    sha256:281c706c4fcf4e7f4f95a588edd3f003b55a66b641a6fba6b46586d4ee46f31f
+  0.11.0--py: 
+    sha256:3d42d840fe60b6effcb73a7783fd7b496c7f9eda365af361aefdbedb980ce293
+  0.10.0--py: 
+    sha256:bfa7d7e9b559e8615c9f81f696241e06e056c90c361cd86f012e0904136edeb1
 docker: quay.io/biocontainers/alphagenome
 aliases:
   protoc-33.5.0: /usr/local/bin/protoc-33.5.0

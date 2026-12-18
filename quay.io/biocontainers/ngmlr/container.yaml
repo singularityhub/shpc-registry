@@ -17,6 +17,7 @@ tags:
     sha256:67d21a2b355fe836e0d39a05901d9898cd355fdc9433bbeaf3aacd3deeb90b11
   0.2.7--h077b44d_10: 
     sha256:a74cb275caae48fc350c3407188cc4f99ecfec75c13dbd66aa449a92e7d320ea
+  0.2.7: sha256:622c9a2ea8f423d87453183f0f552fdff5dcf38335b2dd5309f9fda1a4f65fdc
 docker: quay.io/biocontainers/ngmlr
 aliases:
   ngmlr: /usr/local/bin/ngmlr

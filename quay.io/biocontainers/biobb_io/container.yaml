@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/biobb_io
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for biobb_io
 latest:
-  5.3.2--pyhdfd78af_0: 
-    sha256:3c5c74f1c53b0c2eb502c52290e5113ee1929426660d9d99b75910ec3f43c1a9
+  5.4.0--py: 
+    sha256:f1fe98e56700f4b6e6a6969c48d25c39cdedb996a0012c96092ae081c59ad367
 tags:
   3.8.0--pyhdfd78af_0: 
     sha256:13301b1a4eba44ac98b4752e23035c338a962a34bd4add7b56233543255e1b94
@@ -35,6 +35,10 @@ tags:
     sha256:6b8d7e96c47af637a039c3037825e1ab8112a751c558c848847224538292c783
   5.3.2--pyhdfd78af_0: 
     sha256:3c5c74f1c53b0c2eb502c52290e5113ee1929426660d9d99b75910ec3f43c1a9
+  5.4.0--py: 
+    sha256:f1fe98e56700f4b6e6a6969c48d25c39cdedb996a0012c96092ae081c59ad367
+  5.3.2--py: 
+    sha256:ea9eac23ca1cee5444cc5adb379a909052eb3bd1c9cd2f1ccb15d883ec62c205
 docker: quay.io/biocontainers/biobb_io
 aliases:
   alphafold: /usr/local/bin/alphafold

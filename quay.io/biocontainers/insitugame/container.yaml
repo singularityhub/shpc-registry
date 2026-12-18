@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/insitugame
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for insitugame
 latest:
-  1.0.7--pyhdfd78af_0: 
-    sha256:ab442cf23985467d72cdfa51d97cfac3850a5be68776b68a5fc501fbfd744ef6
+  1.0.8--pyhdfd78af_0: 
+    sha256:74884b7677a734e7faa08e64fc95743e36f762ba4383ca43108a4a64e6ef90a8
 tags:
   1.0.7--pyhdfd78af_0: 
     sha256:ab442cf23985467d72cdfa51d97cfac3850a5be68776b68a5fc501fbfd744ef6
+  1.0.8--pyhdfd78af_0: 
+    sha256:74884b7677a734e7faa08e64fc95743e36f762ba4383ca43108a4a64e6ef90a8
 docker: quay.io/biocontainers/insitugame
 aliases:
   insitugame: /usr/local/bin/insitugame

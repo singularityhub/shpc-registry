@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/bioconductor-mirit
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for bioconductor-mirit
 latest:
-  1.6.2--r45h55fe1e3_0: 
-    sha256:0dff747e8a8a8e1f598bddcea068b5dd1402b6c93dd438f701290687636b4172
+  1.6.2--r45h55fe1e3_1-amd64: 
+    sha256:bb57d601640afb5f810871b9b44ac0e2e969aa5b4e9bcdc02e2f3f88131a9ae7
 tags:
   1.6.2--r45h55fe1e3_0: 
     sha256:0dff747e8a8a8e1f598bddcea068b5dd1402b6c93dd438f701290687636b4172
+  1.6.2--r45h55fe1e3_1-amd64: 
+    sha256:bb57d601640afb5f810871b9b44ac0e2e969aa5b4e9bcdc02e2f3f88131a9ae7
 docker: quay.io/biocontainers/bioconductor-mirit
 aliases:
   fc-genconf: /usr/local/bin/fc-genconf

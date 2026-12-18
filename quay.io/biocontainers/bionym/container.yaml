@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/bionym
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for bionym
 latest:
-  0.1.0--pyhdfd78af_0: 
-    sha256:54bddfca4747d8faf74d5d8c9bb0d90d25300b08c50eda62e97dea27a3bc387d
+  0.2.1--pyhdfd78af_0: 
+    sha256:b784ed3e83f48709e3ce2ba0e7eee3df337a7795f954809926b090b77d636c96
 tags:
   0.1.0--pyhdfd78af_0: 
     sha256:54bddfca4747d8faf74d5d8c9bb0d90d25300b08c50eda62e97dea27a3bc387d
+  0.2.1--pyhdfd78af_0: 
+    sha256:b784ed3e83f48709e3ce2ba0e7eee3df337a7795f954809926b090b77d636c96
 docker: quay.io/biocontainers/bionym
 aliases:
   bionym: /usr/local/bin/bionym

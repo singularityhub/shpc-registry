@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/tecap
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for tecap
 latest:
-  0.4.0--pyhdfd78af_1: 
-    sha256:92fe912abc2635ee26693f3bfabc5f629a04fcd799a72cf5691d426c1f2713d3
+  0.5.0--pyhdfd78af_0: 
+    sha256:e3bd38b5885edda363fe7d8aeed74430e06694888b4b16fd0ea392cab5fccbba
 tags:
   0.2.0--pyhdfd78af_0: 
     sha256:7490e32674e44a2f7786e80548fbe65d7c97eecdc045e201bffc0228904dcb1b
@@ -13,6 +13,8 @@ tags:
     sha256:ad1a78bc24f14971bcefb21888e430d1b660c91337b34ce4502e8130b24a6a50
   0.4.0--pyhdfd78af_1: 
     sha256:92fe912abc2635ee26693f3bfabc5f629a04fcd799a72cf5691d426c1f2713d3
+  0.5.0--pyhdfd78af_0: 
+    sha256:e3bd38b5885edda363fe7d8aeed74430e06694888b4b16fd0ea392cab5fccbba
 docker: quay.io/biocontainers/tecap
 aliases:
   tecap: /usr/local/bin/tecap

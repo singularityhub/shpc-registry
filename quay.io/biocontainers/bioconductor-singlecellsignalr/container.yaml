@@ -3,8 +3,8 @@ maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for 
   bioconductor-singlecellsignalr
 latest:
-  1.18.0--r44hdfd78af_0: 
-    sha256:c1eb270090752e745d97bd9ad5ab0be546a34e22539fcfdbcbc43d43e9e42259
+  2.0.1--r45hdfd78af_0-amd64: 
+    sha256:738f37fb9e6c28448d221da15415bc2b4ed0d262ae53a423800bd23f5391e524
 tags:
   1.6.0--r41hdfd78af_0: 
     sha256:28c73bdec67d2f64237f307f5a0fa88816aec095473498fae170bb74e6a4a9d8
@@ -16,4 +16,6 @@ tags:
     sha256:5df0f2473f41fc78050a7511cf59337ee19b62425bb842b97d328c735883b2db
   1.18.0--r44hdfd78af_0: 
     sha256:c1eb270090752e745d97bd9ad5ab0be546a34e22539fcfdbcbc43d43e9e42259
+  2.0.1--r45hdfd78af_0-amd64: 
+    sha256:738f37fb9e6c28448d221da15415bc2b4ed0d262ae53a423800bd23f5391e524
 docker: quay.io/biocontainers/bioconductor-singlecellsignalr

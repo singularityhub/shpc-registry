@@ -23,6 +23,7 @@ tags:
     sha256:266164fad01c26b29a98ea66d700fabf038c913dc51f6b3f28b5e589362c28e3
   1.1.2--hbefcdb2_4: 
     sha256:b57a24e663d258176f632cbd2161c9737ab4edfabffdac440db7d8f33461088a
+  1.1.2: sha256:4e12145ab0b45f1e64e014c0663dd1281ee9536a0080638243928f7bb5029a50
 docker: quay.io/biocontainers/tabixpp
 aliases:
   tabix++: /usr/local/bin/tabix++
