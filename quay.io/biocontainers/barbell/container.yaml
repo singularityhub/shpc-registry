@@ -15,6 +15,7 @@ tags:
     sha256:008ec4e9bf4a6735b358af081d5863d5dde5f772c4569bc6a9d47544c31a3ef9
   0.4.0--hfa8f182_0: 
     sha256:8f3104ab000cd2334ccbc53ee17d63e2cd32f9d496a4fa6d3c4cc10b10e3a907
+  0.4.0: sha256:d395f65d35968fd8f70c4ac41a4e171aa6bbbfe704f930b905c9c703d7e362f3
 docker: quay.io/biocontainers/barbell
 aliases:
   barbell: /usr/local/bin/barbell

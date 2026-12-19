@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pmultiqc
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for pmultiqc
 latest:
-  0.0.48--pyhdfd78af_0: 
-    sha256:b6ac57ad67526606cc5538d818c290cf84413ac559d5faee36788df918c2490c
+  0.0.49--py: 
+    sha256:d20631f4d59bb491275a763e10ef22ab644661ceb8a91a3205dba3560ef4edce
 tags:
   0.0.9--pyhdfd78af_0: 
     sha256:5a090cd18ad36694211f29ff1102d887b5404596ae3009e39a8b8cec8b4bde4a
@@ -43,6 +43,8 @@ tags:
     sha256:ce87e886463e978543a40626c039e30d166220310074050cfbed90e2756316bc
   0.0.48--pyhdfd78af_0: 
     sha256:b6ac57ad67526606cc5538d818c290cf84413ac559d5faee36788df918c2490c
+  0.0.49--py: 
+    sha256:d20631f4d59bb491275a763e10ef22ab644661ceb8a91a3205dba3560ef4edce
 docker: quay.io/biocontainers/pmultiqc
 aliases:
   parse_sdrf: /usr/local/bin/parse_sdrf

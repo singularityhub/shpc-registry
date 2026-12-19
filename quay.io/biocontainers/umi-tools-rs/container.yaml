@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/umi-tools-rs
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for umi-tools-rs
 latest:
-  2.0.2--hec9b1f2_0: 
-    sha256:3b1ec9d5f2201365af690d9dbfe8a6eb10a316696de5d4d91193cbe1cefdc8d9
+  2.1.0--hec9b1f2_0: 
+    sha256:10f59e2c424306aa038762c6988bc14ca40bfe0627bb76f585fb2f7333607fb1
 tags:
   1.1.0--hfa8f182_0: 
     sha256:297d684f8feff5d42f80c29ecc4f565b40efd0c745409a5f0ff3b01f6b243025
@@ -13,6 +13,8 @@ tags:
     sha256:08ccddc6b109d15218bdcfc6d8dee5b4e1d36e58c990715c99a74aceb60fe2cf
   2.0.2--hec9b1f2_0: 
     sha256:3b1ec9d5f2201365af690d9dbfe8a6eb10a316696de5d4d91193cbe1cefdc8d9
+  2.1.0--hec9b1f2_0: 
+    sha256:10f59e2c424306aa038762c6988bc14ca40bfe0627bb76f585fb2f7333607fb1
 docker: quay.io/biocontainers/umi-tools-rs
 aliases:
   umi-tools-rs: /usr/local/bin/umi-tools-rs

@@ -2,13 +2,17 @@ url: https://biocontainers.pro/tools/perl-timedate
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for perl-timedate
 latest:
-  2.35--pl5321hdfd78af_0: 
-    sha256:d716573b9d6807150e238c0245de19adcc32875891f8d7ffedc86e6b885cd224
+  2.38--pl5321hcbfc158_0-amd64: 
+    sha256:db0b888980da39f28f68afcb6f9c1298d186fb57ed56a7108031c96a40162c0a
 tags:
   2.33--pl5321hdfd78af_2: 
     sha256:1dece29855884a4a18fbb3552b4ca1d97aec8daa22efc44673fbd65da1a1555e
   2.35--pl5321hdfd78af_0: 
     sha256:d716573b9d6807150e238c0245de19adcc32875891f8d7ffedc86e6b885cd224
+  2.38--pl5321hcbfc158_0-amd64: 
+    sha256:db0b888980da39f28f68afcb6f9c1298d186fb57ed56a7108031c96a40162c0a
+  2.36--pl5321hcbfc158_0-amd64: 
+    sha256:c87ca8e1abf334a7f45597036b023906bda880aa6cbeec311234078db88fcab5
 docker: quay.io/biocontainers/perl-timedate
 aliases:
   perl5.32.1: /usr/local/bin/perl5.32.1

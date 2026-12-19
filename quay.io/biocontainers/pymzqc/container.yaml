@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/pymzqc
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for pymzqc
 latest:
-  1.0.3--pyhdfd78af_0: 
-    sha256:d9e2629b2b0d1c88a5bd681b7939e36152e1e81d2bab33d602b43d86cab75df2
+  1.1.0--pyhdfd78af_0: 
+    sha256:5fd957d95194f29e02cde16aed00e5d2c48666a208ee3f3b4a4adf4f4d1567fa
 tags:
   1.0.3--pyhdfd78af_0: 
     sha256:d9e2629b2b0d1c88a5bd681b7939e36152e1e81d2bab33d602b43d86cab75df2
+  1.1.0--pyhdfd78af_0: 
+    sha256:5fd957d95194f29e02cde16aed00e5d2c48666a208ee3f3b4a4adf4f4d1567fa
 docker: quay.io/biocontainers/pymzqc
 aliases:
   mzqc-fileinfo: /usr/local/bin/mzqc-fileinfo

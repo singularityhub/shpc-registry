@@ -15,6 +15,7 @@ tags:
     sha256:95a65bc43269286b01835fdbd4f1883b69f6a220adc850876287d2c745cfc1b2
   2.7.7--he65b2d3_1: 
     sha256:e1416078d3c11203e9860a825bb5c682ddeb6f69b56bb09b3c35d39be5d945f4
+  2.7.7: sha256:cd1c06a4cefa3e167c1633d94cd97fd434931c4e10ccbcf444ba81e5860d0a8d
 docker: quay.io/biocontainers/beast2
 aliases:
   applauncher: /usr/local/bin/applauncher

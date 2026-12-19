@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/ngs-chew
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for ngs-chew
 latest:
-  0.9.4--pyhdfd78af_0: 
-    sha256:033d70f038a2805ecd363be6524548b2168e0523d5d18e854660752027ab9788
+  0.10.0--pyhdfd78af_0: 
+    sha256:5f8823c7cf544775d78d8a774bf367e97a8531385e3ee2e0e32c479cc27f3fde
 tags:
   0.8.0--pyhdfd78af_0: 
     sha256:459e2b19a0ed61cd41d6696792ba40080e70dc5c57de5355eacb5d4a393d7a02
@@ -13,6 +13,8 @@ tags:
     sha256:90654795353a83e446493c18cdaa8a22dac9aef138208c9b049724487aa9ec29
   0.9.4--pyhdfd78af_0: 
     sha256:033d70f038a2805ecd363be6524548b2168e0523d5d18e854660752027ab9788
+  0.10.0--pyhdfd78af_0: 
+    sha256:5f8823c7cf544775d78d8a774bf367e97a8531385e3ee2e0e32c479cc27f3fde
 docker: quay.io/biocontainers/ngs-chew
 aliases:
   ngs-chew: /usr/local/bin/ngs-chew

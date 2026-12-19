@@ -3,8 +3,8 @@ maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for 
   bioconductor-annotationdbi
 latest:
-  1.74.0--r45hdfd78af_0: 
-    sha256:b8a36ec3aabcec092e7a7d0a89994141b8121011d60da68102ef3fe84daa53e1
+  1.74.0--r45: 
+    sha256:dff736efd069c43d3080cb4cae31fe79bea3d6061b9addaad6a94d251a06d3b0
 tags:
   1.56.2--r41hdfd78af_0: 
     sha256:f4754894b7675f9cc3de91ec2a27681c5cabb25190e225b63d78d2202eb771a2
@@ -20,4 +20,6 @@ tags:
     sha256:1868c5487637873de09fbf373ed3d860367e9a3fa310e74d8bcb1dba4f6db4e2
   1.74.0--r45hdfd78af_0: 
     sha256:b8a36ec3aabcec092e7a7d0a89994141b8121011d60da68102ef3fe84daa53e1
+  1.74.0--r45: 
+    sha256:dff736efd069c43d3080cb4cae31fe79bea3d6061b9addaad6a94d251a06d3b0
 docker: quay.io/biocontainers/bioconductor-annotationdbi

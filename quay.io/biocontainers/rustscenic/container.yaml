@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/rustscenic
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for rustscenic
 latest:
-  0.5.1--py313hfa8f182_0: 
-    sha256:2e2ac6c8179d6350c186986b7cae2fad8b3ce2f5c8713fe642e47f2494f53a36
+  0.7.0--py313hfa8f182_0: 
+    sha256:d1713f932bc9c730e8ada21f783d48cf6dc98049dc2d14c203823a4acf6dbdab
 tags:
   0.5.1--py313hfa8f182_0: 
     sha256:2e2ac6c8179d6350c186986b7cae2fad8b3ce2f5c8713fe642e47f2494f53a36
+  0.7.0--py313hfa8f182_0: 
+    sha256:d1713f932bc9c730e8ada21f783d48cf6dc98049dc2d14c203823a4acf6dbdab
 docker: quay.io/biocontainers/rustscenic
 aliases:
   rustscenic: /usr/local/bin/rustscenic

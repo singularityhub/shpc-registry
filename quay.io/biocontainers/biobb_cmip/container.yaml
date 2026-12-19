@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/biobb_cmip
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for biobb_cmip
 latest:
-  5.3.1--pyhdfd78af_0: 
-    sha256:f68a42742ed4641feb3924ebfbfa80342f43454200ebb3d47607d955c0b40d52
+  5.4.0--py: 
+    sha256:15885e7e2d15132ae4484b8037bd2a48ee01924da738f1ef37b71a26fb74433a
 tags:
   3.7.8--pyhdfd78af_0: 
     sha256:430bae684bf4158af6eb460f0426f336d4432a38004aaca692262f4ad1040cdc
@@ -31,6 +31,10 @@ tags:
     sha256:ffac24ab24eb0bea4141c7f519022a139888d7d62d172e05fe07326557d77815
   5.3.1--pyhdfd78af_0: 
     sha256:f68a42742ed4641feb3924ebfbfa80342f43454200ebb3d47607d955c0b40d52
+  5.4.0--py: 
+    sha256:15885e7e2d15132ae4484b8037bd2a48ee01924da738f1ef37b71a26fb74433a
+  5.3.1--py: 
+    sha256:423ca05f756424b4d53f0720bc97703518eafc9517bbe4b31003c6f03cc829cf
 docker: quay.io/biocontainers/biobb_cmip
 aliases:
   avgEpsGrid: /usr/local/bin/avgEpsGrid

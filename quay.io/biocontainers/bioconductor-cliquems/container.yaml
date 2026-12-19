@@ -3,8 +3,8 @@ maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for 
   bioconductor-cliquems
 latest:
-  1.24.0--r45h55fe1e3_1: 
-    sha256:0e37df4ef9852a2f1f5664aebc5b2899792c2c575de785be41db940d49e16512
+  1.24.0--r45: 
+    sha256:0eb9f571478f8e2aa7c8fa4f1cf27837a75e4db347196fc860157c5dc0111b41
 tags:
   1.8.0--r41hc247a5b_2: 
     sha256:03085b49b0d8db5862dd85033882f6a891a1bff797f238f93bfcb243813a1a68
@@ -22,6 +22,8 @@ tags:
     sha256:197ab60f9cf513d659cba4e908e451ec3b00796df154fe4dfe407030074fe05c
   1.24.0--r45h55fe1e3_1: 
     sha256:0e37df4ef9852a2f1f5664aebc5b2899792c2c575de785be41db940d49e16512
+  1.24.0--r45: 
+    sha256:0eb9f571478f8e2aa7c8fa4f1cf27837a75e4db347196fc860157c5dc0111b41
 docker: quay.io/biocontainers/bioconductor-cliquems
 aliases:
   zipcmp: /usr/local/bin/zipcmp

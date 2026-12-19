@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/dfast
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for dfast
 latest:
-  1.6.2--hdfd78af_0: 
-    sha256:3788f25494065fa846c0cfd5babdfd1a6c0ea1d778835d3b5f8e45284c50a89f
+  1.6.5--hdfd78af_0: 
+    sha256:d6c9029eae60f7b226d3f081db8a90e2a67a9c8b92a2283b15746b6a372b9540
 tags:
   1.2.7--h8b12597_0: 
     sha256:0359598d2542ec3b6fc6718e3524190d7ddfcec81e6a72097e29ebb4a2540bc7
@@ -43,6 +43,8 @@ tags:
     sha256:3b28161919a475bfb55ba44585738ca49175c0d0f52c88579f4bd8a9585aac35
   1.6.2--hdfd78af_0: 
     sha256:3788f25494065fa846c0cfd5babdfd1a6c0ea1d778835d3b5f8e45284c50a89f
+  1.6.5--hdfd78af_0: 
+    sha256:d6c9029eae60f7b226d3f081db8a90e2a67a9c8b92a2283b15746b6a372b9540
 docker: quay.io/biocontainers/dfast
 aliases:
   dfast: /usr/local/bin/dfast

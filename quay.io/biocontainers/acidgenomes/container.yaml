@@ -13,6 +13,8 @@ tags:
     sha256:f200af14876b88a036d2ff4d3051da8bd54dde24248ffdd85c8414168b58c473
   0.3.0--pyhdfd78af_0: 
     sha256:52dbae6e63ffd0f49df54c77a5f33ccb0b3474342f9dc6a46c573c1df77edcbf
+  0.4.0--py: 
+    sha256:e95dd649f9cd503fe5b5ee88a27626bb3b6ab9b17c7b9d513a2dd63689c6da04
 docker: quay.io/biocontainers/acidgenomes
 aliases:
   idna: /usr/local/bin/idna

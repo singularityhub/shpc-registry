@@ -3,8 +3,8 @@ maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for 
   perl-excel-writer-xlsx
 latest:
-  1.15--pl5321hdfd78af_0: 
-    sha256:b3dadcbb473c25457bdaf4531d12583ed9431c115a74637f7d45113d0f9d7a70
+  1.16--pl5321hcbfc158_0: 
+    sha256:b10e1a634f9493acd5b328aa13401c2454a843dcdf5006efcb002a519d6f24ec
 tags:
   1.09--pl5321hdfd78af_0: 
     sha256:4642b1f4c6f70520ed697d085abed0be8560b1eb31ccb865bc4b9aca418eef76
@@ -18,6 +18,8 @@ tags:
     sha256:71838b172324927eadefc1641d55973bf984fd6aa390019fa5a671a0afaf816b
   1.15--pl5321hdfd78af_0: 
     sha256:b3dadcbb473c25457bdaf4531d12583ed9431c115a74637f7d45113d0f9d7a70
+  1.16--pl5321hcbfc158_0: 
+    sha256:b10e1a634f9493acd5b328aa13401c2454a843dcdf5006efcb002a519d6f24ec
 docker: quay.io/biocontainers/perl-excel-writer-xlsx
 aliases:
   crc32: /usr/local/bin/crc32

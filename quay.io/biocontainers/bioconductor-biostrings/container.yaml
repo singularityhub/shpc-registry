@@ -3,8 +3,8 @@ maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for 
   bioconductor-biostrings
 latest:
-  2.80.2--r45h262fe30_0: 
-    sha256:3e73b06c95e4d6630541756cdbcabc1a89791b13cf8836b633a7508debf92bba
+  2.80.2--r45: 
+    sha256:b49c9359b5fa71e992b28950442dd02b0edec0eadce2073f16d5e5ece1f9e9aa
 tags:
   2.62.0--r41hc0cfd56_2: 
     sha256:38a4ef4ef521d979079946abc64b32a68ae0ffced7c4174cfc6c8df2a7026473
@@ -24,4 +24,6 @@ tags:
     sha256:546b2791de9ef92385f7548cae7767f67a7b491a4e2991a4c2f169bb4d09320d
   2.80.2--r45h262fe30_0: 
     sha256:3e73b06c95e4d6630541756cdbcabc1a89791b13cf8836b633a7508debf92bba
+  2.80.2--r45: 
+    sha256:b49c9359b5fa71e992b28950442dd02b0edec0eadce2073f16d5e5ece1f9e9aa
 docker: quay.io/biocontainers/bioconductor-biostrings

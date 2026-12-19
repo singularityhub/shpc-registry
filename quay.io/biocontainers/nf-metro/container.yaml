@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/nf-metro
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for nf-metro
 latest:
-  2.1.0--pyhdfd78af_0: 
-    sha256:2892aa3cfa723fd8a21486c1450c1a6bc8023d92485000401fd6868b9d68c6b8
+  3.3.0--pyhdfd78af_0: 
+    sha256:6fa5a66198f5d2f7f2220350d3176de22fa51bd0f6a8ffd04bed19ac76800005
 tags:
   0.4.7--pyhdfd78af_0: 
     sha256:b84af06300510b7d30ca9467bdc4d992c1345b17a7a0720bf58c78f086d85076
@@ -25,6 +25,14 @@ tags:
     sha256:2892aa3cfa723fd8a21486c1450c1a6bc8023d92485000401fd6868b9d68c6b8
   2.0.0--pyhdfd78af_0: 
     sha256:01b00df085934ddd758c3fc8272939193f3b18ad8396ff180f70952228d458f8
+  3.3.0--pyhdfd78af_0: 
+    sha256:6fa5a66198f5d2f7f2220350d3176de22fa51bd0f6a8ffd04bed19ac76800005
+  3.2.0--pyhdfd78af_0: 
+    sha256:336b9a609bbcfb013705f29204e73e55cd91458d02a2f8eb605905b429f150d5
+  3.1.0--pyhdfd78af_0: 
+    sha256:7f312aa1fb7fc1b2932ca6b25e6279a4824226d198de33627f6b88be182a4bad
+  3.0.0--pyhdfd78af_0: 
+    sha256:71959342964865fcb40a034123fbb54bf33f23c576c5b7e2478c8e0ac79db966
 docker: quay.io/biocontainers/nf-metro
 aliases:
   nf-metro: /usr/local/bin/nf-metro

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/srahunter
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for srahunter
 latest:
-  0.0.9--pyhdfd78af_0: 
-    sha256:54b0e5177994edb6196b045f60afc9f3b367ec201070164e654edff6b7023cc1
+  0.1.0--pyhdfd78af_0: 
+    sha256:d479b675f47e4ebcbbcd131434aceab539715437773a787d74ec1c96c6b4391e
 tags:
   0.0.2--pyhdfd78af_0: 
     sha256:8c7419267577e6fbeb027ec5405b5c2e9a469786bf61d65eac4c2d6d93811360
@@ -15,6 +15,8 @@ tags:
     sha256:179a70860427cd127b2222a5698f210a977b5469189c42e2661836d9101acb67
   0.0.9--pyhdfd78af_0: 
     sha256:54b0e5177994edb6196b045f60afc9f3b367ec201070164e654edff6b7023cc1
+  0.1.0--pyhdfd78af_0: 
+    sha256:d479b675f47e4ebcbbcd131434aceab539715437773a787d74ec1c96c6b4391e
 docker: quay.io/biocontainers/srahunter
 aliases:
   abi-dump.3: /usr/local/bin/abi-dump.3
