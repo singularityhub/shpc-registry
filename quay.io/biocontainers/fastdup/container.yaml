@@ -2,11 +2,11 @@ url: https://biocontainers.pro/tools/fastdup
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for fastdup
 latest:
-  1.0.0--hc033996_0: 
-    sha256:edc06762b4951f6ee33b9ebbabba323fdbf476f04c396fc6cf2e40e297c784f1
+  1.0.1: sha256:e5712bad6c865b9abd02977c58424e063600ffe2b6c9bf18aef770d293822f0c
 tags:
   1.0.0--hc033996_0: 
     sha256:edc06762b4951f6ee33b9ebbabba323fdbf476f04c396fc6cf2e40e297c784f1
+  1.0.1: sha256:e5712bad6c865b9abd02977c58424e063600ffe2b6c9bf18aef770d293822f0c
 docker: quay.io/biocontainers/fastdup
 aliases:
   fastdup: /usr/local/bin/fastdup

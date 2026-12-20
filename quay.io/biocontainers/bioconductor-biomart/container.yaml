@@ -3,8 +3,8 @@ maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for 
   bioconductor-biomart
 latest:
-  2.68.6--r45hdfd78af_0: 
-    sha256:1704cf626230afec974b22471017d6ea6e522a854adceea1c0be558ced337ca9
+  2.68.6--r45: 
+    sha256:933f183e2d5493da9c8bd932a1198b1ee01e732405566e76606f22521771e540
 tags:
   2.50.0--r41hdfd78af_0: 
     sha256:d8902dcd51bb7a7c86f7690660002569016dde35c8ec777185c00aa8f1a50e93
@@ -22,4 +22,6 @@ tags:
     sha256:82b18cac95698dc1de678f9dade1b83c5fd92e593963e8a9a95a0c516677de40
   2.68.6--r45hdfd78af_0: 
     sha256:1704cf626230afec974b22471017d6ea6e522a854adceea1c0be558ced337ca9
+  2.68.6--r45: 
+    sha256:933f183e2d5493da9c8bd932a1198b1ee01e732405566e76606f22521771e540
 docker: quay.io/biocontainers/bioconductor-biomart

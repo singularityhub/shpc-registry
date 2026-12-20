@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pypgx
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for pypgx
 latest:
-  0.27.0--pyh106432d_1: 
-    sha256:51441aea8798a131ce97234409d01674cda7949d34b50f06ebdd52fc0dc12485
+  0.28.0--pyh106432d_0: 
+    sha256:40c3eb1ee043d9e88c5679f157c930a9aab7d95586f1dad833876c85d616f2cc
 tags:
   0.9.0--pyh5e36f6f_0: 
     sha256:86f03a8935c7c972a8e1823eff4439c472b5cc86daff176929abf6a6f01957e2
@@ -35,6 +35,8 @@ tags:
     sha256:9c211e42fbda9888d2a7ebc8c65086789ad7e77c53816ac23a2988299050f5c1
   0.27.0--pyh106432d_1: 
     sha256:51441aea8798a131ce97234409d01674cda7949d34b50f06ebdd52fc0dc12485
+  0.28.0--pyh106432d_0: 
+    sha256:40c3eb1ee043d9e88c5679f157c930a9aab7d95586f1dad833876c85d616f2cc
 docker: quay.io/biocontainers/pypgx
 aliases:
   fuc: /usr/local/bin/fuc

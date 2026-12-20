@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/fiji-omero_ij
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for fiji-omero_ij
 latest:
-  5.8.6--hdfd78af_0: 
-    sha256:207c2afc1aeb422aad096245a907d6aa9580c351184a310e2d5543b87565545e
+  5.9.0--hdfd78af_0: 
+    sha256:f901a646eb99d49ea76df40edbf9ea793cc6f7382f076fb884685778353e26a1
 tags:
   5.8.0--hdfd78af_0: 
     sha256:4c12595f99a7dd2c5541f7ed2e330b4dc9222be400d69b6495f769d4779146d0
@@ -13,6 +13,8 @@ tags:
     sha256:5892dfe7bc093793fb9cd3fe75626825641c06e7f3bb25be6a1223b4900fd6ae
   5.8.6--hdfd78af_0: 
     sha256:207c2afc1aeb422aad096245a907d6aa9580c351184a310e2d5543b87565545e
+  5.9.0--hdfd78af_0: 
+    sha256:f901a646eb99d49ea76df40edbf9ea793cc6f7382f076fb884685778353e26a1
 docker: quay.io/biocontainers/fiji-omero_ij
 aliases:
   ImageJ: /usr/local/bin/ImageJ

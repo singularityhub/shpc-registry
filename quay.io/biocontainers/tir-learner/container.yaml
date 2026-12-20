@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/tir-learner
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for tir-learner
 latest:
-  4.08--hdfd78af_0: 
-    sha256:bdca85682b8ec24713bf0b1eab68f083a274a1cd6556eabc6a824f9ef185646c
+  '4.10': 
+    sha256:9e76f49fe24d9f0e102be90742311b43e4aea0fce2234ca2d707c92322a05c31
 tags:
   3.0.1--hdfd78af_0: 
     sha256:ecaaf1d2bd5733b3cd8e9f99a765aafa65471899ce333231cbf754c1af78caf2
@@ -31,6 +31,8 @@ tags:
     sha256:223181d37e1fac3c7632f4399bdc28e6284deacd097e07d9a334c5528b59d562
   4.04--hdfd78af_0: 
     sha256:1a8de11ffaba52484623f3f3bb5bf2b1030b84233ce151349492d2c89f31daca
+  '4.10': 
+    sha256:9e76f49fe24d9f0e102be90742311b43e4aea0fce2234ca2d707c92322a05c31
 docker: quay.io/biocontainers/tir-learner
 aliases:
   TIR-Learner: /usr/local/bin/TIR-Learner
