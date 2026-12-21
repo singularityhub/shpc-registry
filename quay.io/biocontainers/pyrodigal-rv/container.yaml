@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/pyrodigal-rv
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for pyrodigal-rv
 latest:
-  0.1.0--pyh7e72e81_0: 
-    sha256:0608fe0f96bbf42e7db6cd77f0c730ab36b5861eb1841eee014dd9edd6d3de12
+  0.1.1--py: 
+    sha256:bf639be378d07a1044199e52f2856d516fa80988d7893e91ee9533c5d48056b7
 tags:
   0.1.0--pyh7e72e81_0: 
     sha256:0608fe0f96bbf42e7db6cd77f0c730ab36b5861eb1841eee014dd9edd6d3de12
+  0.1.1--py: 
+    sha256:bf639be378d07a1044199e52f2856d516fa80988d7893e91ee9533c5d48056b7
 docker: quay.io/biocontainers/pyrodigal-rv
 aliases:
   pyrodigal-rv: /usr/local/bin/pyrodigal-rv

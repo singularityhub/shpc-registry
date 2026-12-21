@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/alphafill
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for alphafill
 latest:
-  2.3.1--h22e0808_0: 
-    sha256:10edd9704fb192ab910493717e3d3369c500f9a3b316fb2d835037f3de4d12d4
+  2.3.1--h22e0808_1-amd64: 
+    sha256:87924f77769cc3e483111737ace61cc3de1f4e5bb9ed55d87ee91e65c84027a9
 tags:
   2.2.0--haf24da9_0: 
     sha256:1e46f583b5b296af079d6d2820d56439c463220e7bd10223be92ae06d6509d13
@@ -11,6 +11,8 @@ tags:
     sha256:8ab4086fa5f51e66e26f3c7bc1d8c6cc45711a9f8f0669249be5088b4b7386a8
   2.3.1--h22e0808_0: 
     sha256:10edd9704fb192ab910493717e3d3369c500f9a3b316fb2d835037f3de4d12d4
+  2.3.1--h22e0808_1-amd64: 
+    sha256:87924f77769cc3e483111737ace61cc3de1f4e5bb9ed55d87ee91e65c84027a9
 docker: quay.io/biocontainers/alphafill
 aliases:
   alphafill: /usr/local/bin/alphafill

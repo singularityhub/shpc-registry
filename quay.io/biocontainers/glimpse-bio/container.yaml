@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/glimpse-bio
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for glimpse-bio
 latest:
-  2.0.1--ha5d29c5_3: 
-    sha256:bb9579de652942888a20e6add48387e790447589f99b492bb9fc257ba8f5904e
+  2.1.0--h735aee0_1: 
+    sha256:db1f26fffe7d73148676011c0c732147ea9c2ed59995e12e41b647b6af002b42
 tags:
   v1.1.1--hd3cd7f2_0: 
     sha256:31ea0d60db8f22d95c3d6cc8c4ca3899e7c4ee659169a00b93ba7c0e0fd1a207
@@ -19,6 +19,8 @@ tags:
     sha256:9fd05378c917a906cd4a4c6e68cdfbc768b99f25f4369aa7f4a1fec93bbe74ce
   2.0.1--ha5d29c5_3: 
     sha256:bb9579de652942888a20e6add48387e790447589f99b492bb9fc257ba8f5904e
+  2.1.0--h735aee0_1: 
+    sha256:db1f26fffe7d73148676011c0c732147ea9c2ed59995e12e41b647b6af002b42
 docker: quay.io/biocontainers/glimpse-bio
 aliases:
   GLIMPSE_chunk: /usr/local/bin/GLIMPSE_chunk

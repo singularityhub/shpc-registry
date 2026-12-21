@@ -3,11 +3,13 @@ maintainer: '@vsoch'
 description: singularity registry hpc automated addition for 
   turbo-picard-picard-shim
 latest:
-  0.1.15--hf5b135f_0: 
-    sha256:618e6b7a2be3b015711cb0523e7667aeab716a29a334f8db55b2cdece132df1d
+  0.1.23--hf5b135f_0: 
+    sha256:d6dde2e9ea52feaad383be5e5c1b7c41c5736a46d2d763e6d30118d2cc41b500
 tags:
   0.1.15--hf5b135f_0: 
     sha256:618e6b7a2be3b015711cb0523e7667aeab716a29a334f8db55b2cdece132df1d
+  0.1.23--hf5b135f_0: 
+    sha256:d6dde2e9ea52feaad383be5e5c1b7c41c5736a46d2d763e6d30118d2cc41b500
 docker: quay.io/biocontainers/turbo-picard-picard-shim
 aliases:
   turbo-picard: /usr/local/bin/turbo-picard

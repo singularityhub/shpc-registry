@@ -2,8 +2,7 @@ url: https://biocontainers.pro/tools/tidk
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for tidk
 latest:
-  0.3.2--hef77e2b_0: 
-    sha256:6378dc3fedde2a50efa25bb7d237b22f99f261f633907f1ca5ede55c94b5e870
+  0.5.1: sha256:4cf0bb7607279e92262cd29c6001e77f013fe9ccd40cba21ff4a12c5126e3737
 tags:
   0.2.1--h87f3376_1: 
     sha256:920d2cf7e33c7450eb5e85f7eaa5e30d9de2c2e765445d5b7e92c55bb8f3e5fc
@@ -23,6 +22,9 @@ tags:
     sha256:5fcf946f00167a7914a8d01a5e6f0d4a4a6a4dfefeacfc844fa087da8a8d03ea
   0.3.2--hef77e2b_0: 
     sha256:6378dc3fedde2a50efa25bb7d237b22f99f261f633907f1ca5ede55c94b5e870
+  0.5.1: sha256:4cf0bb7607279e92262cd29c6001e77f013fe9ccd40cba21ff4a12c5126e3737
+  0.3.3--hef77e2b_0: 
+    sha256:8d5b6e6aff8adb6e6f65c6e40ae1c6f5850be0d926022b6085d3d80641678f86
 docker: quay.io/biocontainers/tidk
 aliases:
   tidk: /usr/local/bin/tidk

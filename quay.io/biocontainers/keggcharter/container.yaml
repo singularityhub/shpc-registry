@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/keggcharter
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for keggcharter
 latest:
-  1.1.2--hdfd78af_0: 
-    sha256:89e8cbbb13aa4392f8ca83fa3f4e9bbae40672ef2d7cfcac7c7780c1a2f5a2b0
+  1.2.0--hdfd78af_0: 
+    sha256:53cdfd94ae4272a2ac6d746351edc1703a29e6b71542ba7763d4b5aa7e4d9635
 tags:
   0.4.0--hdfd78af_0: 
     sha256:5df9959b05dfafa90df13d270b008d606c42e23cfc3bda8c05ffffa407796233
@@ -27,6 +27,8 @@ tags:
     sha256:89e8cbbb13aa4392f8ca83fa3f4e9bbae40672ef2d7cfcac7c7780c1a2f5a2b0
   1.0.2--hdfd78af_0: 
     sha256:4facce2b683653e3194fa92c0cc481dcd008dd835116249ec68041b207d6474e
+  1.2.0--hdfd78af_0: 
+    sha256:53cdfd94ae4272a2ac6d746351edc1703a29e6b71542ba7763d4b5aa7e4d9635
 docker: quay.io/biocontainers/keggcharter
 aliases:
   KEGGCharter_prokaryotic_maps.txt: 

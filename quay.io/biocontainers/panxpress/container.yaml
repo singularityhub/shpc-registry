@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/panxpress
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for panxpress
 latest:
-  0.2.2.2--pyh106432d_0: 
-    sha256:d3f10618e840db0eb05573995bf122fd2ab6ffb46c60fd31cc3d2c66f6d2b047
+  0.3--pyh106432d_0: 
+    sha256:ebea7edff4e3d2c5477b064d960bfeec56a451e2c572dd1025f20f1ab1b1f6d3
 tags:
   0.2.2.2--pyh106432d_0: 
     sha256:d3f10618e840db0eb05573995bf122fd2ab6ffb46c60fd31cc3d2c66f6d2b047
+  0.3--pyh106432d_0: 
+    sha256:ebea7edff4e3d2c5477b064d960bfeec56a451e2c572dd1025f20f1ab1b1f6d3
 docker: quay.io/biocontainers/panxpress
 aliases:
   alignpairs: /usr/local/bin/alignpairs

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/zol
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for zol
 latest:
-  1.7.0--py311h3cb736e_2: 
-    sha256:0b304cf77c2e758d932878193cec2af5cf22e89f10dbba825d0aca0c7a6a60f4
+  1.8.0--py311h3cb736e_0: 
+    sha256:95015240436f47187c8f63ba11a767eab11937441557dc6ddf834d1e93797457
 tags:
   1.2.7--py310h30d9df9_0: 
     sha256:e6fecbf5fb5bcd06df49b8a06e02f19b49046af79a05d377e66a845834e78258
@@ -71,6 +71,8 @@ tags:
     sha256:cbb242f6f617d3f5629eb895e7b980671d23dbf8f3bce920dd55e4fca11a8536
   1.7.0--py311h3cb736e_2: 
     sha256:0b304cf77c2e758d932878193cec2af5cf22e89f10dbba825d0aca0c7a6a60f4
+  1.8.0--py311h3cb736e_0: 
+    sha256:95015240436f47187c8f63ba11a767eab11937441557dc6ddf834d1e93797457
 docker: quay.io/biocontainers/zol
 aliases:
   HYPHYMPI: /usr/local/bin/HYPHYMPI
