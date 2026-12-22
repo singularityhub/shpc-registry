@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/chap_mddb
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for chap_mddb
 latest:
-  0.10.0--hb5b1ef8_1: 
-    sha256:f45f3035c9e4ee3553e0d8ecc25ee9ab148597a3bbc0213847c71f0689f38005
+  0.10.0--hf1fa833_2: 
+    sha256:ec7f6cd295a5ecf2568b3699215c9cbfc8360bf15e71a1c06006e0e653eabf64
 tags:
   0.10.0--hb5b1ef8_1: 
     sha256:f45f3035c9e4ee3553e0d8ecc25ee9ab148597a3bbc0213847c71f0689f38005
+  0.10.0--hf1fa833_2: 
+    sha256:ec7f6cd295a5ecf2568b3699215c9cbfc8360bf15e71a1c06006e0e653eabf64
 docker: quay.io/biocontainers/chap_mddb
 aliases:
   GenX_IR: /usr/local/bin/GenX_IR

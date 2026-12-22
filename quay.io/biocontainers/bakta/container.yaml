@@ -41,6 +41,8 @@ tags:
     sha256:4a2d9d1369fb5d122e5fc504ba8c90805873d4a54db8747231b0e06ad40afc87
   1.12.2--pyhdfd78af_0: 
     sha256:d92c9fcf5e502b6607fb3672df98094ce98a0352ce98e72017f389db863d48a3
+  1.12.2--py: 
+    sha256:f4e7c01186fe11daed47ad441eb9b9e19406cfbf22456c54fab3ccd53992fe7c
 docker: quay.io/biocontainers/bakta
 aliases:
   EukHighConfidenceFilter: /usr/local/bin/EukHighConfidenceFilter

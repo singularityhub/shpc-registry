@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/orfedit
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for orfedit
 latest:
-  0.1.0--hab7d0fd_1: 
-    sha256:ad35a1405d1076d34f9c351e5943eb2578b3230e09c91c122263fc71f73c4004
+  0.2.2--hab7d0fd_0: 
+    sha256:96e524848331e7e0e5127a66fee50edbc87f5ccf3d2244815d2e0bc77a987dd6
 tags:
   0.1.0--hab7d0fd_1: 
     sha256:ad35a1405d1076d34f9c351e5943eb2578b3230e09c91c122263fc71f73c4004
+  0.2.2--hab7d0fd_0: 
+    sha256:96e524848331e7e0e5127a66fee50edbc87f5ccf3d2244815d2e0bc77a987dd6
 docker: quay.io/biocontainers/orfedit
 aliases:
   orfedit: /usr/local/bin/orfedit

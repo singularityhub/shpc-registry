@@ -11,6 +11,8 @@ tags:
     sha256:165f0d841cfd26d239242fa970f8988311fa7d375e5df43f21a9d47da43bb41b
   3.0.7--pyhdfd78af_0: 
     sha256:122591dbc3d554f5afadc2897dd4d4e03717f354b90084c0df5304268feb86a4
+  3.0.7--py: 
+    sha256:ba3d62a5bbf13c47ce854bfa62ff7aad7a9cfa72ede1116ccfe9f5858a660f06
 docker: quay.io/biocontainers/beegees
 aliases:
   MitoGeneExtractor: /usr/local/bin/MitoGeneExtractor

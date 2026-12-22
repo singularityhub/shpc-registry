@@ -11,6 +11,7 @@ tags:
     sha256:f5dead4da22d9f2f1aac5e9b1b60f742d49202a2e7baf97c587e15bf6996cbba
   2.3.4--h7b50bb2_7: 
     sha256:1295d738ae4ef24497d60930a7af5902f622ab16ec2757bcb69f50afb2f0ab36
+  2.3.4: sha256:978458ca3d535dd74082b259c5888f0197072acae7e7e3bb78cc79a6b32a6226
 docker: quay.io/biocontainers/structure
 aliases:
   structure: /usr/local/bin/structure

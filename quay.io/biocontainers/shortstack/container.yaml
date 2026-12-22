@@ -2,8 +2,7 @@ url: https://biocontainers.pro/tools/shortstack
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for shortstack
 latest:
-  4.1.2--hdfd78af_0: 
-    sha256:86ab704a4d3fb3a736c897f8c99a8c14e8c8cebccda6280a5fd53e6edd2c2571
+  4.2.0: sha256:57dc10bcf8a0e48a1152a192082d242e377e1d9121f900593a0871f6852638a9
 tags:
   3.8.5--hdfd78af_4: 
     sha256:c6b2a4d4aa50c0f80ffca2029608bddc9c1019b6df2116e8ee279a8735b6e60f
@@ -21,6 +20,7 @@ tags:
     sha256:ff5173096ea55380ab6a6a6236a7c0c79f6f55c86cb03168ffd854e00c12c61e
   4.1.2--hdfd78af_0: 
     sha256:86ab704a4d3fb3a736c897f8c99a8c14e8c8cebccda6280a5fd53e6edd2c2571
+  4.2.0: sha256:57dc10bcf8a0e48a1152a192082d242e377e1d9121f900593a0871f6852638a9
 docker: quay.io/biocontainers/shortstack
 aliases:
   ShortStack: /usr/local/bin/ShortStack

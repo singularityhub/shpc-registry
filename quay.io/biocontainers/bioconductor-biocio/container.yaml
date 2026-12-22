@@ -3,8 +3,8 @@ maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for 
   bioconductor-biocio
 latest:
-  1.22.0--r45hdfd78af_0: 
-    sha256:c312d757c9ca8be17da20ae648f6cebeff841356788bd6c8dee81aab71b660f5
+  1.22.0--r45: 
+    sha256:eec9395b8327347a5f38bddc0c9ff7331c9d9aa1d285c57be75a4803aecb06c7
 tags:
   1.4.0--r41hdfd78af_0: 
     sha256:036aeb173dcc1a87eb3504a46c75f2d07d04d04d47755a74cbf215b294766084
@@ -20,4 +20,6 @@ tags:
     sha256:20c801f331f05dcb95714454e0f2dded557e308b17e2e116d1b20d92c001884f
   1.22.0--r45hdfd78af_0: 
     sha256:c312d757c9ca8be17da20ae648f6cebeff841356788bd6c8dee81aab71b660f5
+  1.22.0--r45: 
+    sha256:eec9395b8327347a5f38bddc0c9ff7331c9d9aa1d285c57be75a4803aecb06c7
 docker: quay.io/biocontainers/bioconductor-biocio

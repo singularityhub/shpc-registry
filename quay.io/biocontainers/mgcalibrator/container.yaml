@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/mgcalibrator
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for mgcalibrator
 latest:
-  1.1.0--pyhdfd78af_0: 
-    sha256:57d295a72c53ae91768558d716de01aea8fa7ef6cf86ee5b96489748c8d976bc
+  1.2.0--pyhdfd78af_0: 
+    sha256:90de4c5b0dedf4a6a77dadd1e83cbdd8a0cd6762da9d1e58b34ef4ffa5e0cd8a
 tags:
   1.1.0--pyhdfd78af_0: 
     sha256:57d295a72c53ae91768558d716de01aea8fa7ef6cf86ee5b96489748c8d976bc
+  1.2.0--pyhdfd78af_0: 
+    sha256:90de4c5b0dedf4a6a77dadd1e83cbdd8a0cd6762da9d1e58b34ef4ffa5e0cd8a
 docker: quay.io/biocontainers/mgcalibrator
 aliases:
   mgcalibrator: /usr/local/bin/mgcalibrator

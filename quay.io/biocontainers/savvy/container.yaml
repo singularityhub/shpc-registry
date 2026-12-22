@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/savvy
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for savvy
 latest:
-  2.2.0--h8f7eaa7_0: 
-    sha256:cae6e79387735876963e7fcc9a24cd339189a8ca0545688279e3c7fcdc07da46
+  2.2.1--h8f7eaa7_0: 
+    sha256:43055139bb89d7d46d64a0271527fc5e6c651302ae2d3d7902410271f0e4207f
 tags:
   2.1.0--hfb1f815_0: 
     sha256:afdc978ed9c748ad990268a507b0140d99246e5c3d918a99e90d9b576213429b
@@ -15,6 +15,8 @@ tags:
     sha256:5fe4360a77e8e0a641ecaacd094800b7a44e5be2c61454ae0498fb87d2ea14af
   2.2.0--h8f7eaa7_0: 
     sha256:cae6e79387735876963e7fcc9a24cd339189a8ca0545688279e3c7fcdc07da46
+  2.2.1--h8f7eaa7_0: 
+    sha256:43055139bb89d7d46d64a0271527fc5e6c651302ae2d3d7902410271f0e4207f
 docker: quay.io/biocontainers/savvy
 aliases:
   sav: /usr/local/bin/sav

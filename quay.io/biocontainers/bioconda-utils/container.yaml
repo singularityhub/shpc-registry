@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/bioconda-utils
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for bioconda-utils
 latest:
-  5.3.0--pyhdfd78af_0: 
-    sha256:a63e923e0813508ec0a8a63f4b161e4871070519a974459e1ab830533a42b890
+  6.1.1--py: 
+    sha256:8f577e349a50c090d34233e0e0824eedf4441e3a87b6100bc6199a901a65a54a
 tags:
   1.1.5--pyhdfd78af_0: 
     sha256:291aa9841d34f183b13b318576edf2a8b01659a96f08c87bc874950fdc05360f
@@ -83,6 +83,16 @@ tags:
     sha256:a63e923e0813508ec0a8a63f4b161e4871070519a974459e1ab830533a42b890
   5.2.0--pyhdfd78af_0: 
     sha256:6cb3fdad2a488291616789ff30698885646512609d7c0c7085cfc902cc940440
+  6.1.1--py: 
+    sha256:8f577e349a50c090d34233e0e0824eedf4441e3a87b6100bc6199a901a65a54a
+  5.4.1--py: 
+    sha256:5cf9d15e522eca5eed9608fa4608331dc724fadd08d19b63e2e8c0355e419f11
+  5.3.0--py: 
+    sha256:b94110742abd44037020ec1637a66af16ed9b82745f29aa53d913a40852366e1
+  5.2.0--py: 
+    sha256:d02b6e016a881e3b29ad63c982bf27f9915db96d43f740a5f2fc427497b4a676
+  5.1.0--py: 
+    sha256:893791e152afce93ebd771d4dd58a7b16d3634c49fbbec4cfb37a2c639321b84
 docker: quay.io/biocontainers/bioconda-utils
 aliases:
   anaconda: /usr/local/bin/anaconda
