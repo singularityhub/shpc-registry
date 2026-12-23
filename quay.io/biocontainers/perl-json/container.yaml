@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/perl-json
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for perl-json
 latest:
-  4.11--pl5321hdfd78af_0: 
-    sha256:27964494e7024f978cb12067d59546646d5dd9bfaa89cea5f5d2f6c8f6070c96
+  4.12--pl5321hcbfc158_0-amd64: 
+    sha256:805b47b2865582d144c97b20dbdcfae61e54423c38544ce05269018d8aa3800e
 tags:
   4.10--pl5321hdfd78af_0: 
     sha256:51e2fe2e640859a2dd73ecdac638687927e5afca83e92dc20162a44679d98e22
@@ -11,4 +11,6 @@ tags:
     sha256:86ed7274fb215be49b1f79a41bc9bc523e520b20b5dc6ef65efde91b20a4b6d5
   4.11--pl5321hdfd78af_0: 
     sha256:27964494e7024f978cb12067d59546646d5dd9bfaa89cea5f5d2f6c8f6070c96
+  4.12--pl5321hcbfc158_0-amd64: 
+    sha256:805b47b2865582d144c97b20dbdcfae61e54423c38544ce05269018d8aa3800e
 docker: quay.io/biocontainers/perl-json

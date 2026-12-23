@@ -2,9 +2,11 @@ url: https://biocontainers.pro/tools/ogstools
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for ogstools
 latest:
-  0.4.0: sha256:4438838807763840db55fe6c835055bc3d322612ddb32c1a1e52e8eb8147e303
+  0.8.2: sha256:a12aeb5dc1a688c1c25244b96142ffdab78c8c8c7fa4343516e05d302c9bff35
 tags:
   0.4.0: sha256:4438838807763840db55fe6c835055bc3d322612ddb32c1a1e52e8eb8147e303
+  0.8.2: sha256:a12aeb5dc1a688c1c25244b96142ffdab78c8c8c7fa4343516e05d302c9bff35
+  0.5.0: sha256:fc5ed00b23ac8fcd6a63386e9d4c793c57639d7d9ad913b7df741dea8dc4f2d3
 docker: quay.io/biocontainers/ogstools
 aliases:
   4channels: /usr/local/bin/4channels

@@ -7,6 +7,7 @@ latest:
 tags:
   1.2.0--hbefcdb2_0: 
     sha256:69ee4e182c20a3aa694b55857bf883da73a00ea3c01abb2bef7bf483fef5f20a
+  1.2.0: sha256:a00a46c59519e6974adaf421bd1e571d216a5dc7294ff7d1cda49d7f3f61a948
 docker: quay.io/biocontainers/seqlib
 aliases:
   annot-tsv: /usr/local/bin/annot-tsv

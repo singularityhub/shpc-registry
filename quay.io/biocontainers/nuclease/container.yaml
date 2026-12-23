@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/nuclease
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for nuclease
 latest:
-  0.8.0--hfa8f182_0: 
-    sha256:01a67cd2c333f68aeda5c453a76e3843feacb7a713d53328cd259c9fd486772e
+  0.13.0: 
+    sha256:5bed3b70b6eb25d03068b1cc412cc031d5ba7c1096f83fbceb12f9c3af14e0c4
 tags:
   0.6.0--hfa8f182_0: 
     sha256:c66b7a313a2cf69ff6b906b51bcce9fd12b5a97a8a1578940c86e0d387377a21
@@ -13,6 +13,12 @@ tags:
     sha256:01a67cd2c333f68aeda5c453a76e3843feacb7a713d53328cd259c9fd486772e
   0.7.0--hfa8f182_0: 
     sha256:989feaa843a66050d5b521590246c19d278f4e1846f576341bac9d829f0211c5
+  0.13.0: 
+    sha256:5bed3b70b6eb25d03068b1cc412cc031d5ba7c1096f83fbceb12f9c3af14e0c4
+  0.10.1--hfa8f182_0: 
+    sha256:1483a6923e6bd8cc6814f64fc0eb6c6e4f9cbaa742a11390db7c40fa70af3965
+  0.8.0--hfa8f182_0-amd64: 
+    sha256:f2f3e5ff6093a0eceb98b0e6a1db9de5c9122f6984aca4b4727159d9911eb901
 docker: quay.io/biocontainers/nuclease
 aliases:
   nuclease: /usr/local/bin/nuclease

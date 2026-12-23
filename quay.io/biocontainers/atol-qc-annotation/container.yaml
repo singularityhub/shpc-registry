@@ -13,6 +13,8 @@ tags:
     sha256:efb32f42bf3fb8e1f3d7fe149f3a2830b194f43ffe5f8eedab152327bec52272
   0.1.5--pyhdfd78af_0: 
     sha256:676f25d8ed18f9c5b339d6ef9109fa75464450700583d98955d46049e3267300
+  0.1.5--py: 
+    sha256:1dce638fbe94f3a77860462403a2d3ff669cba0a630a62e4cbe336a1d94bbd91
 docker: quay.io/biocontainers/atol-qc-annotation
 aliases:
   agat: /usr/local/bin/agat

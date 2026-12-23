@@ -3,11 +3,11 @@ url: https://quay.io/repository/jupyter/base-notebook
 maintainer: '@HasseJohansen'
 description: Jupyter Base Notebook from https://github.com/jupyter/docker-stacks
 latest:
-  '2026-11-22': 
-    sha256:7c376dd681147ed988a1cf7f5190a43771226022139d009fabaedfc5d0445f5d
+  '2026-12-22': 
+    sha256:3c3e62b8859c70502bb5954825e6e982f34346c82f045a2cc7a99f380925428f
 tags:
   latest: 
-    sha256:7c376dd681147ed988a1cf7f5190a43771226022139d009fabaedfc5d0445f5d
+    sha256:3c3e62b8859c70502bb5954825e6e982f34346c82f045a2cc7a99f380925428f
   '2025-05-30': 
     sha256:da04e895f1ccd395827f3033023603daafad818e9815c22c1fdc5cb6bd523a04
   '2025-06-23': 
@@ -84,6 +84,8 @@ tags:
     sha256:2e01f30594bef8a1d49190f20fa7acc576c5d049883ae2859911366af7025ebb
   '2026-09-29': 
     sha256:4ef9cfd552d265799bd9e959a87fb674da8cea738145ce49e7d286cb967ad1d7
+  '2026-12-22': 
+    sha256:3c3e62b8859c70502bb5954825e6e982f34346c82f045a2cc7a99f380925428f
 aliases:
 - name: run-notebook
   command: jupyter notebook --no-browser --port=$(shuf -i 2000-65000 -n 1) --ip 

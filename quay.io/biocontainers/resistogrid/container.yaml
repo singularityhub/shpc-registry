@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/resistogrid
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for resistogrid
 latest:
-  0.1.0.20260807.1--pyhdfd78af_0: 
-    sha256:0e751507849eb515fec2dd338ae3850e1c0b37f0cafc5ac182347658aa92552d
+  0.4.0.20261028.1--py: 
+    sha256:7b224f2557fa79a0281e3a2d325a0cb22885f86451675944ad438a68fa1db63c
 tags:
   0.1.0.20260807.1--pyhdfd78af_0: 
     sha256:0e751507849eb515fec2dd338ae3850e1c0b37f0cafc5ac182347658aa92552d
+  0.4.0.20261028.1--py: 
+    sha256:7b224f2557fa79a0281e3a2d325a0cb22885f86451675944ad438a68fa1db63c
 docker: quay.io/biocontainers/resistogrid
 aliases:
   resistogrid: /usr/local/bin/resistogrid

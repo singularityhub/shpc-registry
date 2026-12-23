@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/guidemaker
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for guidemaker
 latest:
-  0.4.2--pyhdfd78af_0: 
-    sha256:14062045f818e0461968308ba7071e218bc02150b1c2a1173cf60f93f2dcca31
+  0.5.1--py: 
+    sha256:696a0e40b481c0dd214d5596ab0e9d08684762f99ab00aa446db70e050403b25
 tags:
   0.3.4--pyhdfd78af_0: 
     sha256:9ffc309a7fdc7dad98bca348e8d6ca538548b2e0ca4b24961c88f40fdcb6c83d
@@ -13,6 +13,8 @@ tags:
     sha256:0f251e8233708e4a00b4699dc359ef8b9bf25b22e656d3046c4b06ccb86de76b
   0.4.2--pyhdfd78af_0: 
     sha256:14062045f818e0461968308ba7071e218bc02150b1c2a1173cf60f93f2dcca31
+  0.5.1--py: 
+    sha256:696a0e40b481c0dd214d5596ab0e9d08684762f99ab00aa446db70e050403b25
 docker: quay.io/biocontainers/guidemaker
 aliases:
   base58: /usr/local/bin/base58

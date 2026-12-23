@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/gofasta
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for gofasta
 latest:
-  1.2.3--h9ee0642_0: 
-    sha256:434505a4e533c5053c016a8ed6ff5a1d4e6aa656bf92e9a2b3d2827bddcd99e4
+  2.0.0--hb192632_0-amd64: 
+    sha256:cc4626b987cddf575fb0a9afeaccfbe2339976d7018d8e16c875f240a8968e05
 tags:
   1.1.0--h9ee0642_0: 
     sha256:4806770f97a5054f5be40996e9dc13ba1b2882628869ecbd3152075252720091
@@ -19,6 +19,10 @@ tags:
     sha256:0d63964d803a7e0235cd0832f0a11cbde0a657da0780f812772e757417d93868
   1.2.3--h9ee0642_0: 
     sha256:434505a4e533c5053c016a8ed6ff5a1d4e6aa656bf92e9a2b3d2827bddcd99e4
+  2.0.0--hb192632_0-amd64: 
+    sha256:cc4626b987cddf575fb0a9afeaccfbe2339976d7018d8e16c875f240a8968e05
+  1.2.3--hb192632_1: 
+    sha256:bfdf928aea6b8d77ff0accc36a1d0dc28f48c9735483723c9e821758853386b1
 docker: quay.io/biocontainers/gofasta
 aliases:
   gofasta: /usr/local/bin/gofasta

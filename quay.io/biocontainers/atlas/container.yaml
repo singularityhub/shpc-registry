@@ -33,6 +33,7 @@ tags:
     sha256:8502414ae05b040827640644fe53b5ae6ba0b609e054b7c41723b700bf5ab4b1
   2.0.5--h2a744bc_0: 
     sha256:a673f4f8b2aba67a61a615142b91a0609562db19bc4770cfbec4404548a2cb8a
+  2.0.5: sha256:c5d9d40472294b5d6cd7b36f6914c7bf74b39d1a681f51de0b2a7853f2becd2c
 docker: quay.io/biocontainers/atlas
 aliases:
   atlas: /usr/local/bin/atlas

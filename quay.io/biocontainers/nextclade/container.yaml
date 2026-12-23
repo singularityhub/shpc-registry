@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/nextclade
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for nextclade
 latest:
-  3.29.1--h9ee0642_0: 
-    sha256:c678bcb0e3728df155dfab9b7e61d82849428355e594fab6fb98761382f2c334
+  3.31.0: 
+    sha256:d262ad8cafc2249455f6d8cb8a9ff663f086bcefc2ba81a44dd42bf995ec6c73
 tags:
   2.7.0--h9ee0642_0: 
     sha256:4c252a1f1f9227e4dee96cbc2422ef82e4f921fac9c3ec9986ea357d4de74e57
@@ -101,6 +101,10 @@ tags:
     sha256:07af26beb54214e28535bda0a8698f0018ac09e762a1c98669dc8bff4552a408
   3.26.0--h9ee0642_0: 
     sha256:9bbfd25032c24c304f82265de46849def752bef6fdb67603bb4db1c32c391bed
+  3.31.0: 
+    sha256:d262ad8cafc2249455f6d8cb8a9ff663f086bcefc2ba81a44dd42bf995ec6c73
+  3.30.0--h9ee0642_0-amd64: 
+    sha256:b2188476e711ed98181c4d7f392c055d77873c01b8809f4587faa993fdbaa6e6
 docker: quay.io/biocontainers/nextclade
 aliases:
   nextclade: /usr/local/bin/nextclade

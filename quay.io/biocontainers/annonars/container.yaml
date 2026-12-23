@@ -95,6 +95,8 @@ tags:
     sha256:a7d20a08cd77eac4df969c764b42695784220fff0b950a31fcfe26c335073cb4
   0.45.3--h3628714_0: 
     sha256:1e49952857c681acb9964935f667ae731aa7c0a45217b851ffafb828dd1cfcf6
+  0.45.3: 
+    sha256:1732811a1318bdc5f22d6d5dfe8b8cacc59ff8c6a22c5a9504f836692585715f
 docker: quay.io/biocontainers/annonars
 aliases:
   annonars: /usr/local/bin/annonars

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/gottcha2
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for gottcha2
 latest:
-  2.5.3--pyhdfd78af_0: 
-    sha256:026142116477f10974b5dd2aa49e70ea11100474d03cfaabc886768f6095db0c
+  2.5.4--pyhdfd78af_0: 
+    sha256:1368ee4789a71196a136168dc85a6c06563e5e46f9f453e2d97f8dc50dcc9216
 tags:
   2.1.8.5p1--py310h7cba7a3_0: 
     sha256:ff0e7e4eca64787b819a64dec7de110d7ea09e34549862ad2255f77bac9a94f0
@@ -37,6 +37,8 @@ tags:
     sha256:95a80ca3174545d81916c6cd471bef467667532897a56043e5ca61c59cc6e930
   2.5.3--pyhdfd78af_0: 
     sha256:026142116477f10974b5dd2aa49e70ea11100474d03cfaabc886768f6095db0c
+  2.5.4--pyhdfd78af_0: 
+    sha256:1368ee4789a71196a136168dc85a6c06563e5e46f9f453e2d97f8dc50dcc9216
 docker: quay.io/biocontainers/gottcha2
 aliases:
   cmd.py: /usr/local/bin/cmd.py
