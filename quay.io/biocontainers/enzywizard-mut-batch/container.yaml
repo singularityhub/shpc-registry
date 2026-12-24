@@ -3,8 +3,8 @@ maintainer: '@vsoch'
 description: singularity registry hpc automated addition for 
   enzywizard-mut-batch
 latest:
-  1.0.3--pyhdfd78af_1: 
-    sha256:dea4951166ba285dbee45d80f1bec4664a8979f505a5e84b9efcdd509efd2f90
+  1.0.4--pyhdfd78af_0: 
+    sha256:2c6b123e294e1d0c8afa534365d5a237dca251aee16624d1661d097c87133c61
 tags:
   1.0.2--pyhdfd78af_0: 
     sha256:7e5d1f0a583ee46f711d42250920f916677c7411c535dfacd461cec215d98b86
@@ -14,6 +14,8 @@ tags:
     sha256:bc3a5b3ccda796976d6bbf6c30b8d3aef64906b1bc678a9b041872adc8408893
   1.0.3--pyhdfd78af_1: 
     sha256:dea4951166ba285dbee45d80f1bec4664a8979f505a5e84b9efcdd509efd2f90
+  1.0.4--pyhdfd78af_0: 
+    sha256:2c6b123e294e1d0c8afa534365d5a237dca251aee16624d1661d097c87133c61
 docker: quay.io/biocontainers/enzywizard-mut-batch
 aliases:
   enzywizard-mut-batch: /usr/local/bin/enzywizard-mut-batch

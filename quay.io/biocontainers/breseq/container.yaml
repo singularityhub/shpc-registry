@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/breseq
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for breseq
 latest:
-  0.40.2--h3be2455_0: 
-    sha256:1f13442bbe3022ee51fb00d4780080985c237f5dd563ead4f4615dc48c6f9a8e
+  0.40.4: 
+    sha256:f90a09007b8750e9899af25ccc691315cda81e3e68b49fe1036c1da5427c999d
 tags:
   0.37.1--h5b5514e_0: 
     sha256:a6200568daae92ababf6a575aba17899f2d0b355edf233a8c1644fdc81d07eb0
@@ -27,6 +27,8 @@ tags:
     sha256:9ab57f9225a8a39bcd120121bed51616a54d92fe74659c62912638527428a97b
   0.40.2--h3be2455_0: 
     sha256:1f13442bbe3022ee51fb00d4780080985c237f5dd563ead4f4615dc48c6f9a8e
+  0.40.4: 
+    sha256:f90a09007b8750e9899af25ccc691315cda81e3e68b49fe1036c1da5427c999d
 docker: quay.io/biocontainers/breseq
 aliases:
   breseq: /usr/local/bin/breseq

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/hicstuff
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for hicstuff
 latest:
-  3.3.0--pyhdfd78af_0: 
-    sha256:69ae511f6d887bab535f5801f6e898658e81d4e160385459deb12289d5c75162
+  4.4.0--py: 
+    sha256:e62a2cf9e44a02ae11f6e81df06f9040aea10e993a996e48a34494e4e59701cb
 tags:
   3.1.5--pyhdfd78af_0: 
     sha256:fed76d89a1c0460bbb9066c99383e14e67068f89a908879e2cc9bd6fb955c9d9
@@ -27,6 +27,12 @@ tags:
     sha256:149fd6ac493b3801e94a7ceade8b6ba669ecaa4d687e17ea5b97b7f7fd920962
   3.3.0--pyhdfd78af_0: 
     sha256:69ae511f6d887bab535f5801f6e898658e81d4e160385459deb12289d5c75162
+  4.4.0--py: 
+    sha256:e62a2cf9e44a02ae11f6e81df06f9040aea10e993a996e48a34494e4e59701cb
+  4.3.0--py: 
+    sha256:625f9ee889bf4aa1eca8a15185c7d425fd7878683b94b8fbdcf3a50b4d18a475
+  4.1.0--pyhdfd78af_0: 
+    sha256:d1151927d22e458ff8a3918bda9c3f4eaf5ac32984317a34637307c0e348eab8
 docker: quay.io/biocontainers/hicstuff
 aliases:
   hicstuff: /usr/local/bin/hicstuff

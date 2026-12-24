@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pharmcat3
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for pharmcat3
 latest:
-  3.4.0--py313h106432d_0: 
-    sha256:778b7f319e877328d2606f2c608855346f71739cdd9f59f2757ca82d896cae3c
+  3.5.1--py313: 
+    sha256:56721fa214f1a84b8f5e79f9c4f9406d9e2532a208c2cc6704fa58f19e3764f0
 tags:
   3.1.1--py312h7e72e81_0: 
     sha256:bfec10c22409476074ac99b4f73093beec1bafb1777197c30e9582225c9d11fb
@@ -13,6 +13,8 @@ tags:
     sha256:778b7f319e877328d2606f2c608855346f71739cdd9f59f2757ca82d896cae3c
   3.3.0--py313h106432d_0: 
     sha256:4c98205e3dc51604f5424686c85661c14d29efe60ac80f6458d42df74a0bc7dc
+  3.5.1--py313: 
+    sha256:56721fa214f1a84b8f5e79f9c4f9406d9e2532a208c2cc6704fa58f19e3764f0
 docker: quay.io/biocontainers/pharmcat3
 aliases:
   gff2gff: /usr/local/bin/gff2gff

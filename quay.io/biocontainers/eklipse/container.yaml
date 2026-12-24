@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/eklipse
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for eklipse
 latest:
-  1.8--hdfd78af_6: 
-    sha256:edd58aa92dcd62a39328d20b044fc024978afce31f70ba5cd174279f85146705
+  1.8--hdfd78af_7-amd64: 
+    sha256:45dbb8215d7d3d3d5ea596016f1f51bfbd54f78b8ccfa40a7b44141bc294dbb6
 tags:
   1.8--hdfd78af_0: 
     sha256:d683befc55c7478967470295216c85ccd03d7eaa47dd672f7d628fced34f7d76
@@ -15,6 +15,8 @@ tags:
     sha256:6e266ea6a14badf9b227a6c0e512749d32c9d5b386458c97ced48c0b6240060b
   1.8--hdfd78af_6: 
     sha256:edd58aa92dcd62a39328d20b044fc024978afce31f70ba5cd174279f85146705
+  1.8--hdfd78af_7-amd64: 
+    sha256:45dbb8215d7d3d3d5ea596016f1f51bfbd54f78b8ccfa40a7b44141bc294dbb6
 docker: quay.io/biocontainers/eklipse
 aliases:
   J01415.2.gb: /usr/local/bin/J01415.2.gb

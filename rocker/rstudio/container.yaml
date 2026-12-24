@@ -3,7 +3,7 @@ url: https://hub.docker.com/r/rocker/rstudio
 maintainer: '@vsoch'
 description: Rstudio server image
 latest:
-  4.6.2: sha256:ab667f419a10edc60f95da38149644d6f9eea266216b51dcce1d4df9e36dfcd6
+  4.6.2: sha256:23762dd13d008eaecb34c62bc3b16d00893b7594ae4714fcade82b4b4ebbadb6
 tags:
   4.2.2: sha256:2b50f9f8c567a6b861c2e2979ab5ff6803df9d27385e9da9c117d3a8a65576a4
   3.6.3: sha256:a2014be0cc26059c3f7fbbef66b25599b7c8871f880caac12037f9a142f60b81
@@ -24,7 +24,7 @@ tags:
   4.5.3: sha256:ca42f2e50641dffb9b837ed25c87e7a187cb153348fba8596acfafa0f83765a5
   4.6.0: sha256:414997459073d9b012076e782beb353fa113d794c0798de3fbcf49ee9eaf8b9b
   4.6.1: sha256:8d262d11e2eb42af560df4ed77293aa57a71290254099602ad6052a05ac30484
-  4.6.2: sha256:ab667f419a10edc60f95da38149644d6f9eea266216b51dcce1d4df9e36dfcd6
+  4.6.2: sha256:23762dd13d008eaecb34c62bc3b16d00893b7594ae4714fcade82b4b4ebbadb6
 filter:
 - ^[0-9]+[.][0-9]+[.][0-9]+$
 aliases:

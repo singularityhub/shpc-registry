@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/biobb_mem
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for biobb_mem
 latest:
-  5.3.1--pyhdfd78af_0: 
-    sha256:1a4e556e7549ae82fd2af6d39f46a01f601776d04fe388335ffa7da44c71dcf4
+  5.4.0--py: 
+    sha256:4838e2e4a42022e0dd9c88bbaaf56f06077ac6b0101e6e3dcbc58c07a1872383
 tags:
   5.0.1--pyhdfd78af_0: 
     sha256:06d6904e98af19ef27157dbfca1cad5ba3773a7b892972647a436b2709444e9c
@@ -33,6 +33,10 @@ tags:
     sha256:3503b55e9da953672238de68a354ec2aed745dc2902897c1af45efdd18b443de
   5.3.1--pyhdfd78af_0: 
     sha256:1a4e556e7549ae82fd2af6d39f46a01f601776d04fe388335ffa7da44c71dcf4
+  5.4.0--py: 
+    sha256:4838e2e4a42022e0dd9c88bbaaf56f06077ac6b0101e6e3dcbc58c07a1872383
+  5.3.1--py: 
+    sha256:fd578dee971a6277b9cbe3e456696c2342c3a1e827c971575490afee0f2989df
 docker: quay.io/biocontainers/biobb_mem
 aliases:
   AddToBox: /usr/local/bin/AddToBox

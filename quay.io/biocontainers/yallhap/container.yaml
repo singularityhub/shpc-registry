@@ -2,11 +2,15 @@ url: https://biocontainers.pro/tools/yallhap
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for yallhap
 latest:
-  1.0.1--pyhdfd78af_0: 
-    sha256:27458d7a76fa8077cd8648a71d1296f41cef5c61868474eac7521b831e650515
+  2.2.0--py: 
+    sha256:4488a70bd0c3160316bfdddb49001e00e34d1902208288b8c666a88deaf974cc
 tags:
   1.0.1--pyhdfd78af_0: 
     sha256:27458d7a76fa8077cd8648a71d1296f41cef5c61868474eac7521b831e650515
+  2.2.0--py: 
+    sha256:4488a70bd0c3160316bfdddb49001e00e34d1902208288b8c666a88deaf974cc
+  2.0.0--pyhdfd78af_0: 
+    sha256:fc6beef6d5918c3a2b16104fa9b59b69b144fd0dc6420163aceff3914ae6c5d0
 docker: quay.io/biocontainers/yallhap
 aliases:
   yallHap: /usr/local/bin/yallHap

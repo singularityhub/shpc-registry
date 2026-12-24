@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/annotsv
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for annotsv
 latest:
-  3.5.10--hdfd78af_0: 
-    sha256:679c81024a724e42acb22a4b61840f82e79ce5ccb0f02c2a155a1b9a57cd9fb8
+  3.5.11: 
+    sha256:8c1a730034b4f70dfb902f913fca24eb692a2bc757ca22be7b13396c24a1a076
 tags:
   3.3.5--py311hdfd78af_0: 
     sha256:d34b5d969b943711658982e75d8da2ed27ffab6f9fdf39a0320c705392164242
@@ -35,6 +35,8 @@ tags:
     sha256:f81459d5099904cc683c99148784ceaf0d9a7ed988a3e9b8c5a1ad7522f44f0f
   3.5.10--hdfd78af_0: 
     sha256:679c81024a724e42acb22a4b61840f82e79ce5ccb0f02c2a155a1b9a57cd9fb8
+  3.5.11: 
+    sha256:8c1a730034b4f70dfb902f913fca24eb692a2bc757ca22be7b13396c24a1a076
 docker: quay.io/biocontainers/annotsv
 aliases:
   AnnotSV: /usr/local/bin/AnnotSV

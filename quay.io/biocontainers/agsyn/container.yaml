@@ -7,6 +7,7 @@ latest:
 tags:
   0.6.1--hdfd78af_0: 
     sha256:354de98d3a3b120011178f3f3789953b779c84fc1e772fa50a657a79aed06a0c
+  0.6.1: sha256:79f949abdf0bd827453ccb11102db48181c2d90c5bfe6c5b980fec7fdc25d5d1
 docker: quay.io/biocontainers/agsyn
 aliases:
   4channels: /usr/local/bin/4channels

@@ -2,8 +2,7 @@ url: https://biocontainers.pro/tools/pasa
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for pasa
 latest:
-  2.5.3--h9948957_2: 
-    sha256:25eccab61118b952c6e4ec02409aae2c6169bd34981e298f3ac88dcd5c1b78b4
+  2.5.5: sha256:9abb2f25bb5343e6f7a2b9a4a1a3bd19644c7b263099615222d814602385b1e1
 tags:
   2.5.2--h87f3376_0: 
     sha256:969eeabed1ceebf3be4d305442e0aa4b89c5f57896ce6fda939e65c7d22dea62
@@ -15,6 +14,7 @@ tags:
     sha256:335fd08a3bf79bac2f550d1e32e1179b1bde3e868d51f638762f5711ee214837
   2.5.3--h9948957_2: 
     sha256:25eccab61118b952c6e4ec02409aae2c6169bd34981e298f3ac88dcd5c1b78b4
+  2.5.5: sha256:9abb2f25bb5343e6f7a2b9a4a1a3bd19644c7b263099615222d814602385b1e1
 docker: quay.io/biocontainers/pasa
 aliases:
   TransDecoder.LongOrfs: /usr/local/bin/TransDecoder.LongOrfs

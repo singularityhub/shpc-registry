@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/camisim2
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for camisim2
 latest:
-  2.0.1--hdfd78af_0: 
-    sha256:b2a3c76d83124478d9443411b8567dff8d2653f2a1aa3a11159304f7be6cacd8
+  2.0.3--hdfd78af_0-amd64: 
+    sha256:7064f31baacab58b3df344fa9b18a1e09426afcd072266a1ebe4a8f77c1b2de8
 tags:
   2.0.1--hdfd78af_0: 
     sha256:b2a3c76d83124478d9443411b8567dff8d2653f2a1aa3a11159304f7be6cacd8
+  2.0.3--hdfd78af_0-amd64: 
+    sha256:7064f31baacab58b3df344fa9b18a1e09426afcd072266a1ebe4a8f77c1b2de8
 docker: quay.io/biocontainers/camisim2
 aliases:
   camisim2: /usr/local/bin/camisim2
