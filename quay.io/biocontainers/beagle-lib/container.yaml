@@ -19,6 +19,7 @@ tags:
     sha256:46fe5602505dc31951107e643fec7d359bf3018513c80186dd9461c8004b7694
   4.2.0--hc52dbad_1: 
     sha256:33c46d163f28bd1e9b04cbd2da52e724c1d64bffe1613582657ba911da092694
+  4.2.0: sha256:27905a1d4f856d0a4081e4e613f20b1f5aa6359505e0444b3aeb54fe72fc0d65
 docker: quay.io/biocontainers/beagle-lib
 aliases:
   cups-config: /usr/local/bin/cups-config

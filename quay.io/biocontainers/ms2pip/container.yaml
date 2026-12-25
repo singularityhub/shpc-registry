@@ -31,6 +31,7 @@ tags:
     sha256:297826803437c72d86c058ca6318dc702a7b73cb6f52def620ccf35cd49a77db
   4.1.2--py313hd978853_0: 
     sha256:55a10fa7e56ab34c54d7f5596e33f164c4c2119521eb9800767c370eab88dbc7
+  '4.2': sha256:59ba35127d92d3af8990404a51ace36eceb6326bf6e89b296d9326afc1366ec5
 docker: quay.io/biocontainers/ms2pip
 aliases:
   fasta2speclib: /usr/local/bin/fasta2speclib

@@ -7,6 +7,8 @@ latest:
 tags:
   0.9.6--py_0: 
     sha256:5fa4c9c8384b700bb7549e62634002197be5ea68c4017d0182d1184c2b236447
+  0.9.6--py: 
+    sha256:eea17f4963b75ac0deb95b2ba6342ddbfdd21e263c52e1b09b44e14a217b28fc
 docker: quay.io/biocontainers/bacphlip
 aliases:
   bacphlip: /usr/local/bin/bacphlip

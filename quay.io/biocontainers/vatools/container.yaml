@@ -2,11 +2,13 @@ url: https://biocontainers.pro/tools/vatools
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for vatools
 latest:
-  6.0.1--pyhdfd78af_0: 
-    sha256:8728763f948ebf13b06a2230936f032ac124345413657c48454eb1ed4db9efd9
+  6.1.0--pyhdfd78af_0: 
+    sha256:6aa3d89f0cc973338caa1db7587be8db67586209d511a295926364ba4e38e6be
 tags:
   6.0.1--pyhdfd78af_0: 
     sha256:8728763f948ebf13b06a2230936f032ac124345413657c48454eb1ed4db9efd9
+  6.1.0--pyhdfd78af_0: 
+    sha256:6aa3d89f0cc973338caa1db7587be8db67586209d511a295926364ba4e38e6be
 docker: quay.io/biocontainers/vatools
 aliases:
   ref-transcript-mismatch-reporter: 

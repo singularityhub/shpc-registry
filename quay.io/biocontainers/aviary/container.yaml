@@ -41,6 +41,10 @@ tags:
     sha256:6bcbbc048974f4069fd452bbc6db36e3dc1fbf0e40c2fe5de91374b91f19549e
   0.14.0--pyhdfd78af_0: 
     sha256:405842c2f5015ee37bc2dc20b09087b560697c57fcdf77a0152ad38788a600ec
+  0.14.0--py: 
+    sha256:4f017ef770e74f2bc0b393d868d37fd097a04052cb30c1f724c6ce70c7affa00
+  0.13.4--py: 
+    sha256:d6abe36b2f17f2031e10cf38f0005f78ce5ee43aba24e3bf977bf5e05960321c
 docker: quay.io/biocontainers/aviary
 aliases:
   Xcalcmem.sh: /usr/local/bin/Xcalcmem.sh

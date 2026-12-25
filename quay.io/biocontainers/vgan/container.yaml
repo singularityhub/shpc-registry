@@ -2,8 +2,7 @@ url: https://biocontainers.pro/tools/vgan
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for vgan
 latest:
-  3.1.0--h9ee0642_0: 
-    sha256:b6c56831cec2396b66325cc10cf9668742d53acfd374d7bb31a65707c4d6313b
+  4.1.0: sha256:183b379ec7623fe72f858d40741ac71b0df4347d65a2b5c35a412b0b6f9726b4
 tags:
   1.0.0--h9ee0642_0: 
     sha256:f9dc8985ea433743023ff9499cd6c23e6cffdb1335b024d315bc47469f08926c
@@ -19,6 +18,9 @@ tags:
     sha256:ecbc87aebf4a682e2d460d86257ace72c43f927348d47f4f0cd47d38d1b24442
   3.1.0--h9ee0642_0: 
     sha256:b6c56831cec2396b66325cc10cf9668742d53acfd374d7bb31a65707c4d6313b
+  4.1.0: sha256:183b379ec7623fe72f858d40741ac71b0df4347d65a2b5c35a412b0b6f9726b4
+  4.0.3--h9ee0642_0-amd64: 
+    sha256:186df34cde08d6acf367ab7a23100395015d0a58c4b5b544f70fd26c467a7e40
 docker: quay.io/biocontainers/vgan
 aliases:
   vgan: /usr/local/bin/vgan

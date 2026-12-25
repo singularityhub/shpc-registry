@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/pyonsite
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for pyonsite
 latest:
-  0.0.5--pyhdfd78af_0: 
-    sha256:05444b34f65a951c005a8b5f18d664bf799925edf1c4c757b500c9b3c67e80a9
+  0.0.6--py: 
+    sha256:c5ac3c09dd058040ec37a7f440d13ab7d90ac96c8743749915d1609aac2771e8
 tags:
   0.0.1--pyhdfd78af_0: 
     sha256:9b1b9e196eccd6aae8ffe3005b951f5471d464dd925a3a94c05b3b1de0eee810
@@ -11,6 +11,8 @@ tags:
     sha256:0698b39f2b78028412df3431f48ce7c91e7661191deab6cf527512b74e7eeab8
   0.0.5--pyhdfd78af_0: 
     sha256:05444b34f65a951c005a8b5f18d664bf799925edf1c4c757b500c9b3c67e80a9
+  0.0.6--py: 
+    sha256:c5ac3c09dd058040ec37a7f440d13ab7d90ac96c8743749915d1609aac2771e8
 docker: quay.io/biocontainers/pyonsite
 aliases:
   androiddeployqt6: /usr/local/bin/androiddeployqt6

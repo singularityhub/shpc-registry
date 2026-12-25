@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/biocutils
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for biocutils
 latest:
-  0.5.1--pyh106432d_0: 
-    sha256:0ea0aafd3a437945c7dc247b6af777406b4e6d4862e19e9986b1b395c2780c98
+  0.5.2--pyh106432d_0-amd64: 
+    sha256:7afd54a48d86fda54198aefee4c9c4b6bdf28023ad467b6dcb603becd4071500
 tags:
   0.3.4--pyh7e72e81_0: 
     sha256:b10ddfe835eb46e6495fa9d24d3fd8de5a2178bf5be5d7878320895e244f9003
@@ -17,6 +17,8 @@ tags:
     sha256:cee4c238b8efcd3a2099e581345d65d97e90f4074f8f4a6c15739e94ec824116
   0.5.1--pyh106432d_0: 
     sha256:0ea0aafd3a437945c7dc247b6af777406b4e6d4862e19e9986b1b395c2780c98
+  0.5.2--pyh106432d_0-amd64: 
+    sha256:7afd54a48d86fda54198aefee4c9c4b6bdf28023ad467b6dcb603becd4071500
 docker: quay.io/biocontainers/biocutils
 aliases:
   idle3.14: /usr/local/bin/idle3.14

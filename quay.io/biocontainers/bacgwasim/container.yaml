@@ -2,11 +2,15 @@ url: https://biocontainers.pro/tools/bacgwasim
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for bacgwasim
 latest:
-  2.1.1--pyhdfd78af_0: 
-    sha256:4b06901ae551a2f2fba28bd82a4bbda2d4046698f939e66cdfe3f303dc910847
+  3.1.1--py313: 
+    sha256:10cb9e218d758b43fe2fa3f140f43a1175189104406da2b86cc6702a11c32b6d
 tags:
   2.1.1--pyhdfd78af_0: 
     sha256:4b06901ae551a2f2fba28bd82a4bbda2d4046698f939e66cdfe3f303dc910847
+  3.1.1--py313: 
+    sha256:10cb9e218d758b43fe2fa3f140f43a1175189104406da2b86cc6702a11c32b6d
+  3.0.1--py313: 
+    sha256:997a664fb01f85bb4123783cf60e3a6a145e3308b9aceffac29801a2292d14f6
 docker: quay.io/biocontainers/bacgwasim
 aliases:
   BacGWASim: /usr/local/bin/BacGWASim

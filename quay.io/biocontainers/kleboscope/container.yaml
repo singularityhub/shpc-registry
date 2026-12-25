@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/kleboscope
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for kleboscope
 latest:
-  1.2.0--pyhdfd78af_0: 
-    sha256:18aa8bc631ccc5021902b33e335964ea881fe4d47d37626fe0fc353cf1049d54
+  1.3.0--pyhdfd78af_2: 
+    sha256:08585a129c4f272e5348fc95d6d54627e07d9a5b3d0040224276b04125ffc649
 tags:
   1.0.1--pyhdfd78af_0: 
     sha256:1970125855baa2110ac9616349eca6f0bc7d85efd596261f9b5be9104c5729ff
@@ -13,6 +13,8 @@ tags:
     sha256:56b237dd160d8fab917fb7424ed6b7a080d59072f0b02ce2d0cc3d83ccf2f2c1
   1.2.0--pyhdfd78af_0: 
     sha256:18aa8bc631ccc5021902b33e335964ea881fe4d47d37626fe0fc353cf1049d54
+  1.3.0--pyhdfd78af_2: 
+    sha256:08585a129c4f272e5348fc95d6d54627e07d9a5b3d0040224276b04125ffc649
 docker: quay.io/biocontainers/kleboscope
 aliases:
   bstats: /usr/local/bin/bstats

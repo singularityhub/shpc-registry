@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/grz-check
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for grz-check
 latest:
-  0.4.0--hd812461_0: 
-    sha256:c5ffda994a0573b9cde50f54feb6544858fa899396daccc299ad1d5a47684187
+  0.5.0--hd812461_0-amd64: 
+    sha256:21a1bd09c47ab1930a33c0eaa49f6c8646a04baeac5e769af8427f6a6fce129d
 tags:
   0.1.0--h3ec5717_0: 
     sha256:4d4aef0ed678bd15499ed720e0b5c43bc31d316d116ca19ff073b805d684a55b
@@ -15,6 +15,8 @@ tags:
     sha256:4106b28a6d4e17f5843ab79a2ff4a28e6743f75cfbc49cdd532d563f2d9193d1
   0.4.0--hd812461_0: 
     sha256:c5ffda994a0573b9cde50f54feb6544858fa899396daccc299ad1d5a47684187
+  0.5.0--hd812461_0-amd64: 
+    sha256:21a1bd09c47ab1930a33c0eaa49f6c8646a04baeac5e769af8427f6a6fce129d
 docker: quay.io/biocontainers/grz-check
 aliases:
   grz-check: /usr/local/bin/grz-check
