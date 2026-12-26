@@ -2,13 +2,14 @@ url: https://biocontainers.pro/tools/weebill
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for weebill
 latest:
-  0.4.0--hec9b1f2_0: 
-    sha256:b0b9326266fc48bc4c00d565b767ba5df99ae164f11e19d0090ddc14fd53f72f
+  0.6.0: sha256:38948ccbdf281f8c30a269122987376a11fb4b8480d8279ae0005d9966df4fc1
 tags:
   0.3.0--hec9b1f2_0: 
     sha256:7dd3b6fcb6a012cab7190f8baa6bbf8d58f79b1b9f812dbc34449b21a0f3d737
   0.4.0--hec9b1f2_0: 
     sha256:b0b9326266fc48bc4c00d565b767ba5df99ae164f11e19d0090ddc14fd53f72f
+  0.6.0: sha256:38948ccbdf281f8c30a269122987376a11fb4b8480d8279ae0005d9966df4fc1
+  0.5.0: sha256:9355e0be26391203ec782a90dd3f90e2a96503d177440bd5d747deee06d57a5f
 docker: quay.io/biocontainers/weebill
 aliases:
   weebill: /usr/local/bin/weebill

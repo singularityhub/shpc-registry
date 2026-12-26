@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/kaptive
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for kaptive
 latest:
-  3.3.2--pyhdfd78af_0: 
-    sha256:1f241917441c9dcf46b0cffb1167ef006db481fac7c24c958ee6637645704a02
+  3.4.0--py: 
+    sha256:1d423f9955edc98937669b0ad7d9eb5a17b85e4784572b721e61010b51550436
 tags:
   0.7.3--py_0: 
     sha256:0341c20825209a66d5897ab27378824d1ad11258e5a982a5216a120604746b62
@@ -29,6 +29,8 @@ tags:
     sha256:b6a0a65180ec12331d71394271a4039e1445a2ac34e34d0f3ea07b14de4ed29b
   3.3.2--pyhdfd78af_0: 
     sha256:1f241917441c9dcf46b0cffb1167ef006db481fac7c24c958ee6637645704a02
+  3.4.0--py: 
+    sha256:1d423f9955edc98937669b0ad7d9eb5a17b85e4784572b721e61010b51550436
 docker: quay.io/biocontainers/kaptive
 aliases:
   kaptive.py: /usr/local/bin/kaptive.py

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/cogent3
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for cogent3
 latest:
-  2026.7.30a0--pyhdfd78af_0: 
-    sha256:556bd4b95e76a2e564af70231dc78b531d8899acdc7fef9a9e044125ee9c019a
+  2026.12.6--pyhdfd78af_0-amd64: 
+    sha256:24de11ea5d3e9cceeeee158cda1cc95184b9304f0f1df717cfd1cc3b111bb08e
 tags:
   2022.8.24a1--pyhdfd78af_0: 
     sha256:1b0138ed723f6016e7ecd6f1fd5c459ca5f1aba1383c448d80d5271e8cdd99fd
@@ -71,6 +71,10 @@ tags:
     sha256:07c5ccb8d0bdb069b3db2953a59122ba18ce56a04f4d15de10a6a0ea1ba84248
   2026.7.30a0--pyhdfd78af_0: 
     sha256:556bd4b95e76a2e564af70231dc78b531d8899acdc7fef9a9e044125ee9c019a
+  2026.12.6--pyhdfd78af_0-amd64: 
+    sha256:24de11ea5d3e9cceeeee158cda1cc95184b9304f0f1df717cfd1cc3b111bb08e
+  2026.11.17--pyhdfd78af_0: 
+    sha256:98ebdc4ae2e827c28b91e69eb99ce46250b1217fae4b5c16372307c893371eff
 docker: quay.io/biocontainers/cogent3
 aliases:
   numba: /usr/local/bin/numba

@@ -2,8 +2,7 @@ url: https://biocontainers.pro/tools/autocycler
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for autocycler
 latest:
-  0.8.1--h79ce301_0: 
-    sha256:7798994301fbd6aaccf2b2adb1758c5d24219b2f13ce1c40acacd0912a74a2bb
+  0.8.2: sha256:5e6c4e8abefc00b17937aee6e64188bcba562ec0f10b7571f5ef1354ee564ee3
 tags:
   0.2.1--h3ab6199_0: 
     sha256:ffc8cefd8ba4bced4b70d2f0a9425ef250f464b128cac5b637d0c155c8b6f729
@@ -25,6 +24,7 @@ tags:
     sha256:0fe0adf22c1a78739e28942707528f18dc5399371528c8a87299a71f0698b9fc
   0.8.1--h79ce301_0: 
     sha256:7798994301fbd6aaccf2b2adb1758c5d24219b2f13ce1c40acacd0912a74a2bb
+  0.8.2: sha256:5e6c4e8abefc00b17937aee6e64188bcba562ec0f10b7571f5ef1354ee564ee3
 docker: quay.io/biocontainers/autocycler
 aliases:
   autocycler: /usr/local/bin/autocycler

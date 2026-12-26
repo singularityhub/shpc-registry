@@ -13,6 +13,8 @@ tags:
     sha256:88f27ab5f1c92bf4a075e763dda952bb3dcbf56edaaeaff8ca5da756ff020e1a
   5.55-88.0: 
     sha256:37ca2d8a693b2ddf685292dc1d64c734db7a7bbc311a40d2bef3d31aaa5ff3d6
+  5.59_91.0--hab16a5f_4: 
+    sha256:f77e22f30e35f18283adc701297f6aeba8b579aece6010176e16c1a564631919
 docker: quay.io/biocontainers/interproscan
 aliases:
   2ft: /usr/local/bin/2ft

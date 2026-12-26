@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/biobb_chemistry
 maintainer: '@vsoch'
 description: shpc-registry automated BioContainers addition for biobb_chemistry
 latest:
-  5.3.2--pyhdfd78af_0: 
-    sha256:5fed11e50dc1a5af2170e3530861e9beec5118b3fb37101465b63925cf008eba
+  5.4.1--py: 
+    sha256:3b6d5bd8dcc232ff9da1ad780f296c8c25521e4cb4de5313efa5d66d350d34b7
 tags:
   3.8.0--pyhdfd78af_1: 
     sha256:bad347e11995e7143a91672419f4a9a9a5244905cddbde7b18e1fa9270dd6e5d
@@ -33,6 +33,10 @@ tags:
     sha256:03a5815a7ff0a0fad4022618225732d567eef3e2bf3ebb53d2ecad80c5606d14
   5.3.2--pyhdfd78af_0: 
     sha256:5fed11e50dc1a5af2170e3530861e9beec5118b3fb37101465b63925cf008eba
+  5.4.1--py: 
+    sha256:3b6d5bd8dcc232ff9da1ad780f296c8c25521e4cb4de5313efa5d66d350d34b7
+  5.3.2--py: 
+    sha256:b0a675fe12d3c110c58f7cdd6d37f71eb91f5060aeba551ee8555ac814117c4a
 docker: quay.io/biocontainers/biobb_chemistry
 aliases:
   AddToBox: /usr/local/bin/AddToBox

@@ -2,8 +2,8 @@ url: https://biocontainers.pro/tools/ms2deepscore
 maintainer: '@vsoch'
 description: singularity registry hpc automated addition for ms2deepscore
 latest:
-  2.9.0--pyhdfd78af_1: 
-    sha256:341579063d26634026a73b5e6427b54bdd05cdace978d16ea2da8fd8cc401f65
+  2.11.1--pyhdfd78af_0: 
+    sha256:de9b81319253e778f19a87fb970e460ead79f05f2369dda2bfb23e6447c28f9e
 tags:
   0.4.0--pyhdfd78af_0: 
     sha256:15b9202143fea24dbd2549fce878c550407d6a077e289c5f13f4215950a3755d
@@ -41,6 +41,8 @@ tags:
     sha256:da81bb6c61e5e682b85399bd74d1c8b818aed96abdf048dd378d43bef17a6ed9
   2.9.0--pyhdfd78af_1: 
     sha256:341579063d26634026a73b5e6427b54bdd05cdace978d16ea2da8fd8cc401f65
+  2.11.1--pyhdfd78af_0: 
+    sha256:de9b81319253e778f19a87fb970e460ead79f05f2369dda2bfb23e6447c28f9e
 docker: quay.io/biocontainers/ms2deepscore
 aliases:
   flatc: /usr/local/bin/flatc
